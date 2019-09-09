@@ -1,5 +1,11 @@
 Welcome to the vt wiki!
 
+# Contacts
+
+* Jonathan Lifflander: Team leader, PI of DARMA project (`jliffla@sandia.gov`)
+* Philippe P. Pébaÿ (`pppebay@sandia.gov`)
+* Phil Miller
+
 # License
 
 DARMA Toolkit v. 1.0.0
@@ -34,5 +40,3 @@ INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
 CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
 ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
-
-# Contacts
