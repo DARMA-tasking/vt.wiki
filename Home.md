@@ -1,4 +1,4 @@
-Welcome to the vt wiki!
+https://github.com/DARMA-tasking/vt/wiki/_newWelcome to the DARMA/_vt_ wiki!
 
 # Contacts
 
