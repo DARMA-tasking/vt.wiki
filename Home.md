@@ -5,7 +5,8 @@ Welcome to the vt wiki!
 * Jonathan Lifflander: Team leader, PI of DARMA project (`jliffla@sandia.gov`)
 * Philippe P. Pébaÿ (`pppebay@sandia.gov`)
 * Phil Miller (`pbmille@sandia.gov`)
-* 
+* Nicole Slattengren (`nlslatt@sandia.gov`)
+* Meriadeg (`meriadeg.perrinel@ng-analytics.com`)
 
 # License
 
