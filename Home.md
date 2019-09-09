@@ -7,6 +7,7 @@ Welcome to the DARMA/_vt_ wiki!
 * Phil B. Miller 
 * Nicole Slattengren 
 * Meriadeg Perrinel
+* Ulrich Hetmaniuk
 * Nicolas Morales
 
 # License
