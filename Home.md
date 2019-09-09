@@ -2,7 +2,7 @@ Welcome to the DARMA/_vt_ wiki!
 
 # Contacts
 
-* Jonathan Lifflander: Team leader, PI of DARMA project (`jliffla` -at- `sandia.gov`) 
+* [Jonathan Lifflander](https://github.com/lifflander): Team leader, PI of DARMA project (`jliffla` -at- `sandia.gov`) 
 * Philippe P. Pébaÿ
 * Phil B. Miller 
 * Nicole Slattengren 
