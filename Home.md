@@ -10,6 +10,10 @@ Welcome to the DARMA/_vt_ wiki!
 * Ulrich Hetmaniuk
 * Nicolas Morales
 
+# Releases
+
+* Latest pre-release version: [1.0.0-alpha.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.1)
+
 # License
 
 DARMA Toolkit v. 1.0.0
