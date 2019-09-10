@@ -9,6 +9,7 @@ Welcome to the DARMA/_vt_ wiki!
 * Meriadeg Perrinel
 * Ulrich Hetmaniuk
 * Nicolas Morales
+* Yale Lee
 
 # Releases
 
