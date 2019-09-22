@@ -17,4 +17,4 @@ These are chosen due to usage in research and HPC builds. It is recommended to u
 * Portland Group (pgi) (??)
 * IBM compilers (xlc) (??)
 
-The list of supported compilers (and minimum versions) can change with newer VT release.
+The list of supported compilers (and minimum versions) can change with newer VT releases.
