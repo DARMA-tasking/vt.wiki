@@ -6,7 +6,7 @@ VT can currently compile with many C++11 compilers as long as `detector` is disa
 
 ## Supported Compilers ##
 
-A supported compiler is one which a mainline VT build _SHOULD_ be able to target. Other compilers should work if they sufficiently implement the C++11/14 standard.
+A supported compiler is one which a mainline VT build _SHOULD_ be able to target. Other compilers are expected to work if they sufficiently implement the C++11/14 standard.
 
 These are chosen due to usage in research and HPC builds. It is recommended to use newer compiler versions whenever possible.
 
