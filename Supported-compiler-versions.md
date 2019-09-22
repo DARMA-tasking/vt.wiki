@@ -1,0 +1,1 @@
+VT conforms to C++14 but can compile with many C++11 compilers with the `detector` disabled.
