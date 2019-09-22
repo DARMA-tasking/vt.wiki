@@ -4,6 +4,12 @@ VT conforms to C++14.
 
 VT can currently compile with many C++11 compilers as long as `detector` is disabled. The `detector` component provides extra static checks (e.g., type traits enforcement) but is not required for "correctness".
 
+## Library Dependencies ##
+
+- MPI 3+
+- OpenMP 3+ (??)
+- GoogleTests (local VT unit and integration tests)
+
 ## Supported Compilers ##
 
 A supported compiler is one which a mainline VT build _SHOULD_ be able to target. Other compilers are expected to work if they sufficiently implement the C++11/14 standard.
