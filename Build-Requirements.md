@@ -17,4 +17,4 @@ These are chosen due to usage in research and HPC builds.
 * Portland Group (pgi) (??)
 * IBM compilers (xlc) (??)
 
-The list of supported compilers (and minimum supported compiler versions) can change with newer VT major release.
+The list of supported compilers (and minimum versions) can change with newer VT release.
