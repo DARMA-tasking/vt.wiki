@@ -2,7 +2,8 @@ Welcome to the DARMA/_vt_ wiki!
 
 # Build
 
-[Supported compilers](https://github.com/DARMA-tasking/vt/wiki/Build-Requirements#supported-compilers)
+- [Build Requirements](https://github.com/DARMA-tasking/vt/wiki/Build-Requirements)
+- [Supported Compiler Targets](https://github.com/DARMA-tasking/vt/wiki/Build-Requirements#supported-compilers)
 
 # Contacts
 
