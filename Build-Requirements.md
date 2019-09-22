@@ -8,7 +8,7 @@ VT can currently compile with many C++11 compilers as long as `detector` is disa
 
 A “supported compiler” is one which a mainline VT build _SHOULD_ be able to target. (It is recommended to use newer compiler versions.)
 
-These are chosen due to usage in research and HPC builds and changes over time. Some compilers need special considerations due to quirks or deviation from standards.
+These are chosen due to usage in research and HPC builds.
 
 * GNU compilers (gcc) >= 4.9.3
 * Clang/llvm (clang) >= 3.9
@@ -16,3 +16,5 @@ These are chosen due to usage in research and HPC builds and changes over time. 
 * NVidia cuda compiler (nvcc) (??)
 * Portland Group (pgi) (??)
 * IBM compilers (xlc) (??)
+
+The list of supported compilers (and minimum supported compiler versions) can change with newer VT major release.
