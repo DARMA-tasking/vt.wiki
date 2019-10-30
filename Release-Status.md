@@ -1,0 +1,1 @@
+Analyze: [1.0.0-beta.3](http://www.red.af/analyzeUrl?tag=origin/1.0.0-beta.3-proposed-update&label=1.0.0-beta.3&label=1.0.0-beta.2&label=1.0.0-beta.1&label=1.0.0-alpha)
