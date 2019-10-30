@@ -18,7 +18,10 @@ Welcome to the DARMA/_vt_ wiki!
 
 # Releases
 
-* Latest pre-release version: [1.0.0-alpha.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.2)
+* Latest pre-release version: [1.0.0-beta.3](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.3)
+* Pre-release: [1.0.0-beta.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.2)
+* Pre-release: [1.0.0-beta.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.1)
+* Pre-release: [1.0.0-alpha.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.2)
 * Pre-release: [1.0.0-alpha.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.1)
 
 # License
