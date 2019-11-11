@@ -24,3 +24,9 @@ These are chosen due to usage in research and HPC builds. It is recommended to u
 * IBM compilers (xlc) (??)
 
 The list of supported compilers (and minimum versions) can change with newer VT releases.
+
+## Compiler Features
+
+### Tracing
+
+Tracing requires `__PRETTY_FUNCTION__`, as first implemented as a GCC extension.
