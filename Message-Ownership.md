@@ -52,6 +52,9 @@ Bad (1.0):
 
     theMsg()->sendMsg(dest, /* MsgPtr&& */ MsgPtr<M>{..});
 
+    auto msg = MsgPtr<M>{..};
+    theMsg()->sendMsg(dest, /* MsgPtr& */ msg);
+
 This has a negative effect of possible confusing error messages. It has a positive side-effect of being *incompatible* with lambda-copy captures (a separate internal type can be exposed for this case).
 
 # Send-once
