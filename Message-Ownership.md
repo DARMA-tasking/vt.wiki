@@ -89,7 +89,9 @@ Invalid code:
     T* msg = makeSharedMessage<T>(..);
     theMsg()->sendMsg(dest, msg, [](T* cb_message) {
       // Valid: a copy of the message without transmission state is created and sent.
-      theMsg()->sendMsg(dest, makeSharedMessage(*cb_message));
+      theMsg()->sendMsg(dest, makeSharedMessage<T>(*cb_message));
+      // Or with other proposal:
+      // theMsg()->sendMsg(dest, Msg<T>(*cb_message));
     });
 
 The new message has a new lifetime as well, subject to all other lifetime rules. In *degenerate cases* this might result in excessive data copying.
