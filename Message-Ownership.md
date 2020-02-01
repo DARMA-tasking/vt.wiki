@@ -54,4 +54,6 @@ Invalid code:
 
 # Messages in Callbacks
 
-Callbacks are given a `Msg*` value once a message is received. The lifetime of message is only for the duration of the callback. If the message needs to extend beyond the callback lifetime, wrap it inside a `MsgPtr`. For 1.0 this is done using `promoteMsg(rawMsgTPtr)` which returns a `MsgPtr<MsgT>`. 
+Callbacks are given a `M*` value once a message is received. The lifetime of message is only for the duration of the callback. If the message needs to extend beyond the callback lifetime, wrap it inside a `MsgPtr`. For 1.0 this is done using `promoteMsg<M>(rawMsgPtr)` which returns a `MsgPtr<M>`.
+
+**1.1 Proposal**: Create a MsgPtr with `MsgPtr<M>{rawMsgPtr}`.
