@@ -50,10 +50,10 @@ Bad (1.0):
 
 **1.1 Propose B-Extended**: Messages should be created with `MsgPtr<T>{..}`, which has a templated perfect-forwarding overloaded. This allows usage as an xref directly. Usages of `makeSharedMessage` and `makeMessage` are discouraged. Usages of `new M{..}` are considered coding errors. Usages of a temporary (and `MsgPtr&` parameters) are not affected.
 
-    theMsg()->sendMsg(dest, /* MsgPtr&& */ MsgPtr<M>{..});    // MsgPtr&& param (xref)
+    theMsg()->sendMsg(dest, MsgPtr<M>{..});    // MsgPtr&& param (xref)
 
     auto msg = MsgPtr<M>{..};
-    theMsg()->sendMsg(dest, /* MsgPtr& */ msg);               // MsgPtr& param
+    theMsg()->sendMsg(dest, msg);              // MsgPtr& param
 
 This has a negative effect of possible confusing error messages. It has a positive side-effect of being *incompatible* with lambda-copy captures (a separate internal type can be exposed for this case).
 
