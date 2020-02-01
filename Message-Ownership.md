@@ -1,0 +1,54 @@
+# Message Lifetime
+
+Messages in VT are allocated off-stack and have internally managed reference counts. As such, they must be handled correctly to avoid memory leaks. The `MsgPtr` (previously `MsgSharedPtr`) type acts a a shared-ref wrapper to ensure proper lifetime management.
+
+Note: The method of message creation is currently under some updates. The original method uses `makeSharedMessage` which returns a `MsgT*`. VT takes ownership of the messages these raw pointers represent in `send` and `broadcast` calls. A message is created with `makeSharedMessage` MUST either be guaranteed to be passed to VT for transmission or wrapped inside a `MsgPtr`.
+
+Good (1.0):
+
+    M* msg = makeSharedMessage<M>(..);
+    theMsg->sendMsg(dest, msg);
+
+    auto msg = makeMessage<M>(..);   // returns MsgPtr<M>
+    theMsg->sendMsg(dest, msg.get()) // MsgPtr<M>.get() -> M*
+
+    theMsg->sendMsg(dest, makeMessage<M>(..).get())
+
+Bad (1.0):
+
+    // Message is leaked when it is not supplied to sendMsg
+    M* msg = makeSharedMessage<M>(..);
+    if (maybe_send) {
+        theMsg->sendMsg(dest, msg);
+    }
+
+# Send-once
+
+Messages in VT can be sent at most once. It is an error if the same message is sent multiple times.
+
+Messages received from send/broadcast callbacks are considered sent and cannot be directly sent again. A new message must be constructed.
+
+Invalid code:
+
+    T* msg = makeSharedMsg<T>(..);
+    theMsg()->sendMsg(dest, msg);
+    // Invalid: message has already been sent
+    theMsg()->sendMsg(dest, msg);
+
+    T* msg = makeSharedMsg<T>(..);
+    theMsg()->sendMsg(dest, msg, [](T* cb_message) {
+      // Invalid: messages from callbacks cannot be resent.
+      theMsg()->sendMsg(dest, cb_message);
+    });
+
+**1.1 Proposal**: Active message supports a Copy Constructor that _resets the transmission state of the new message_ such that the following is valid:
+
+    T* msg = makeSharedMsg<T>(..);
+    theMsg()->sendMsg(dest, msg, [](T* cb_message) {
+      // Valid: a copy of the message without transmission state is created and sent
+      theMsg()->sendMsg(dest, makeSharedMessage(*cb_message));
+    });
+
+# Messages in Callbacks
+
+Callbacks are given a `Msg*` value once a message is received. The lifetime of message is only for the duration of the callback. If the message needs to extend beyond the callback lifetime, wrap it inside a `MsgPtr`. For 1.0 this is done using `promoteMsg(rawMsgTPtr)` which returns a `MsgPtr<MsgT>`. 
