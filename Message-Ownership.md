@@ -39,7 +39,7 @@ Bad (1.0):
         theMsg()->sendMsg(dest, msg);
     }
 
-**1.1 Proposal B**: Accept `MsgPtr&`/`MsgPtr&&` in send/broadcast and discourage the use of `makeSharedMessage`. Maintain that `new M{..}` should be avoided. This requires the use of temporaries or `std::move`.
+**1.1 Proposal B**: Accept `MsgPtr&`/`MsgPtr&&` in send/broadcast and discourage the use of `makeSharedMessage`. Usages of `new M{..}` are considered coding errors. This requires the use of temporaries or `std::move`.
 
     // Temporary for MsgPtr&
     MsgPtr<M> msg = makeMessage<M>{..};
@@ -48,7 +48,7 @@ Bad (1.0):
     // std::move for lvalue-to-MsgPtr&&
     theMsg()->sendMsg(dest, std::move(makeMessage<M>{..}));
 
-**1.1 Propose B-Extended**: Messages should be created with `MsgPtr<T>{..}`. This allows usage as an xref directly. Usages of `makeSharedMessage` and `makeMessage` are discouraged. Usages of `new M{..}` are considered coding errors. Usages of a temporary (and `MsgPtr&` parameters) are not affected.
+**1.1 Propose B-Extended**: Messages should be created with `MsgPtr<T>{..}`, which has a templated perfect-forwarding overloaded. This allows usage as an xref directly. Usages of `makeSharedMessage` and `makeMessage` are discouraged. Usages of `new M{..}` are considered coding errors. Usages of a temporary (and `MsgPtr&` parameters) are not affected.
 
     theMsg()->sendMsg(dest, /* MsgPtr&& */ MsgPtr<M>{..});
 
