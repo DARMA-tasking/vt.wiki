@@ -65,7 +65,7 @@ This is then the fundamental method of user code to *supply* messages into VT. F
 
 Callbacks are still `M*`, although such may be covered by a future proposal as such might be warranted for new API endpoints.
 
-# Send-once
+# Message Send/Re-Send Semantics
 
 Messages in VT can be sent at most once. It is an error if the same message is sent multiple times.
 
