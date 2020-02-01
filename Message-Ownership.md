@@ -114,6 +114,6 @@ Messages received in callbacks should be treated as mutable and should _not_ be 
 
 # Message Mutability
 
-Messages _should not_ be modified after they are created.
+To avoid unexpected behavior, messages _should not_ be modified after they are created.
 
 **1.1 Proposal**: This imposition _may_ be enforced in the future with runtime checks.
