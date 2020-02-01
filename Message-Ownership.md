@@ -90,11 +90,17 @@ Invalid code:
     theMsg()->sendMsg(dest, msg, [](T* cb_message) {
       // Valid: a copy of the message without transmission state is created and sent.
       theMsg()->sendMsg(dest, makeSharedMessage<T>(*cb_message));
-      // Or with other proposal:
-      // theMsg()->sendMsg(dest, Msg<T>(*cb_message));
     });
 
 The new message has a new lifetime as well, subject to all other lifetime rules. In *degenerate cases* this might result in excessive data copying.
+
+**1.1 Proposal-Extended**: Add special `Msg<T>(..)` copy overload.
+
+     // Create a new copy of the message for transmission.
+     // Future changes are allowed to
+     theMsg()->sendMsg(dest, Msg<T>(copymsg_t, cb_message));
+
+Tagged overload specifically to avoid forwarding constructor directly without more sophisticated template guards and increase explicitness while still being an xref. The 1.1 implementation will still use the message's intrinsic copy constructor. Arguably, perhaps such should be also be added to the forwarding constructor for explicitness as well (`Msg<T>(newmsg_t, ..)`).
 
 # Messages in Callbacks
 
