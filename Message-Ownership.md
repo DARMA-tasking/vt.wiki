@@ -97,7 +97,9 @@ The new message has a new lifetime as well, subject to all other lifetime rules.
 **1.1 Proposal-Extended**: Add special `Msg<T>(..)` copy overload.
 
      // Create a new copy of the message for transmission.
-     // Future changes are allowed to
+     // This might allow future changes to be more flexible in how the copy is performed.
+     // (ie. Msg might contain a separate msg and envelop field allowing the same msg to be
+     //  used with a new envelope.)
      theMsg()->sendMsg(dest, Msg<T>(copymsg_t, cb_message));
 
 Tagged overload specifically to avoid forwarding constructor directly without more sophisticated template guards and increase explicitness while still being an xref. The 1.1 implementation will still use the message's intrinsic copy constructor. Arguably, perhaps such should be also be added to the forwarding constructor for explicitness as well (`Msg<T>(newmsg_t, ..)`).
@@ -105,5 +107,7 @@ Tagged overload specifically to avoid forwarding constructor directly without mo
 # Messages in Callbacks
 
 Callbacks are given a `M*` value once a message is received. The lifetime of message is only for the duration of the callback. If the message needs to extend beyond the callback lifetime, wrap it inside a `MsgPtr`. For 1.0 this is done using `promoteMsg<M>(rawMsgPtr)` which returns a `MsgPtr<M>`.
+
+Messages received in callbacks should be treated as mutable and should _not_ be modified.
 
 **1.1 Proposal**: Create a MsgPtr with `MsgPtr<M>{rawMsgPtr}`.
