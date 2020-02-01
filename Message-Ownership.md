@@ -48,6 +48,12 @@ Bad (1.0):
     // std::move for lvalue-to-MsgPtr&&
     theMsg()->sendMsg(dest, std::move(makeMessage<M>{..}));
 
+**1.1 Propose B-Extended**: Messages should be created with `MsgPtr<T>{..}`. This allows usage as an xref directly. Usages of `makeSharedMessage` and `makeMessage` are discouraged. Usages of `new M{..}` are considered coding errors. Usages of a temporary (and `MsgPtr&` parameters) are not affected.
+
+    theMsg()->sendMsg(dest, /* MsgPtr&& */ MsgPtr<M>{..});
+
+This has a negative effect of possible confusing error messages. It has a positive side-effect of being *incompatible* with lambda-copy captures (a separate internal type can be exposed for this case).
+
 # Send-once
 
 Messages in VT can be sent at most once. It is an error if the same message is sent multiple times.
