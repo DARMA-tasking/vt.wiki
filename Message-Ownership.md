@@ -37,7 +37,7 @@ Invalid code:
 
     T* msg = makeSharedMessage<T>(..);
     theMsg()->sendMsg(dest, msg, [](T* cb_message) {
-      // Invalid: messages from callbacks cannot be resent.
+      // Invalid: messages from callbacks cannot be re-sent.
       theMsg()->sendMsg(dest, cb_message);
     });
 
