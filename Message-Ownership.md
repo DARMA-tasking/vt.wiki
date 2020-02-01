@@ -57,7 +57,11 @@ Bad (1.0):
 
 This has a negative effect of possible confusing error messages. It has a positive side-effect of being *incompatible* with lambda-copy captures, which may be suspect (a separate internal type can be exposed for this case).
 
-**1.1 Proposal B-Extended**: `MsgSharedPtr` is renamed to `Msg` (instead of just `MsgPtr`). This is then the fundamental method of user code to *supply* messages into VT. Callbacks are still `M*`, although such may be covered by a future proposal as such might be warranted for new API endpoints.
+**1.1 Proposal B-Extended**: `MsgSharedPtr` is renamed to `Msg` (instead of just `MsgPtr`).
+
+This is then the fundamental method of user code to *supply* messages into VT. From an end-user view there is no reason to consider it is a 'pointer', or has any relation to a unique/shared ptr, as it is really only the lifetime guarantee that is of relevance.
+
+Callbacks are still `M*`, although such may be covered by a future proposal as such might be warranted for new API endpoints.
 
 # Send-once
 
