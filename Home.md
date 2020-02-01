@@ -7,6 +7,10 @@ Welcome to the DARMA/_vt_ wiki!
 - [Current Release Status](https://github.com/DARMA-tasking/vt/wiki/Release-Status)
 - [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
 
+# Contracts [draft]
+
+- [Message Ownership](https://github.com/DARMA-tasking/vt/wiki/Message-Ownership)
+
 # Contacts
 
 * [Jonathan Lifflander](https://github.com/lifflander): Team leader, PI of DARMA project (`jliffla` -at- `sandia.gov`) 
