@@ -48,14 +48,14 @@ Bad (1.0):
     // std::move for lvalue-to-MsgPtr&&
     theMsg()->sendMsg(dest, std::move(makeMessage<M>{..}));   // MsgPtr&& param
 
-**1.1 Propose B-Extended**: Messages should be created with `MsgPtr<T>{..}`, which has a templated perfect-forwarding overloaded. This allows usage as an xref directly. Usages of `makeSharedMessage` and `makeMessage` are discouraged. Usages of `new M{..}` are considered coding errors. Usages of a temporary (and `MsgPtr&` parameters) are not affected.
+**1.1 Proposal B-Extended**: Messages should be created with `MsgPtr<T>{..}`, which has a templated perfect-forwarding overloaded. This allows usage as an xref directly. Usages of `makeSharedMessage` and `makeMessage` are discouraged. Usages of `new M{..}` are considered coding errors. Usages of a temporary (and `MsgPtr&` parameters) are not affected.
 
     theMsg()->sendMsg(dest, MsgPtr<M>{..});    // MsgPtr&& param (xref)
 
-    auto msg = MsgPtr<M>{..};
+    auto msg = MsgPtr<M>{..};                  // uniform message creation
     theMsg()->sendMsg(dest, msg);              // MsgPtr& param
 
-This has a negative effect of possible confusing error messages. It has a positive side-effect of being *incompatible* with lambda-copy captures (a separate internal type can be exposed for this case).
+This has a negative effect of possible confusing error messages. It has a positive side-effect of being *incompatible* with lambda-copy captures, which may be suspect (a separate internal type can be exposed for this case).
 
 # Send-once
 
