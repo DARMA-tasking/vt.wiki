@@ -111,3 +111,9 @@ Callbacks are given a `M*` value once a message is received. The lifetime of mes
 Messages received in callbacks should be treated as mutable and should _not_ be modified. Modifying the data in a message received in a callback may result in undefined behavior (especially in the future..).
 
 **1.1 Proposal**: Create a MsgPtr with `MsgPtr<M>{rawMsgPtr}`.
+
+# Message Mutability
+
+Messages _should not_ be modified after they are created.
+
+**1.1 Proposal**: This imposition _may_ be enforced in the future with runtime checks.
