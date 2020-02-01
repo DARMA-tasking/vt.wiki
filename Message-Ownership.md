@@ -9,6 +9,8 @@ Good (1.0):
     M* msg = makeSharedMessage<M>(..);
     theMsg->sendMsg(dest, msg);
 
+    theMsg->sendMsg(dest, makeSharedMessage<M>(..));
+
     auto msg = makeMessage<M>(..);   // returns MsgPtr<M>
     theMsg->sendMsg(dest, msg.get()) // MsgPtr<M>.get() -> M*
 
@@ -16,7 +18,8 @@ Good (1.0):
 
 Bad (1.0):
 
-    // Message is leaked when it is not supplied to sendMsg
+    // Message is leaked when it is not supplied to sendMsg.
+    // Only create messages as they are immediately going to be used.
     M* msg = makeSharedMessage<M>(..);
     if (maybe_send) {
         theMsg->sendMsg(dest, msg);
