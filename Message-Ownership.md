@@ -39,6 +39,15 @@ Bad (1.0):
         theMsg()->sendMsg(dest, msg);
     }
 
+**1.1 Proposal B**: Accept `MsgPtr&`/`MsgPtr&&` in send/broadcast and discourage the use of `makeSharedMessage`. Maintain that `new M{..}` should be avoided. This requires the use of temporaries or `std::move`.
+
+    // Temporary for MsgPtr&
+    MsgPtr<M> msg = makeMessage<M>{..};
+    theMsg()->sendMsg(dest, /* MsgPtr<M>& */ msg);
+
+    // std::move for lvalue-to-MsgPtr&&
+    theMsg()->sendMsg(dest, std::move(makeMessage<M>{..}));
+
 # Send-once
 
 Messages in VT can be sent at most once. It is an error if the same message is sent multiple times.
