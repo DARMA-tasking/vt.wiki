@@ -2,7 +2,7 @@
 
 Messages in VT are allocated off-stack and have internally managed reference counts. As such, they must be handled correctly to avoid memory leaks. The `MsgPtr` (in 1.0 this is named `MsgSharedPtr`) type acts a a shared-ref wrapper to ensure proper lifetime management.
 
-Note: The method of message creation is currently under some updates. The original method uses `makeSharedMessage` which returns a `MsgT*`. VT takes ownership of the messages these raw pointers represent in `send` and `broadcast` calls. A message is created with `makeSharedMessage` MUST either be guaranteed to be passed to VT for transmission or wrapped inside a `MsgPtr`.
+Note: The method of message creation is currently under some updates. The original method uses `makeSharedMessage` which returns a `MsgT*`. VT takes ownership of the messages these raw pointers represent in `send` and `broadcast` calls. A message is created with `makeSharedMessage` MUST either be guaranteed to be passed to VT for transmission or wrapped inside a `MsgPtr` (via `promoteMsg` in 1.0).
 
 Good (1.0):
 
@@ -18,12 +18,19 @@ Good (1.0):
 
 Bad (1.0):
 
+    // Messages must be created via appropriate methods.
+    M* msg = new M{..};
+
     // Message is leaked when it is not supplied to sendMsg.
     // Only create messages as they are immediately going to be used.
     M* msg = makeSharedMessage<M>(..);
     if (maybe_send) {
         theMsg->sendMsg(dest, msg);
     }
+
+*1.1 Proposal A*: Allow direct `new` calls, with the same caveats as `makeSharedMessage`.
+
+    theMsg->sendMsg(dest, new M{..});
 
 # Send-once
 
