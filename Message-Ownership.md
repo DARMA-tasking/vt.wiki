@@ -108,6 +108,6 @@ Tagged overload specifically to avoid forwarding constructor directly without mo
 
 Callbacks are given a `M*` value once a message is received. The lifetime of message is only for the duration of the callback. If the message needs to extend beyond the callback lifetime, wrap it inside a `MsgPtr`. For 1.0 this is done using `promoteMsg<M>(rawMsgPtr)` which returns a `MsgPtr<M>`.
 
-Messages received in callbacks should be treated as mutable and should _not_ be modified.
+Messages received in callbacks should be treated as mutable and should _not_ be modified. Modifying the data in a message received in a callback may result in undefined behavior (especially in the future..).
 
 **1.1 Proposal**: Create a MsgPtr with `MsgPtr<M>{rawMsgPtr}`.
