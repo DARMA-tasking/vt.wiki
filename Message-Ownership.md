@@ -61,6 +61,8 @@ This has a negative effect of possible confusing error messages. It has a positi
 
 This is then the fundamental method of user code to *supply* messages into VT. From an end-user view there is no reason to consider it is a 'pointer', or has any relation to a unique/shared ptr, as it is really only the lifetime guarantee that is of relevance.
 
+    theMsg()->sendMsg(dest, Msg<M>{..}); 
+
 Callbacks are still `M*`, although such may be covered by a future proposal as such might be warranted for new API endpoints.
 
 # Send-once
