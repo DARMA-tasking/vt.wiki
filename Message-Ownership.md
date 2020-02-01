@@ -31,12 +31,12 @@ Bad (1.0):
 *1.1 Proposal A*: Allow direct `new` calls, with the same caveats as `makeSharedMessage` and discourage use of `makeSharedMessage`.
 
     // Inline usages of message creation is encouraged for send/broadcast calls.
-    theMsg->sendMsg(dest, new M{..});
+    theMsg()->sendMsg(dest, new M{..});
 
     // Still prone to memory leaks if lifetime ownership is not established.
     M* msg = new M{..};
     if (maybe_send) {
-        theMsg->sendMsg(dest, msg);
+        theMsg()->sendMsg(dest, msg);
     }
 
 # Send-once
