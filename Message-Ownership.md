@@ -30,12 +30,12 @@ Messages received from send/broadcast callbacks are considered sent and cannot b
 
 Invalid code:
 
-    T* msg = makeSharedMsg<T>(..);
+    T* msg = makeSharedMessage<T>(..);
     theMsg()->sendMsg(dest, msg);
     // Invalid: message has already been sent
     theMsg()->sendMsg(dest, msg);
 
-    T* msg = makeSharedMsg<T>(..);
+    T* msg = makeSharedMessage<T>(..);
     theMsg()->sendMsg(dest, msg, [](T* cb_message) {
       // Invalid: messages from callbacks cannot be resent.
       theMsg()->sendMsg(dest, cb_message);
@@ -43,7 +43,7 @@ Invalid code:
 
 **1.1 Proposal**: Active message supports a Copy Constructor that _resets the transmission state of the new message_ such that the following is valid:
 
-    T* msg = makeSharedMsg<T>(..);
+    T* msg = makeSharedMessage<T>(..);
     theMsg()->sendMsg(dest, msg, [](T* cb_message) {
       // Valid: a copy of the message without transmission state is created and sent
       theMsg()->sendMsg(dest, makeSharedMessage(*cb_message));
