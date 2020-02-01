@@ -84,6 +84,8 @@ Invalid code:
       theMsg()->sendMsg(dest, cb_message);
     });
 
+**1.1 Proposal**: A run-time assertion is raised if a message is re-used for transmission.
+
 **1.1 Proposal**: Active message supports a Copy Constructor that _resets the transmission state of the new message_ such that the following is valid:
 
     T* msg = makeSharedMessage<T>(..);
