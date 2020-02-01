@@ -28,9 +28,15 @@ Bad (1.0):
         theMsg->sendMsg(dest, msg);
     }
 
-*1.1 Proposal A*: Allow direct `new` calls, with the same caveats as `makeSharedMessage`.
+*1.1 Proposal A*: Allow direct `new` calls, with the same caveats as `makeSharedMessage` and discourage use of `makeSharedMessage`.
 
     theMsg->sendMsg(dest, new M{..});
+
+    // Still prone to memory leaks if lifetime ownership is not established.
+    M* msg = new M{..};
+    if (maybe_send) {
+        theMsg->sendMsg(dest, msg);
+    }
 
 # Send-once
 
