@@ -65,6 +65,14 @@ This is then the fundamental method of user code to *supply* messages into VT. F
 
 Callbacks are still `M*`, although such may be covered by a future proposal as such might be warranted for new API endpoints.
 
+**1.1 Proposal**: Split handlers from send/broadcast templates. This may require one more specification of `M`.
+
+    theMsg()->send(dest,
+      Msg<M>{..},
+      handleWith<M,handler>());
+
+Clearly defines roles and reduces template variance if the same message is sent many times with different handlers.
+
 # Message Send/Re-Send Semantics
 
 Messages in VT can be sent at most once. It is an error if the same message is sent multiple times.
