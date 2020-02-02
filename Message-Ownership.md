@@ -71,7 +71,7 @@ Callbacks are still `M*`, although such may be covered by a future proposal as s
       Msg<M>{..},
       handleWith<M,handler>());
 
-Clearly defines roles and reduces template variance if the same message is sent many times with different handlers.
+Clearly defines roles and reduces template variance if the same message is sent many times with different handlers. Type-safety is preserved as `handleWith` yields a `Handler<M>` or similar.
 
 # Message Send/Re-Send Semantics
 
