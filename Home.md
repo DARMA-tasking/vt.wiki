@@ -9,6 +9,7 @@ Welcome to the DARMA/_vt_ wiki!
 
 # Contracts [draft]
 
+- [API Availability](https://github.com/DARMA-tasking/vt/wiki/API-Availability)
 - [Message Ownership](https://github.com/DARMA-tasking/vt/wiki/Message-Ownership)
 
 # Contacts
