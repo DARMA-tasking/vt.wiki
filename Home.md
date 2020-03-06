@@ -13,7 +13,7 @@ Welcome to the DARMA/_vt_ wiki!
 - [API Availability](https://github.com/DARMA-tasking/vt/wiki/API-Availability)
 - [Message Ownership](https://github.com/DARMA-tasking/vt/wiki/Message-Ownership)
 
-# Contacts
+# Contributors / Contacts
 
 * [Jonathan Lifflander](https://github.com/lifflander): Team leader, PI of DARMA project (`jliffla` -at- `sandia.gov`) 
 * Philippe P. Pébaÿ
@@ -23,6 +23,8 @@ Welcome to the DARMA/_vt_ wiki!
 * Ulrich Hetmaniuk
 * Nicolas Morales
 * Yale Lee
+* Paul Stickney
+* Hoby Rakotoarivelo
 
 # Releases
 
