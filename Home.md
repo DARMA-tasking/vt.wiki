@@ -39,8 +39,9 @@ Welcome to the DARMA/_vt_ wiki!
 * Pre-release: [1.0.0-alpha.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.2)
 * Pre-release: [1.0.0-alpha.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.1)
 
-# License
+# BSD License
 
+```
 DARMA Toolkit v. 1.0.0
 
 DARMA/vt => Virtual Transport
@@ -74,3 +75,4 @@ INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
 CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
 ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
+```
