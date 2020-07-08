@@ -1,4 +1,4 @@
-The DARMA/vt project embeds several external, third-party libraries (TPLs) which can be found in [vt/lib](https://github.com/DARMA-tasking/vt/tree/develop/lib) in the source code. The TPLs are embedded/snapshotted to make it very easy for users to compile/link without requiring users to fetch external libraries with a specific version.
+The DARMA/vt project embeds several external, third-party libraries (TPLs) which can be found in [vt/lib](https://github.com/DARMA-tasking/vt/tree/develop/lib) and [vt/tests/extern](https://github.com/DARMA-tasking/vt/tree/develop/tests/extern) in the source code. The TPLs are embedded/snapshotted to make it very easy for users to compile/link without requiring users to fetch external libraries with a specific version.
 
 Part of the DARMA/vt regular maintenance includes updating the TPLs when new versions are released after testing them on the target platforms. We do not very aggressively update TPLs unless there are bug fixes/security updates or new features needed for new development to keep the code as stable as possible.
 
