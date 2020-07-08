@@ -7,8 +7,9 @@ VT can currently compile with many C++11 compilers as long as `detector` is disa
 ## Library Dependencies ##
 
 - MPI 3+
-- OpenMP 3+ (??)
-- GoogleTests (local VT unit and integration tests)
+- OpenMP 3+ (optional, if threading is enabled)
+
+The remainder of libraries are all embedded with the proper version in VT's source code. For a list of the libraries that VT embeds, refer to [Third-Party Libraries (TPLs)](https://github.com/DARMA-tasking/vt/wiki/Third-Party-Libraries-(TPLs))
 
 ## Supported Compilers ##
 
