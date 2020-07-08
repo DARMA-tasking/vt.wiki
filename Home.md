@@ -7,6 +7,7 @@ Welcome to the DARMA/_vt_ wiki!
 - [Current Release Status](https://github.com/DARMA-tasking/vt/wiki/Release-Status)
 - [Documentation](https://github.com/DARMA-tasking/vt/wiki/Documentation)
 - [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
+- [Third-Party Libraries (TPLs)](https://github.com/DARMA-tasking/vt/wiki/Third-Party-Libraries-(TPLs))
 
 # Contracts [draft]
 
