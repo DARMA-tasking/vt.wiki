@@ -47,6 +47,19 @@ To merge the PR, there are several requirements which are enforced by GitHub.
 1. At least one approving review must exist
 2. All required tests must pass
     - The CI testing is extensive and covers many targets. All the targets marked "required" must pass before the PR can be merged
+        1. Intel icpc 18.03 with mpich (ubuntu)
+        2. GNU gcc 5 with mpich (ubuntu)
+        3. GNU gcc 6 with mpich (ubuntu)
+        4. GNU gcc 7 with mpich with tracing runtime enabled on all tests (ubuntu)
+        5. GNU gcc 8 with mpich and address sanitizer (ubuntu)
+        6. Clang 3.9 with mpich (ubuntu)
+        7. Clang 5.0 with mpich (ubuntu)
+        8. Clang 8.0 with mpich (alpine)
+        9. Clang 8.0 with mpich (Mac OS X)
+    - New CI tests being added soon
+        1. Intel icpc 19 with mpich (ubuntu)
+        2. NVidia nvcc 10.1 with mpich (ubuntu)
+        3. NVidia nvcc 11.0 with mpich (ubuntu)
 3. All required checks must pass
     - Three required formatting checks
         1. `git --check` must pass on all new commits
