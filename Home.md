@@ -6,8 +6,12 @@ Welcome to the DARMA/_vt_ wiki!
 - [Supported Compiler Targets](https://github.com/DARMA-tasking/vt/wiki/Build-Requirements#supported-compilers)
 - [Current Release Status](https://github.com/DARMA-tasking/vt/wiki/Release-Status)
 - [Documentation](https://github.com/DARMA-tasking/vt/wiki/Documentation)
-- [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
 - [Third-Party Libraries (TPLs)](https://github.com/DARMA-tasking/vt/wiki/Third-Party-Libraries-(TPLs))
+
+# Developers
+- [Code Style Guidelines](https://github.com/DARMA-tasking/vt/blob/develop/style-guidelines.txt)
+- [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
+- [Pull Requests](https://github.com/DARMA-tasking/vt/wiki/Pull-Requests)
 
 # Contracts [draft]
 
