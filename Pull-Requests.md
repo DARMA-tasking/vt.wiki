@@ -44,8 +44,8 @@ Once the implementation is complete, take the PR out of draft mode. At this poin
 
 To merge the PR, there are several requirements which are enforced by GitHub.
 
-1. At least one approving review must exist
-2. All required tests must pass
+1. At least one **approving** review must exist
+2. All **required tests must pass**
     - The CI testing is extensive and covers many targets. All the targets marked "required" must pass before the PR can be merged
         1. Intel icpc 18.03 with mpich (ubuntu)
         2. GNU gcc 5 with mpich (ubuntu)
@@ -60,11 +60,11 @@ To merge the PR, there are several requirements which are enforced by GitHub.
         1. Intel icpc 19 with mpich (ubuntu)
         2. NVidia nvcc 10.1 with mpich (ubuntu)
         3. NVidia nvcc 11.0 with mpich (ubuntu)
-3. All required checks must pass
+3. All **required checks must pass**
     - Three required formatting checks
         1. `git --check` must pass on all new commits
-        2. The trailing whitespace checker must pass indicating that no new trailing space has been added
-        3. The commit style will check that all commits messages conform to the required style
+        2. The trailing whitespace checker must pass indicating that **no new trailing space has been added**
+        3. The commit style will check that all commits messages conform to the **required style** (see above for commit message requirements)
     - Codacy analyzes the commits to check for quality problems in the new code
     - Code coverage for the new development will be analyzed and must remain close to the level of coverage before this PR
 
