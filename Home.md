@@ -12,7 +12,7 @@ Welcome to the DARMA/_vt_ wiki!
 - [Pull Request Workflow](https://github.com/DARMA-tasking/vt/wiki/Pull-Requests)
 - [Code Style Guidelines](https://github.com/DARMA-tasking/vt/blob/develop/style-guidelines.txt)
 - [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
-
+- [MPI Version/Configuration Info](https://github.com/DARMA-tasking/vt/wiki/MPI-Configuration)
 # Contracts [draft]
 
 - [API Availability](https://github.com/DARMA-tasking/vt/wiki/API-Availability)
