@@ -9,9 +9,9 @@ Welcome to the DARMA/_vt_ wiki!
 - [Third-Party Libraries (TPLs)](https://github.com/DARMA-tasking/vt/wiki/Third-Party-Libraries-(TPLs))
 
 # Developers
+- [Pull Request Workflow](https://github.com/DARMA-tasking/vt/wiki/Pull-Requests)
 - [Code Style Guidelines](https://github.com/DARMA-tasking/vt/blob/develop/style-guidelines.txt)
 - [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
-- [Pull Requests](https://github.com/DARMA-tasking/vt/wiki/Pull-Requests)
 
 # Contracts [draft]
 
