@@ -32,6 +32,7 @@ Welcome to the DARMA/_vt_ wiki!
 * Yale Lee
 * Paul Stickney
 * Hoby Rakotoarivelo
+* Cezary Skrzynski
 
 # Releases
 
