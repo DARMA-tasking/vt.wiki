@@ -1,4 +1,8 @@
-Welcome to the DARMA/_vt_ wiki! The build requirements and supported platforms for the DARMA codebase are kept up-to-date in the below links.
+Welcome to the **DARMA Toolkit** wiki!
+
+# Introduction
+
+The build requirements and supported platforms for the DARMA codebase are kept up-to-date in the below links. The [Doxygen manual](https://darma-tasking.github.io/docs/html/index.html) provides training/learning materials (e.g., tutorial, example programs using DARMA), an overview of components in *DARMA/vt*, and a great search feature to discover symbols generated from the C++ documentation auto-builder. The manual gets regenerated automatically when a push/merge occurs on the `develop` branch.
 
 If you are a new developer, you should browse the "Developers" section to learn about standard practices, style/contribution guidelines, and other best practices for contributing. Also, please clone the [developer checklist](https://github.com/DARMA-tasking/vt/issues/918) and walk through it.
 
