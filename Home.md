@@ -16,6 +16,8 @@ If you are a new developer, you should read the "Developers" section to learn ab
 - [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
 - [MPI Version/Configuration Info](https://github.com/DARMA-tasking/vt/wiki/MPI-Configuration)
 - [Application Configuration](https://github.com/DARMA-tasking/vt/wiki/Application-Configuration)
+- [Training Tracker](https://github.com/DARMA-tasking/vt/issues/917) -- anytime you do training please add it to this list
+- [New Developer Checklist](https://github.com/DARMA-tasking/vt/issues/918) -- new developers should clone this list and walk through it
 
 # Contracts [draft]
 
