@@ -28,32 +28,33 @@ The list of supported compilers (and minimum versions) can change with newer VT 
 
 ### Current Build Status Configurations
 
-| Branch | Compiler Type | Compiler Version | Status |
-| -- | :-: | :-: | -- |
-| `develop` | GNU | gcc-5 | ![gcc-5](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-5,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
-| `develop` | GNU | gcc-6 | ![gcc-6](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-6,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
-| `develop` | GNU | gcc-7 | ![gcc-7](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-7,%20ubuntu,%20mpich,%20trace%20runtime,%20LB)/badge.svg?branch=develop) |
-| `develop` | GNU | gcc-8 | ![gcc-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-8,%20ubuntu,%20mpich,%20address%20sanitizer)/badge.svg?branch=develop) |
-| `develop` | Clang | clang-3.9 | ![clang-3.9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-3.9,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
-| `develop` | Clang | clang-5 | ![clang-5, ubuntu, mpich, trace](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-5.0,%20ubuntu,%20mpich,%20trace)/badge.svg?branch=develop) |
-| `develop` | Clang | clang-8 (Mac) | ![apple clang 8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20macosx,%20mpich)/badge.svg?branch=develop) |
-| `develop` | Clang | clang-8 (alpine) | ![clang-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20alpine,%20mpich)/badge.svg?branch=develop) |
-| `develop` | Intel | icc-18 | ![icc-18](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2018.03,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
-| `develop` | Intel | icc-19 | ![icc-19](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2019.1,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
-| `develop` | Nvidia | nvcc-10.1 | ![nvcc-10.1](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(nvidia%20cuda%2010.1,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
-| `develop` | Nvidia | nvcc-11.0 | ![nvcc-11.0](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(nvidia%20cuda%2011.0,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
-| `1.0.0` | GNU | gcc-5 | ![gcc-5](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-5,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
-| `1.0.0` | GNU | gcc-6 | ![gcc-6](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-6,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
-| `1.0.0` | GNU | gcc-7 | ![gcc-7](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-7,%20ubuntu,%20mpich,%20trace%20runtime,%20LB)/badge.svg?branch=1.0.0) |
-| `1.0.0` | GNU | gcc-8 | ![gcc-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-8,%20ubuntu,%20mpich,%20address%20sanitizer)/badge.svg?branch=1.0.0) |
-| `1.0.0` | Clang | clang-3.9 | ![clang-3.9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-3.9,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
-| `1.0.0` | Clang | clang-5 | ![clang-5, ubuntu, mpich, trace](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-5.0,%20ubuntu,%20mpich,%20trace)/badge.svg?branch=1.0.0) |
-| `1.0.0` | Clang | clang-8 (Mac) | ![apple clang 8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20macosx,%20mpich)/badge.svg?branch=1.0.0) |
-| `1.0.0` | Clang | clang-8 (alpine) | ![clang-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20alpine,%20mpich)/badge.svg?branch=1.0.0) |
-| `1.0.0` | Intel | icc-18 | ![icc-18](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2018.03,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
-| `1.0.0` | Intel | icc-19 | ![icc-19](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2019.1,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
-| `1.0.0` | Nvidia | nvcc-10.1 | ![nvcc-10.1](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(nvidia%20cuda%2010.1,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
-| `1.0.0` | Nvidia | nvcc-11.0 | ![nvcc-11.0](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(nvidia%20cuda%2011.0,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
+| Branch | Architecture | Compiler Type | Compiler Version | Status |
+| -- | :-- | :-: | :-: | -- |
+| `develop` | ubuntu 18.04 (x86_64) | GNU | gcc-5 | ![gcc-5](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-5,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | GNU | gcc-6 | ![gcc-6](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-6,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | GNU | gcc-7 | ![gcc-7](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-7,%20ubuntu,%20mpich,%20trace%20runtime,%20LB)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | GNU | gcc-8 | ![gcc-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-8,%20ubuntu,%20mpich,%20address%20sanitizer)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | Clang | clang-3.9 | ![clang-3.9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-3.9,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | Clang | clang-5 | ![clang-5, ubuntu, mpich, trace](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-5.0,%20ubuntu,%20mpich,%20trace)/badge.svg?branch=develop) |
+| `develop` | Mac OS X | Clang | clang-8 | ![apple clang 8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20macosx,%20mpich)/badge.svg?branch=develop) |
+| `develop` | alpine (x86_64) | Clang | clang-8 | ![clang-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20alpine,%20mpich)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | Intel | icc-18 | ![icc-18](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2018.03,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | Intel | icc-19 | ![icc-19](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2019.1,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | Nvidia | nvcc-10.1 | ![nvcc-10.1](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(nvidia%20cuda%2010.1,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 (x86_64) | Nvidia | nvcc-11.0 | ![nvcc-11.0](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(nvidia%20cuda%2011.0,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | GNU | gcc-5 | ![gcc-5](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-5,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | GNU | gcc-6 | ![gcc-6](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-6,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | GNU | gcc-7 | ![gcc-7](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-7,%20ubuntu,%20mpich,%20trace%20runtime,%20LB)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | GNU | gcc-8 | ![gcc-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-8,%20ubuntu,%20mpich,%20address%20sanitizer)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | Clang | clang-3.9 | ![clang-3.9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-3.9,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | Clang | clang-5 | ![clang-5, ubuntu, mpich, trace](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-5.0,%20ubuntu,%20mpich,%20trace)/badge.svg?branch=1.0.0) |
+| `1.0.0` | Mac OS X | Clang | clang-8 | ![apple clang 8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20macosx,%20mpich)/badge.svg?branch=1.0.0) |
+| `1.0.0` | alpine (x86_64) | Clang | clang-8 | ![clang-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20alpine,%20mpich)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | Intel | icc-18 | ![icc-18](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2018.03,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | Intel | icc-19 | ![icc-19](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2019.1,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | Nvidia | nvcc-10.1 | ![nvcc-10.1](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(nvidia%20cuda%2010.1,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 (x86_64) | Nvidia | nvcc-11.0 | ![nvcc-11.0](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(nvidia%20cuda%2011.0,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
+
 ## Compiler Features
 
 ### Tracing
