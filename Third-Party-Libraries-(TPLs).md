@@ -8,7 +8,7 @@ If you want to add new TPL, ensure that the library has a permissive license (no
 
 After such a change is approved and merged, add the TPL to the following list in either the required or optional category. Make note of the license and put a link to it in the table so it is clear.
 
-## Required Libraries (always enabled)
+## Required Libraries (always included, always built)
 
 | Library Name | Link | License Type | Embedded Source in DARMA/vt | Description |
 | :-: | :-: | :-: | --------------------------- | ----------- |
