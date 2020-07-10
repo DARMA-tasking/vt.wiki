@@ -58,7 +58,7 @@ To merge the PR, there are several requirements which are enforced by GitHub.
         - Ensure that the code is scalable---has very good isoefficiency. Must not include any unscalable O(P) data structures.
         - Ensure code is readable, extendable, and does not cause bad interactions with other components or use cases
         - Unit/integration tests must be included with the PR that clearly tests the functionality and exercises it sufficiently to be confident that the functionality is being tested.
-        - If the PR is addressing a bug report, a test must be included that reproduces the bug (**fails** or **triggers the bug**). Without a failing test it isn't clear whether a ``fix'' is actually correct.
+        - If the PR is addressing a bug report, a test must be included that reproduces the bug (**fails** or **triggers the bug**). Without a failing test it isn't clear whether a "fix" is actually correct.
 2. All **required tests must pass**
     - The CI testing is extensive and covers many targets. All the targets marked "required" must pass before the PR can be merged
         1. Intel icpc 18.03 with mpich (ubuntu)
