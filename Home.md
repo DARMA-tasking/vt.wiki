@@ -1,4 +1,6 @@
-Welcome to the DARMA/_vt_ wiki!
+Welcome to the DARMA/_vt_ wiki! The build requirements and supported platforms for the DARMA codebase are kept up-to-date in the below links.
+
+If you are a new developer, you should read the "Developers" section to learn about standard practices and style/contribution guidelines.
 
 # Build
 
