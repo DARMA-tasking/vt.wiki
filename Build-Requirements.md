@@ -26,7 +26,7 @@ These are chosen due to usage in research and HPC builds. It is recommended to u
 
 The list of supported compilers (and minimum versions) can change with newer VT releases.
 
-### Current Build Status on Supported Compilers
+### Current Build Status Configurations
 
 | Branch | Compiler Type | Compiler Version | Status |
 | -- | :-: | :-: | -- |
