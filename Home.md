@@ -51,13 +51,9 @@ If you are a new developer, you should read the "Developers" section to learn ab
 * Pre-release: [1.0.0-alpha.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.2)
 * Pre-release: [1.0.0-alpha.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.1)
 
-# BSD 3-Clause License
+# DARMA Toolkit License (BSD 3-Clause)
 
 ```
-DARMA Toolkit v. 1.0.0
-
-DARMA/vt => Virtual Transport
-
 Copyright 2019 National Technology & Engineering Solutions of Sandia, LLC
 (NTESS). Under the terms of Contract DE-NA0003525 with NTESS, the U.S.
 Government retains certain rights in this software.
