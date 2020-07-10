@@ -29,7 +29,7 @@ The list of supported compilers (and minimum versions) can change with newer VT 
 ### Current Build Status on Supported Compilers
 
 | Branch | Compiler Type | Compiler Version | Status |
-| -- | :-: | :-- | -- |
+| -- | :-: | :-: | -- |
 | `develop` | GNU | gcc-5 | ![gcc-5](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-5,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
 | `develop` | GNU | gcc-6 | ![gcc-6](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-6,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
 | `develop` | GNU | gcc-7 | ![gcc-7](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-7,%20ubuntu,%20mpich,%20trace%20runtime,%20LB)/badge.svg?branch=develop) |
