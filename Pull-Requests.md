@@ -45,6 +45,20 @@ Once the implementation is complete, take the PR out of draft mode. At this poin
 To merge the PR, there are several requirements which are enforced by GitHub.
 
 1. At least one **approving** review must exist
+    - Each PR is must be reviewed by a developer on the DARMA team. Without an
+  approving review, a PR cannot be merged onto a release/development branch
+  (GitHub is configured to disallow this). A good review must consider a range
+  of qualities in the PR:
+        - A clear description of the motivation for "why" the work was performed---referenced from the associated issue.
+        - Check that all code style guidelines are followed (for the ones that are not automatically checked)
+        - Ensure code works as described and fits in the codebase
+        - Ensure that all licenses are obeyed and properly included if new external packages are included
+        - Ensure that the concurrent programming model matches with the rest of the codebase
+        - Ensure that all interfaces/APIs are documented clearly along with updates to the manual/wiki if relevant for the change
+        - Ensure that the code is scalable---has very good isoefficiency. Must not include any unscalable O(P) data structures.
+        - Ensure code is readable, extendable, and does not cause bad interactions with other components or use cases
+        - Unit/integration tests must be included with the PR that clearly tests the functionality and exercises it sufficiently to be confident that the functionality is being tested.
+        - If the PR is addressing a bug report, a test must be included that reproduces the bug (**fails** or **triggers the bug**). Without a failing test it isn't clear whether a ``fix'' is actually correct.
 2. All **required tests must pass**
     - The CI testing is extensive and covers many targets. All the targets marked "required" must pass before the PR can be merged
         1. Intel icpc 18.03 with mpich (ubuntu)
