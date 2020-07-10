@@ -2,6 +2,12 @@ The DARMA/vt project embeds several external, third-party libraries (TPLs) which
 
 Part of the DARMA/vt regular maintenance includes updating the TPLs when new versions are released after testing them on the target platforms. We do not very aggressively update TPLs unless there are bug fixes/security updates or new features needed for new development to keep the code as stable as possible.
 
+## Developers
+
+If you want to add new TPL, ensure that the library has a permissive license (non-GPL/LGPL) and we follow all license requirements. Make clear note (and receive approval) for any such changes in the PR. We are very careful not to depend on libraries that are not included in `vt/lib`. Due to the application use cases, our code must ship with all requirements without having to fetch third-party dependencies (beyond standard libraries and MPI).
+
+After such a change is approved and merged, add the TPL to the following list in either the required or optional category. Make note of the license and put a link to it in the table so it is clear.
+
 ## Required Libraries (always enabled)
 
 | Library Name | Link | License Type | Embedded Source in DARMA/vt | Description |
