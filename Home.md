@@ -41,6 +41,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 * Paul Stickney
 * Hoby Rakotoarivelo
 * Cezary Skrzynski
+* Braden Mailloux
 
 # Releases
 
