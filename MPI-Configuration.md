@@ -27,3 +27,7 @@ This page is for listing configuration/version information for different MPI imp
 * Here is a link that discusses MCA tunnel atomics for RDMA: [tunnel atomics](https://www.ibm.com/support/knowledgecenter/SSZTET_10.4/smpi02_tunnel_atomics.html). Enabling tunnel atomics doesn't seem to help performance of `MPI_Fetch_and_op` on Vortex.
 
 * Here is a link to the administering Spectrum MPI. Has some info on how to set runtime parameters (like MCA). [IBM Spectrum MPI Administration Guide](https://www.ibm.com/support/knowledgecenter/SSZTET_10.2/admin/smpi_admin_pdf.pdf)
+
+* To collect data using nsys, use jsrun to call nsys.  The nsys command is:
+
+nsys profile -f true --capture-range=cudaProfilerApi --trace=cuda,nvtx,mpi --mpi-impl=openmpi -o %q{OMPI_COMM_WORLD_RANK} --kill none <app> <app_args...>
