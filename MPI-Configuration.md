@@ -25,3 +25,5 @@ This page is for listing configuration/version information for different MPI imp
   * export OMPI_MCA_osc_base_verbose=100
 
 * Here is a link that discusses MCA tunnel atomics for RDMA: [tunnel atomics](https://www.ibm.com/support/knowledgecenter/SSZTET_10.4/smpi02_tunnel_atomics.html). Enabling tunnel atomics doesn't seem to help performance of `MPI_Fetch_and_op` on Vortex.
+
+* Here is a link to the administering Spectrum MPI. Has some info on how to set runtime parameters (like MCA). [IBM Spectrum MPI Administration Guide](https://www.ibm.com/support/knowledgecenter/SSZTET_10.2/admin/smpi_admin_pdf.pdf)
