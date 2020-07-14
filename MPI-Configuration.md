@@ -16,4 +16,6 @@ This page is for listing configuration/version information for different MPI imp
 
 * You can use `ompi_info --param all all` to see the options.  Better yet, try `ompi_info --param all all -l 9 --internal`.
 
+* If you need to pass mpirun options to jsrun, use `jsrun --smpiargs "<mpiarg1> <mpiarg2> ..."`.
+
 * Here is a link that discusses MCA tunnel atomics for RDMA: [tunnel atomics](https://www.ibm.com/support/knowledgecenter/SSZTET_10.4/smpi02_tunnel_atomics.html). Enabling tunnel atomics doesn't seem to help performance of `MPI_Fetch_and_op` on Vortex.
