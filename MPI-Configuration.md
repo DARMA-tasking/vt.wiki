@@ -1,12 +1,14 @@
 This page is for listing configuration/version information for different MPI implementations on target platforms.
 
-## Mutrino with Cray MPI
+## Mutrino with Cray MPI (MPICH derivative)
 
-The man page for MPI configuration can be found by running: `man intro_mpi`
+* The man page for MPI configuration can be found by running: `man intro_mpi`
+
+* For getting an informational print about MPI at startup: `export MPICH_ENV_DISPLAY=1`
 
 [[images/mutrino-mpi-config-parameters.png]]
 
-## Vortex with IBM Spectrum MPI
+## Vortex with IBM Spectrum MPI (OpenMPI derivative)
 
 * The man page for MPI configuration can be found by running `man ompi_info` and `ompi_info`.
 
