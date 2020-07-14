@@ -28,6 +28,6 @@ This page is for listing configuration/version information for different MPI imp
 
 * Here is a link to the administering Spectrum MPI. Has some info on how to set runtime parameters (like MCA). [IBM Spectrum MPI Administration Guide](https://www.ibm.com/support/knowledgecenter/SSZTET_10.2/admin/smpi_admin_pdf.pdf)
 
-* To collect data using nsys, use jsrun to call nsys.  The nsys command is:
+* To collect data using nsys, use jsrun to call nsys.  If you only want to profile the part of execution marked by `cudaProfilerStart/cudaProfilerStop`, the nsys command is:
 
 `nsys profile -f true --capture-range=cudaProfilerApi --trace=cuda,nvtx,mpi --mpi-impl=openmpi -o %q{OMPI_COMM_WORLD_RANK} --kill none <app> <app_args...>`
