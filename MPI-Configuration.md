@@ -22,5 +22,6 @@ This page is for listing configuration/version information for different MPI imp
 
   * export OMPI_MCA_orte_debug=true
   * export OMPI_MCA_orte_debug_verbose=9
+  * export OMPI_MCA_osc_base_verbose=100
 
 * Here is a link that discusses MCA tunnel atomics for RDMA: [tunnel atomics](https://www.ibm.com/support/knowledgecenter/SSZTET_10.4/smpi02_tunnel_atomics.html). Enabling tunnel atomics doesn't seem to help performance of `MPI_Fetch_and_op` on Vortex.
