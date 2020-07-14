@@ -14,6 +14,6 @@ This page is for listing configuration/version information for different MPI imp
 
 * Here is a reference to the IBM Spectrum MPI manual that discusses how to tune the implementation: [IBM Spectrum MPI Guide](https://www.ibm.com/support/knowledgecenter/SSZTET_EOS/eos/guide_101.pdf).
 
-* You can use `ompi_info --param all all` to see the options.
+* You can use `ompi_info --param all all` to see the options.  Better yet, try `ompi_info --param all all -l 9 --internal`.
 
-* Here is a link that discusses MCA tunnel atomics for RDMA: [tunnel atomics](https://www.ibm.com/support/knowledgecenter/SSZTET_10.4/smpi02_tunnel_atomics.html)
+* Here is a link that discusses MCA tunnel atomics for RDMA: [tunnel atomics](https://www.ibm.com/support/knowledgecenter/SSZTET_10.4/smpi02_tunnel_atomics.html). Enabling tunnel atomics doesn't seem to help performance of `MPI_Fetch_and_op` on Vortex.
