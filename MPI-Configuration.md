@@ -30,4 +30,4 @@ This page is for listing configuration/version information for different MPI imp
 
 * To collect data using nsys, use jsrun to call nsys.  The nsys command is:
 
-nsys profile -f true --capture-range=cudaProfilerApi --trace=cuda,nvtx,mpi --mpi-impl=openmpi -o %q{OMPI_COMM_WORLD_RANK} --kill none <app> <app_args...>
+`nsys profile -f true --capture-range=cudaProfilerApi --trace=cuda,nvtx,mpi --mpi-impl=openmpi -o %q{OMPI_COMM_WORLD_RANK} --kill none <app> <app_args...>`
