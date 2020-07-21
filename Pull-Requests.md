@@ -76,8 +76,8 @@ To merge the PR, there are several requirements which are enforced by GitHub.
         9. Clang 8.0 with mpich (Mac OS X)
     - New CI tests being added soon
         1. Intel icpc 19 with mpich (ubuntu)
-        2. NVidia nvcc 10.1 with mpich (ubuntu)
-        3. NVidia nvcc 11.0 with mpich (ubuntu)
+        2. Nvidia nvcc 10.1 with mpich (ubuntu)
+        3. Nvidia nvcc 11.0 with mpich (ubuntu)
 3. All **required checks must pass**
     - Three required formatting checks
         1. `git --check` must pass on all new commits
