@@ -3,6 +3,6 @@
     * Portability using strictly MPI for communication, not low-level hardware-specific interfaces
 * Offers a consistent C++ API that balances convenience for application developers through modern language facilities, with careful consideration of compatibility with the broad range of compilers used in distributed memory HPC applications (e.g. Intel, Nvidia) (compare LSU HPX)
 * Uses (relatively? check X10, Sterling HPX) novel high-performance implementations of composable distributed termination detection to support convenient over-arching high-level control flow constructs
-    * Provides well-defined semantics for system-level distributed operations - asynchronous entity creation & destruction, reductions, broadcasts, ...
+    * Provides well-defined semantics for system-level distributed operations - asynchronous entity creation & destruction, reductions, broadcasts, LB migration, ...
 * Integrates with and supports ecosystem of performance and correctness analysis tools, such as Projections, Nvidia, (anything from Teuchos or Kokkos?)
 * Instruments application execution including internal sub-structure to support advanced load balancing development (cross-cite WIP LB paper? Include LB work?)
