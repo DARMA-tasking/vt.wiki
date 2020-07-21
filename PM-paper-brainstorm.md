@@ -1,3 +1,5 @@
+# Points to be made in a general vt introduction/overview/reference paper
+
 * Provides asynchronous execution and application-independent dynamic load in a design that emphasizes close integration with and embedding in existing MPI code
     * Includes consolidated tracing, instrumentation, and run-time error-checking across MPI and AMT execution
     * Portability using strictly MPI for communication, not low-level hardware-specific interfaces
@@ -8,3 +10,12 @@
 * Instruments application execution including internal sub-structure to support advanced load balancing development (cross-cite WIP LB paper? Include LB work?)
 * Other aspects of phase management
 * Focuses substantial effort on application developer productivity, in addition to advances in the core programming model and API
+
+# LB related stuff, maybe not for general vt paper
+
+* Gossip LB improvements - call it something else; RumorLB? ChatterLB? current design is much more annealing-like than original, with multiple iterations
+* Vector balancing
+* consideration of 'room' for marginal objects
+* load modeling
+* noise filtering
+* profitability
