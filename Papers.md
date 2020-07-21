@@ -1,0 +1,5 @@
+## Main DARMA paper
+
+### Brainstorming individual pages
+
+- [JJL](https://github.com/DARMA-tasking/vt/wiki/JJL-paper-brainstorm)
