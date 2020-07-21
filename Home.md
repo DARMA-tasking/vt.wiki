@@ -48,7 +48,8 @@ If you are a new developer, you should browse the "Developers" section to learn 
 
 # Releases
 
-* Latest pre-release version: [1.0.0-beta.8](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.8)
+* Latest pre-release version: [1.0.0-beta.9](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.9)
+* Pre-release: [1.0.0-beta.8](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.8)
 * Pre-release: [1.0.0-beta.7](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.7)
 * Pre-release: [1.0.0-beta.6](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.6)
 * Pre-release: [1.0.0-beta.5](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.5)
