@@ -16,6 +16,6 @@
 * Gossip LB improvements - call it something else; RumorLB? ChatterLB? current design is much more annealing-like than original, with multiple iterations
 * Vector balancing
 * consideration of 'room' for marginal objects
-* load modeling
+* [vt#582](https://github.com/DARMA-tasking/vt/issues/582)
 * noise filtering
 * profitability
