@@ -18,6 +18,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 - [Pull Request Workflow](https://github.com/DARMA-tasking/vt/wiki/Pull-Requests)
 - [Code Style Guidelines](https://github.com/DARMA-tasking/vt/blob/develop/style-guidelines.txt)
 - [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
+- [Updating CI/workflows](https://github.com/DARMA-tasking/vt/wiki/Updating-CI-Targets)
 - [MPI Version/Configuration Info](https://github.com/DARMA-tasking/vt/wiki/MPI-Configuration)
 - [Application Configuration](https://github.com/DARMA-tasking/vt/wiki/Application-Configuration)
 - [Training Tracker](https://github.com/DARMA-tasking/vt/issues/917) -- anytime you do training please add it to this list
