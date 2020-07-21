@@ -28,6 +28,9 @@ If you are a new developer, you should browse the "Developers" section to learn 
 - [API Availability](https://github.com/DARMA-tasking/vt/wiki/API-Availability)
 - [Message Ownership](https://github.com/DARMA-tasking/vt/wiki/Message-Ownership)
 
+# Papers
+- [Notes about papers](https://github.com/DARMA-tasking/vt/wiki/Papers)
+
 # Contributors / Contacts
 
 * [Jonathan Lifflander](https://github.com/lifflander): Team leader, PI of DARMA project (`jliffla` -at- `sandia.gov`) 
