@@ -6,3 +6,5 @@
     * Provides well-defined semantics for system-level distributed operations - asynchronous entity creation & destruction, reductions, broadcasts, LB migration, ...
 * Integrates with and supports ecosystem of performance and correctness analysis tools, such as Projections, Nvidia, (anything from Teuchos or Kokkos?)
 * Instruments application execution including internal sub-structure to support advanced load balancing development (cross-cite WIP LB paper? Include LB work?)
+* Other aspects of phase management
+* Focuses substantial effort on application developer productivity, in addition to advances in the core programming model and API
