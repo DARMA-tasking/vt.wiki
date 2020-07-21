@@ -16,7 +16,7 @@ A branch in development may be pushed incrementally as development commences to 
 
 ### Commit formatting
 
-Every commit on the branch must follow a specified format for it to be acceptable to merge. The commit must start with an issue number so it can be referenced easily later on during bisection. Followed by the commit number and a colon, a developer can optionally provide a category tag followed by a colon that indicates which component or part of the code that is being worked on. After this, a short message about the commit must be provided.
+Every commit on the branch must follow a specified format for it to be acceptable to merge. The commit must start with an issue number so it can be referenced easily later or during bisection. Followed by the commit number and a colon, a developer can optionally provide a category tag followed by a colon that indicates which component or part of the code that is being worked on. After this, a short message about the commit must be provided.
 
 After the first line of the commit message that contains the issue number, optional tag, and short description, a long description may be provided that provides much more detail about the commit.
 
@@ -60,8 +60,12 @@ To merge the PR, there are several requirements which are enforced by GitHub.
         - Unit/integration tests must be included with the PR that clearly tests the functionality and exercises it sufficiently to be confident that the functionality is being tested.
         - If the PR is addressing a bug report, a test must be included that reproduces the bug (**fails** or **triggers the bug**). Without a failing test it isn't clear whether a "fix" is actually correct.
 2. All **required tests must pass**
+    - There are now two levels of tests: *basic* and *extended*
+      - Basic tests are only run on longer test targets for PRs (like Intel compilers and Nvidia compilers)
+      - Once a PR is merged, extended tests run on develop
+      - **To dispatch extended tests on a PR, add the tag `runextendedtests` and the extra tests will be triggered on the PR**
     - The CI testing is extensive and covers many targets. All the targets marked "required" must pass before the PR can be merged
-        1. Intel icpc 18.03 with mpich (ubuntu)
+        1. Intel icpc 18.03 with mpich (ubuntu), *basic* level of testing
         2. GNU gcc 5 with mpich (ubuntu)
         3. GNU gcc 6 with mpich (ubuntu)
         4. GNU gcc 7 with mpich with tracing runtime enabled on all tests (ubuntu)
