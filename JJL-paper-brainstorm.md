@@ -9,6 +9,7 @@
     - Control and data completion are intrinsically bound together through *epochs*
     - Epochs form a graph that groups sets of tasks in the task graph
     - Multi-algorithm, lightweight, scalable termination detection of epochs
+      - Graph re-structuring optimizations; transitive dependency elimination? [termination.cc:904](https://github.com/DARMA-tasking/vt/blob/d3ceddb38909046007758baca9242c8714c517a0/src/vt/termination/termination.cc#L903)
   - Collective Design
     - Many interfaces in *vt* have collective interfaces to simplify use for MPI users (also reduces rooted overhead)
     - `CollectionChainSet`: drive collections of tasks collectively and asynchronously alongside MPI
