@@ -1,4 +1,4 @@
-- Programming model & Execution Model
+## Programming Model & Execution Model
   - Asynchronous execution of "tasks" mapped dynamically to nodes/ranks
   - Built-by-design to be highly interoperable with MPI
     - Low-overhead and simple transition between MPI and *vt*, expected to occur every timestep, both can be active and work together
