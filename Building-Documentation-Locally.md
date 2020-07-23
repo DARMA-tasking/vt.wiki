@@ -1,0 +1,1 @@
+To build the documentation locally, it is best to do it inside a container. However, there are several steps to ensure it viewable outside the container (i.e., the HTML).
