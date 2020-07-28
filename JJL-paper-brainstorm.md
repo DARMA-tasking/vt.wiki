@@ -18,7 +18,7 @@
 
 ## LB
   - Load models
-  - Python simulator framework
+  - Python simulator framework (LBAF)
   - Algorithm improvements to `GossipLB`
 
 ## Engineering & Design
