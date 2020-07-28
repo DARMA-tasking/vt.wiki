@@ -21,6 +21,12 @@
   - Python simulator framework (LBAF)
   - Algorithm improvements to `GossipLB`
 
+## Applications
+  - EMPIRE as a use case
+    - Performance results for some key problems
+    - Transition between MPI and VT each timestep
+  - NimbleSM?
+
 ## Engineering & Design
   - C++14 adherence
   - Wide and older compiler support
