@@ -48,6 +48,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 * Hoby Rakotoarivelo
 * Cezary Skrzynski
 * Braden Mailloux
+* Jakub Domagala
 
 # Releases
 
