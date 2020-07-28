@@ -20,3 +20,7 @@
   - C++14 adherence
   - Wide and older compiler support
   - Static template registration pattern for safe handler dispatch across memory spaces
+
+## LB
+  - Load models
+  - Algorithm improvements to `GossipLB`
