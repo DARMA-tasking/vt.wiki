@@ -1,0 +1,4 @@
+- PMPI tracing
+- Zoltan LB
+- NVCC (10.1 and 11) compiler support
+- Automatic selection of message serialization
