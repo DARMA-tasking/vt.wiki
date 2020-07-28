@@ -66,14 +66,16 @@ To merge the PR, there are several requirements which are enforced by GitHub.
       - **To dispatch extended tests on a PR, add the tag `runextendedtests` and the extra tests will be triggered on the PR**
     - The CI testing is extensive and covers many targets. All the targets marked "required" must pass before the PR can be merged
         1. Intel icpc 18.03 with mpich (ubuntu), *basic* level of testing
-        2. GNU gcc 5 with mpich (ubuntu)
-        3. GNU gcc 6 with mpich (ubuntu)
-        4. GNU gcc 7 with mpich with tracing runtime enabled on all tests (ubuntu)
-        5. GNU gcc 8 with mpich and address sanitizer (ubuntu)
-        6. Clang 3.9 with mpich (ubuntu)
-        7. Clang 5.0 with mpich (ubuntu)
-        8. Clang 8.0 with mpich (alpine)
-        9. Clang 8.0 with mpich (Mac OS X)
+        1. GNU gcc 5 with mpich (ubuntu)
+        1. GNU gcc 6 with mpich (ubuntu)
+        1. GNU gcc 7 with mpich with tracing runtime enabled on all tests (ubuntu)
+        1. GNU gcc 8 with mpich and address sanitizer (ubuntu)
+        1. GNU gcc 9 with mpich and Zoltan (Trilinos) (ubuntu)
+        1. GNU gcc 10 with openmpi and no LB compile-time enabled (ubuntu)
+        1. Clang 3.9 with mpich (ubuntu)
+        1. Clang 5.0 with mpich (ubuntu)
+        1. Clang 8.0 with mpich (alpine)
+        1. Clang 8.0 with mpich (Mac OS X)
     - New CI tests being added soon
         1. Intel icpc 19 with mpich (ubuntu)
         2. Nvidia nvcc 10.1 with mpich (ubuntu)
