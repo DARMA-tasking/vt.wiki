@@ -16,11 +16,12 @@
     - `CollectionChainSet`: drive collections of tasks collectively and asynchronously alongside MPI
     - Collective group creation voting algorithm (novel?) for efficiently building spanning trees across a subset of nodes [group_info_collective.cc:258](https://github.com/DARMA-tasking/vt/blob/d3ceddb38909046007758baca9242c8714c517a0/src/vt/group/collective/group_info_collective.cc#L258)
 
+## LB
+  - Load models
+  - Python simulator framework
+  - Algorithm improvements to `GossipLB`
+
 ## Engineering & Design
   - C++14 adherence
   - Wide and older compiler support
   - Static template registration pattern for safe handler dispatch across memory spaces
-
-## LB
-  - Load models
-  - Algorithm improvements to `GossipLB`
