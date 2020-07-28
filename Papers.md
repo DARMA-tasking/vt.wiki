@@ -5,3 +5,9 @@
 - [[JJL|JJL-paper-brainstorm]]
 - [[PM|PM-paper-brainstorm]]
 - [[PPP|PPP-paper-brainstorm]]
+
+### TODO
+
+- Contact other previous authors of VT code about paper?
+- Write outline
+- Determine conference venue target
