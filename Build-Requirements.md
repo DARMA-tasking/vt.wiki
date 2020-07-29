@@ -48,8 +48,8 @@ The list of supported compilers (and minimum versions) can change with newer VT 
 | `1.0.0` | ubuntu 18.04 | GNU | gcc-6 | ![gcc-6](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-6,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
 | `1.0.0` | ubuntu 18.04 | GNU | gcc-7 | ![gcc-7](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-7,%20ubuntu,%20mpich,%20trace%20runtime,%20LB)/badge.svg?branch=1.0.0) |
 | `1.0.0` | ubuntu 18.04 | GNU | gcc-8 | ![gcc-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-8,%20ubuntu,%20mpich,%20address%20sanitizer)/badge.svg?branch=1.0.0) |
-| `develop` | ubuntu 18.04 | GNU | gcc-9 | ![gcc-9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-9,%20ubuntu,%20mpich,%20zoltan)/badge.svg?branch=1.0.0) |
-| `develop` | ubuntu 18.04 | GNU | gcc-10 | ![gcc-10](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-10,%20ubuntu,%20openmpi,%20no%20LB)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 | GNU | gcc-9 | ![gcc-9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-9,%20ubuntu,%20mpich,%20zoltan)/badge.svg?branch=1.0.0) |
+| `1.0.0` | ubuntu 18.04 | GNU | gcc-10 | ![gcc-10](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-10,%20ubuntu,%20openmpi,%20no%20LB)/badge.svg?branch=1.0.0) |
 | `1.0.0` | ubuntu 18.04 | Clang | clang-3.9 | ![clang-3.9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-3.9,%20ubuntu,%20mpich)/badge.svg?branch=1.0.0) |
 | `1.0.0` | ubuntu 18.04 | Clang | clang-5 | ![clang-5, ubuntu, mpich, trace](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-5.0,%20ubuntu,%20mpich,%20trace)/badge.svg?branch=1.0.0) |
 | `1.0.0` | Mac OS X | Clang | clang-8 | ![apple clang 8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20macosx,%20mpich)/badge.svg?branch=1.0.0) |
