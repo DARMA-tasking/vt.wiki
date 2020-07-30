@@ -46,4 +46,4 @@ struct A {
 
 When someone reading the code sees `default` they know exactly what it means rather than an empty constructor. It reduces the overhead of reading code and chance of mistakes. If the default behavior is appropriate, don't include them at all.
 
-Please read the (rule of 3/5/0)[https://en.cppreference.com/w/cpp/language/rule_of_three]
+Please read the [rule of 3/5/0](https://en.cppreference.com/w/cpp/language/rule_of_three)
