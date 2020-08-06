@@ -70,6 +70,9 @@ See more at the [Usage](https://github.com/mozilla/rr/wiki/Usage) page.
 
 ## Valgrind
 
+## address sanitizer
+You can use `vt_asan_enabled` (CMake), `VT_ASAN_ENABLED` (build script) or `VT_ASAN` (Docker) configuration variables to enable building with address sanitizer.
+
 ## TotalView
 
 ## Arm DDT (Allinea DDT)
