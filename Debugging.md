@@ -1,0 +1,82 @@
+Debugging programs in parallel can pose a significant challenge. Here are some possible approaches when working with _vt_.
+
+## rr
+[rr](https://rr-project.org/) is a lightweight tool for recording, replaying and debugging execution of applications, built on top of gdb. It records all processes forked by the initial process automatically (e.g. when `mpiexec` is used). Maintained by Mozilla, rr is mature open source solution.
+
+Example:
+* record an execution
+```shell
+$ rr record mpiexec -n 2 ../build_vt/vt/examples/hello_world/hello_world
+rr: Saving execution to trace directory `/home/cz4rs/.local/share/rr/mpiexec-2'.
+vt: Runtime Initializing: mode: single-thread per rank
+(...)
+```
+* list all processes recorded
+```shell
+$ rr ps
+PID	PPID	EXIT	CMD
+139799	--	0	mpiexec -n 2 ../build_vt/vt/examples/hello_world/hello_world
+139800	139799	0	/usr/bin/hydra_pmi_proxy --control-port rysy:39927 --rmk user --launcher ssh --demux poll --pgid 0 --retries 10 --usize -2 --proxy-id 0
+139801	139800	0	../build_vt/vt/examples/hello_world/hello_world
+139802	139800	0	../build_vt/vt/examples/hello_world/hello_world
+```
+* replay and debug selected process
+```shell
+$ rr replay -p 139802
+```
+* we land in a familiar `gdb` environment, let's set a breakpoint
+```gdb
+Reading symbols from /home/cz4rs/.local/share/rr/mpiexec-2/mmap_hardlink_112_hello_world...
+(...)
+0x00007f6f56736100 in ?? () from /lib64/ld-linux-x86-64.so.2
+(rr) b hello_world.cc:55
+Breakpoint 1 at 0x55b5faf9826e: file /home/cz4rs/nga/vt/examples/hello_world/hello_world.cc, line 55.
+(rr) c
+Continuing.
+vt: Runtime Initializing: mode: single-thread per rank
+(...)
+
+Breakpoint 1, hello_world (msg=0x55b5fd8d8868)
+    at /home/cz4rs/nga/vt/examples/hello_world/hello_world.cc:55
+55	  fmt::print("{}: Hello from node {}\n", this_node, msg->from);
+```
+* all basic `gdb` commands work as expected
+```gdb
+(rr) p this_node
+$1 = 1
+(rr) watch -l this_node
+Hardware watchpoint 2: -location this_node
+```
+* and we can use reverse execution to track down problems efficiently
+```gdb
+(rr) reverse-continue 
+Continuing.
+
+Hardware watchpoint 2: -location this_node
+
+Old value = 1
+New value = 0
+hello_world (msg=0x55b5fd8d8868) at /home/cz4rs/nga/vt/examples/hello_world/hello_world.cc:54
+54	  vt::NodeType this_node = vt::theContext()->getNode();
+(rr) ...
+
+```
+See more at the [Usage](https://github.com/mozilla/rr/wiki/Usage) page.
+
+## `run_vt.pl` script
+[The script](https://github.com/DARMA-tasking/vt/blob/develop/scripts/run_vt.pl) launches debugger instances in separate `xterm` windows and pauses execution of the program using `--vt_pause`.
+
+## `--vt_pause` argument
+
+## Valgrind
+
+## TotalView
+
+## Arm DDT (Allinea DDT)
+
+
+***
+## References
+1. [Open MPI FAQ](https://www.open-mpi.org/faq/?category=debugging)
+2. [Valgrind manual](https://www.valgrind.org/docs/manual/mc-manual.html#mc-manual.mpiwrap)
+3. [How do I debug an MPI program? @stackoverflow](https://stackoverflow.com/questions/329259/how-do-i-debug-an-mpi-program)
