@@ -1,7 +1,7 @@
 Debugging programs in parallel can pose a significant challenge. Here are some possible approaches when working with _vt_.
 
 ## rr
-[rr](https://rr-project.org/) is a lightweight tool for recording, replaying and debugging execution of applications, built on top of gdb. It records all processes forked by the initial process automatically (e.g. when `mpiexec` is used). Maintained by Mozilla, rr is mature open source solution.
+[rr](https://rr-project.org/) is a lightweight tool for recording, replaying and debugging execution of applications, built on top of gdb. It records all processes forked by the initial process automatically (e.g. when `mpiexec` is used). Maintained by Mozilla, rr is a mature open source solution.
 
 Example:
 * record an execution
