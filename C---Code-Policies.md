@@ -83,7 +83,7 @@ private:
 ```
 
 - Avoid usage of `using namespace X` anywhere in the code (except maybe in tests)
-- Import names you need precisely within a scope if needed
+- Import names you need precisely within a scope where required
 ```C++
 namespace X {
 using NodeType = int16_t;
@@ -107,3 +107,14 @@ struct MyGoup { };
 
 }} /* end namespace vt::group */
 ```
+
+### Enums
+
+- Use an `enum struct` when possible. Degrading automatically (happens with non-strongly typed enums) can introduce bugs and provides less type checking.
+```C++
+enum struct CallbackEnum : int8_t {
+  ConstantOne = 0,
+  ConstantTwo = 1
+};
+```
+- To get the underlying enum type for a strongly typed enum call `std::underlying_type<T>`
