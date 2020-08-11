@@ -118,3 +118,15 @@ enum struct CallbackEnum : int8_t {
 };
 ```
 - To get the underlying enum type for a strongly typed enum call `std::underlying_type<T>`
+
+### Single-line statements (if, while, etc.)
+
+For single-line blocks use curly braces.
+```C++
+if (done) {
+  return 10;
+}
+while (not done) {
+  vt::runScheduler();
+}
+```
