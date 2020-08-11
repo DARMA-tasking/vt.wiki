@@ -130,3 +130,86 @@ while (not done) {
   vt::runScheduler();
 }
 ```
+
+## Some code to show preferred style by example
+
+```C++
+struct OtherClass {
+  virtual void myTestMethod(int a) = 0;
+};
+
+// Prefer "struct" over "class"
+template <typename T, typename U = void>
+struct MyClassName : OtherClass {
+
+  using MyIntType = int32_t;
+  using IteratorType = typename std::vector<MyIntType>::const_reverse_iterator;
+
+  // Use defaults when possible and needed
+  MyClassName() = default;
+  MyClassName(MyClassName&&) = default;
+  MyClassName(MyClassName const&) = default;
+
+  // Often your destructor should be virtual
+  virtual ~MyClassName() = default;
+
+  // if it is above 80 cols, wrap to next line with regular indenting
+  static inline typename Abc<T,X>::type mySimpleMethod(
+    int a, int b, int c, int d
+  );
+
+  // Use the override keyword, it can only help you
+  void myTestMethod(int a) override {
+    // Initialize stack variables as much as possible (and static when possible)
+    int a = 0, tmp = 0;
+    int my_local_count = 0;
+    std::vector<int> my_vec = {};
+
+    /*
+     * Don't be afraid to use "and" or "or" or "not_eq". Often it's more
+     * readable. It's fully C++ standard compliant.
+     */
+    if (my_local_count != 0 and a == 0) {
+      a = 10;
+    }
+
+    // Braces instead of semicolon when empty
+    while (true) { }
+
+    // Prefer spacing here
+    for (int i = 0; i < 10; i++) {
+
+    }
+
+    for (auto&& elm : my_vec) { }
+  }
+
+  // if function returns bool, don't make the name too complicated
+  bool valid() const;
+
+private:
+  // Private members have trailing underscore
+  int my_data_ = 0;
+  bool is_coll_ = true; // if data is boolean, it should start with "is" or "has"
+};
+
+/*
+ * Wrap typename args when they get long, start ">" on next line, indented as
+ * so. Use "typename" unless you have to use "class": exception being template
+ * templates. Space goes here: "template <". Ellipses on on LHS for parameter
+ * packs.
+ */
+template <
+  typename CollectionT, typename IndexT, typename TupleT, typename RetT,
+  typename... Args
+>
+struct ManyTemplateParams {
+  // Wrap function args when they get long, indented as so
+  RetT operator()(
+    CollectionT const& col, IndexT const& idx, TupleT&& tup,
+    std::tuple<Args...> tup, std::unique_ptr<intt64_t> ptr
+  ) {
+    return {};
+  }
+};
+```
