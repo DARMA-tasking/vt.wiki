@@ -16,8 +16,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 
 # Developers
 - [Pull Request Workflow](https://github.com/DARMA-tasking/vt/wiki/Pull-Requests)
-- [C++ Code Policies](https://github.com/DARMA-tasking/vt/wiki/C++-Code-Policies)
-- [Code Style Guidelines](https://github.com/DARMA-tasking/vt/blob/develop/style-guidelines.txt)
+- [C++ Code Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Code-Style-Guidelines)
 - [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
 - [Building Documentation Locally](https://github.com/DARMA-tasking/vt/wiki/Building-Documentation-Locally)
 - [Updating CI/workflows](https://github.com/DARMA-tasking/vt/wiki/Updating-CI-Targets)
