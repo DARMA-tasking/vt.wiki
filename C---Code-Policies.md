@@ -237,3 +237,12 @@ struct ManyTemplateParams {
   }
 };
 ```
+
+### Doxygen
+
+- Refer to [doxygen style guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
+- Personally I use `doxymacs` in emacs for generating doxygen statements automatically for functions/members
+  - To generate for a function/method: `doxymacs-insert-function-comment`
+  - To generate for a member: `doxymacs-insert-member-comment`
+  - For a general multiline comment: `doxymacs-insert-blank-multiline-comment`
+  - I (Jonathan) have modified the plugin to follow the preferred doxygen style guidelines. If you want to use it, contact me and I will give you the elisp file.
