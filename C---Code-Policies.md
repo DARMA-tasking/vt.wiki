@@ -134,11 +134,26 @@ while (not done) {
 ## Some code to show preferred style by example
 
 ```C++
+/**
+ * \struct OtherClass
+ *
+ * \brief See preferred spacing on pure virtual method.
+ */
 struct OtherClass {
-  virtual void myTestMethod(int a) = 0;
+
+  /**
+   * \brief A pure virtual method
+   *
+   * \param[in] num_times number of times the scheduler should be called
+   */
+  virtual void myTestMethod(int num_times) = 0;
 };
 
-// Prefer "struct" over "class"
+/**
+ * \struct MyClassName
+ *
+ * \brief Prefer "struct" over "class", reducing boilerplate for default
+ */
 template <typename T, typename U = void>
 struct MyClassName : OtherClass {
 
@@ -160,20 +175,22 @@ struct MyClassName : OtherClass {
 
   // Use the override keyword, it can only help you
   void myTestMethod(int a) override {
-    // Initialize stack variables as much as possible (and static when possible)
+    // Initialize stack variables as much as possible (and static ones when possible)
     int a = 0, tmp = 0;
     int my_local_count = 0;
     std::vector<int> my_vec = {};
 
     /*
-     * Don't be afraid to use "and" or "or" or "not_eq". Often it's more
-     * readable. It's fully C++ standard compliant.
+     * Consider using "and", "or", "not" instead of "&&", "||", "!". 
+     * Often it's more readable. It's fully C++ standard compliant.
+     * Not required, just a personal style opinion.
      */
     if (my_local_count != 0 and a == 0) {
       a = 10;
     }
 
     // Braces instead of semicolon when empty
+    // Prefer "true" instead of "1"
     while (true) { }
 
     // Prefer spacing here
@@ -184,16 +201,20 @@ struct MyClassName : OtherClass {
     for (auto&& elm : my_vec) { }
   }
 
-  // if function returns bool, don't make the name too complicated
+  // if function returns bool, avoid type aliases
   bool valid() const;
 
 private:
   // Private members have trailing underscore
   int my_data_ = 0;
-  bool is_coll_ = true; // if data is boolean, it should start with "is" or "has"
+  bool is_coll_ = true; /**< for booleans prefix with "is"/"has"/etc */
 };
 
-/*
+/**
+ * \struct ManyTemplateParams
+ *
+ * \brief A example class with many template parameters
+ *
  * Wrap typename args when they get long, start ">" on next line, indented as
  * so. Use "typename" unless you have to use "class": exception being template
  * templates. Space goes here: "template <". Ellipses on on LHS for parameter
