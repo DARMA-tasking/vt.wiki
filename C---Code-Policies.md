@@ -70,8 +70,7 @@ struct Test { };
 
 ### Type aliases: typedefs vs. using
 
-Avoid using `typedef`, preferring use of `using`. The `using` construct makes the order more sane to read. Make type aliases whenever it seems useful. If you think a type might change later or is more useable, create a type alias.
-
+- Avoid using `typedef`, preferring use of `using`. The `using` construct makes the order more sane to read. Make type aliases whenever it seems useful. If you think a type might change later or is more useable, create a type alias.
 ```C++
 using NodeType = uint16_t;
 
@@ -81,4 +80,19 @@ struct A {
 private:
   ActionListType actions_;
 };
+```
+
+- Avoid usage of `using namespace X` anywhere in the code (except maybe in tests)
+- Import names you need precisely within a scope if needed
+```C++
+namespace X {
+using NodeType = int16_t;
+} /* end namespace X */
+
+void myFunction(int x) {
+  if (x == 100) {
+    using X::NodeType;
+    NodeType y = static_cast<NodeType>(x);
+  }
+}
 ```
