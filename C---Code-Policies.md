@@ -152,7 +152,10 @@ struct OtherClass {
 /**
  * \struct MyClassName
  *
- * \brief Prefer "struct" over "class", reducing boilerplate for default
+ * \brief Prefer "struct" over "class", reducing boilerplate
+ *
+ * Using "struct" gives you a default public visibility for the inheritance
+ * and class members
  */
 template <typename T, typename U = void>
 struct MyClassName : OtherClass {
