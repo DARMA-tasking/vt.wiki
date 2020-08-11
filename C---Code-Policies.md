@@ -67,3 +67,18 @@ template <
 >
 struct Test { };
 ```
+
+### Type aliases: typedefs vs. using
+
+Avoid using `typedef`, preferring use of `using`. The `using` construct makes the order more sane to read. Make type aliases whenever it seems useful. If you think a type might change later or is more useable, create a type alias.
+
+```C++
+using NodeType = uint16_t;
+
+struct A {
+  using ActionListType = std::list<std::function<void()>>;
+
+private:
+  ActionListType actions_;
+};
+```
