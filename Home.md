@@ -24,6 +24,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 - [MPI Version/Configuration Info](https://github.com/DARMA-tasking/vt/wiki/MPI-Configuration)
 - [Application Configuration](https://github.com/DARMA-tasking/vt/wiki/Application-Configuration)
 - [Debugging](https://github.com/DARMA-tasking/vt/wiki/Debugging)
+- [Building Trilinos/EMPIRE](https://github.com/DARMA-tasking/vt/wiki/Building-Trilinos-EMPIRE)
 - [Training Tracker](https://github.com/DARMA-tasking/vt/issues/917) -- anytime you do training please add it to this list
 - [New Developer Checklist](https://github.com/DARMA-tasking/vt/issues/918) -- new developers should clone this list and walk through it
 
