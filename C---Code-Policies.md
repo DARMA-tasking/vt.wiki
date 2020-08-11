@@ -96,3 +96,14 @@ void myFunction(int x) {
   }
 }
 ```
+
+### Namespaces
+
+- Do not indent for new namespaces, and keep them on one line
+```C++
+namespace vt { namespace group {
+
+struct MyGoup { };
+
+}} /* end namespace vt::group */
+```
