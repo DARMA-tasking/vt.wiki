@@ -47,3 +47,23 @@ struct A {
 When someone reading the code sees `default` they know exactly what it means rather than an empty constructor. It reduces the overhead of reading code and chance of mistakes. If the default behavior is appropriate, don't include them at all.
 
 Please read the [rule of 3/5/0](https://en.cppreference.com/w/cpp/language/rule_of_three)
+
+### Formatting long statements/expressions
+
+1. Try to keep lines under 80 cols in length with a few exceptions when it makes sense.
+2. Wrap parens and templates on the next line to keep them aligned
+```C++
+void test() {
+  auto result = function(
+    param1, param2, param3, this->getIndex(), param4, param5, param6,
+    param7, param8
+  );
+  return result + 1;
+}
+
+template <
+  typename A, typename B = typename std::enable_if_t<std::is_same<A, long>::value>,
+  typename C
+>
+struct Test { };
+```
