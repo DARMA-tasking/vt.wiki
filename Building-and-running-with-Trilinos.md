@@ -43,3 +43,9 @@ ninja EMPIRE_PIC.exe
 ```
 
 ## Running
+
+To run an interactive job on Vortex with a proper shell run:
+
+```bash
+bsub -nnodes 16 -Is bash
+```
