@@ -38,7 +38,7 @@ else
     build_type=Release
 fi
 
-cmake -GNinja -DCMAKE_EXPORT_COMPILE_COMMANDS=true -DEMPIRE_ENABLE_WERROR=OFF -DEMPIRE_ENABLE_PIC=ON -Dvt_trace_enabled=${trace} -Dvt_lb_enabled=1 -DCMAKE_BUILD_TYPE=${build_type} ${empire}
+cmake -GNinja -DCMAKE_EXPORT_COMPILE_COMMANDS=true -DEMPIRE_ENABLE_WERROR=OFF -DEMPIRE_ENABLE_PIC=ON -Dvt_trace_enabled=${trace} -DCMAKE_BUILD_TYPE=${build_type} ${empire}
 ninja EMPIRE_PIC.exe
 ```
 
