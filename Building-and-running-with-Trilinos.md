@@ -1,12 +1,14 @@
 # Vortex
 
+You can learn more about using the machine by running `less /opt/VORTEX_INTRO` after logging in.
+
 ## Building
 
 1. To grab the current selection of modules/Trilinos (with RDC required):
 
 ```bash
 source /projects/empire/installs/vortex/CUDA-10.1.243_GNU-7.3.1_SPMPI-ROLLING-RELEASE-CUDA-STATIC/trilinos/latest/load_matching_env.sh
-````
+```
 
 2. This is the build script I use for basic builds
 
@@ -49,3 +51,67 @@ To run an interactive job on Vortex with a proper shell run:
 ```bash
 bsub -nnodes 16 -Is bash
 ```
+
+# Mutrino
+
+You can learn more about using the machine by running `less /opt/MUTRINO_INTRO` after logging in.
+
+## Building
+
+1. To grab the current selection of modules/Trilinos (with RDC required):
+
+```bash
+module swap intel/19.0.4 intel/18.0.5
+module unload cray-libsci/19.02.1
+source /projects/empire/installs/mutrino/INTEL-18.0.5_MPICH-7.7.6-RELEASE-OPENMP-STATIC/trilinos/latest/load_matching_env.sh
+module unload cmake/3.9.0
+module load cmake/3.14.6
+```
+
+2. This is the build script I use for basic builds
+
+```bash
+#!/usr/bin/env bash
+
+set +ex
+
+empire=$1
+
+if test $# -eq 0
+then
+    echo "usage: $0 <empire-dir> [ <trace-enabled=0> ] [ <build-type=Release> ] "
+    exit 1
+fi
+
+
+if test $# -gt 1
+then
+    trace=$2
+else
+    trace=0
+fi
+
+if test $# -gt 2
+then
+    build_type=$3
+else
+    build_type=Release
+fi
+
+srun cmake -DUSE_STANDARD_LINKER=ON -DCMAKE_EXPORT_COMPILE_COMMANDS=true -DEMPIRE_ENABLE_PIC=ON -Dvt_trace_enabled=${trace} -DCMAKE_BUILD_TYPE=${build_type} ${empire}
+srun make -j32 EMPIRE_PIC.exe
+```
+
+Note that the `srun` before make will build on a compute node, which has the benefit of allowing you to schedule execution as soon as the job successfully completes:
+
+`sbatch -d afterok:<make_job_id> <run_script>`
+
+The job will get stuck in the queue if your make command fails, so change the dependency using:
+
+`scontrol update Dependency=afterok:<new_make_job_id> <run_job_id>`
+
+or remove the dependency manually when it's finally built:
+
+`scontrol update Dependency=   <run_job_id>`
+
+If you want to build on the head node instead, remove `srun` from before the `make` command, but not from the `cmake` command.
