@@ -114,4 +114,6 @@ or remove the dependency manually when it's finally built:
 
 `scontrol update Dependency=   <run_job_id>`
 
+Note the space between the equal sign and the next argument.
+
 If you want to build on the head node instead, remove `srun` from before the `make` command, but not from the `cmake` command.
