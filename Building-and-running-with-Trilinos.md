@@ -104,16 +104,31 @@ srun make -j32 EMPIRE_PIC.exe
 
 Note that the `srun` before make will build on a compute node, which has the benefit of allowing you to schedule execution as soon as the job successfully completes:
 
-`sbatch -d afterok:<make_job_id> <run_script>`
+```bash
+sbatch -d afterok:<make_job_id> <run_script>
+```
 
 The job will get stuck in the queue if your make command fails, so change the dependency using:
 
-`scontrol update Dependency=afterok:<new_make_job_id> <run_job_id>`
+```bash
+scontrol update Dependency=afterok:<new_make_job_id> <run_job_id>
+```
 
 or remove the dependency manually when it's finally built:
 
-`scontrol update Dependency=   <run_job_id>`
+```bash
+scontrol update Dependency=   <run_job_id>
+```
 
 Note the space between the equal sign and the next argument.
 
 If you want to build on the head node instead, remove `srun` from before the `make` command, but not from the `cmake` command.
+
+## Running
+
+To run an interactive job:
+
+```bash
+salloc -C haswell -N 64 -t <time_limit> /bin/bash
+```
+
