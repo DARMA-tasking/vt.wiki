@@ -1,6 +1,6 @@
 ## Policies for C++ Code
 
-### Use `explicit` for constructors
+### Use `explicit` for single-argument constructors
 
 Unless a constructor is intended to have implicit conversion semantics, use `explicit` for single argument constructors for all classes.
 
