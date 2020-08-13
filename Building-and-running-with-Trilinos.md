@@ -132,3 +132,10 @@ To run an interactive job:
 salloc -C haswell -N 64 -t <time_limit> /bin/bash
 ```
 
+# Stria
+
+## Building
+
+```bash
+source /projects/empire/installs/stria/ARM-20.0_OPENMPI-4.0.2-RELEASE-OPENMP-STATIC/trilinos/latest/load_matching_env.sh
+```
