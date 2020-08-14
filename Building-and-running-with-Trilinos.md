@@ -62,6 +62,24 @@ To schedule a batch job:
 bsub -N -nnodes 16 -W <time_limit> -C 1000000000 -o <stdout_file> -e <stderr_file> <run_script>
 ```
 
+The output and error files will only appear after the job has terminated.  If you want to know what's happening sooner:
+
+```bash
+bpeek <job_id>
+```
+
+To see my jobs (both running and pending) summarized, I use:
+
+```bash
+bjobs -o "user: stat: jobid: job_name:25 submit_time: start_time: run_time: time_left: estimated_start_time:"
+```
+
+To see all jobs, add `-u all` to the end.  If you want to know how wide the running jobs are, it's best to just use:
+
+```bash
+bjobs -u all
+```
+
 If you schedule multiple jobs and decide not to run them in the order they were submitted, you can move a specific job to the top of your list using:
 
 ```bash
