@@ -52,6 +52,35 @@ To run an interactive job on Vortex with a proper shell run:
 bsub -nnodes 16 -Is bash
 ```
 
+## Scheduling
+
+The scheduler is [IBM LSF](The scheduler is IBM LSF: https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0/lsf_users_guide/chap_jobs_lsf.html).
+
+To schedule a batch job:
+
+```bash
+bsub -N -nnodes 16 -W <time_limit> -C 1000000000 -o <stdout_file> -e <stderr_file> <run_script>
+```
+
+If you schedule multiple jobs and decide not to run them in the order they were submitted, you can move a specific job to the top of your list using:
+
+```bash
+btop <job_id>
+```
+
+To kill a job, running or pending:
+
+```bash
+bkill <job_id>
+```
+
+To put a job on hold or release it:
+
+```bash
+bstop <job_id>
+bresume <job_id>
+```
+
 # Mutrino
 
 You can learn more about using the machine by running `less /opt/MUTRINO_INTRO` after logging in.
