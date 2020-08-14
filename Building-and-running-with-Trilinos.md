@@ -68,7 +68,7 @@ The output and error files will only appear after the job has terminated.  If yo
 bpeek <job_id>
 ```
 
-To see my jobs (both running and pending) summarized, I use:
+To see your jobs (both running and pending) summarized, I recommend:
 
 ```bash
 bjobs -o "user: stat: jobid: job_name:25 submit_time: start_time: run_time: time_left: estimated_start_time:"
@@ -177,6 +177,51 @@ To run an interactive job:
 
 ```bash
 salloc -C haswell -N 64 -t <time_limit> /bin/bash
+```
+
+## Scheduling
+
+To submit a batch job, add this (with appropriate modifications) to the top of your script:
+
+```bash
+#!/bin/bash
+
+#SBATCH -C haswell
+#SBATCH --time=8:00:00
+#SBATCH --nodes=64
+```
+
+Then run:
+
+```bash
+sbatch <script>
+```
+
+See the building section for information about holding a job until a dependency is met.
+
+To kill a job, run:
+
+```bash
+scancel <job_id>
+```
+
+To hold or release a job:
+
+```bash
+scontrol hold <job_id>
+scontrol release <job_id>
+```
+
+To see your jobs, including when they might run, I recommend:
+
+```bash
+squeue -u <user_id> -o "%.10i %.9P %.8j %.8u %.2t %.10M %.10l %.6D %S %e %R"
+```
+
+To see all jobs, run:
+
+```bash
+squeue
 ```
 
 # Stria
