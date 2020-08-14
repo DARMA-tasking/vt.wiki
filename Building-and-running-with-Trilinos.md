@@ -224,6 +224,16 @@ To see all jobs, run:
 squeue
 ```
 
+# Skybridge
+
+Skybridge is set up similarly to Mutrino.  In the absence of advice to the contrary, follow instructions for Mutrino.
+
+## Building
+
+```bash
+source /projects/empire/installs/skybridge/INTEL-RELEASE-OPENMP-STATIC/trilinos/latest/load_matching_env.sh
+```
+
 # Stria
 
 ## Building
