@@ -44,6 +44,14 @@ cmake -GNinja -DCMAKE_EXPORT_COMPILE_COMMANDS=true -DEMPIRE_ENABLE_WERROR=OFF -D
 ninja EMPIRE_PIC.exe
 ```
 
+While not required, the sysadmins have recommended that we build on a compute node.  To do so, run:
+
+```bash
+lalloc 1
+```
+
+That will drop you directly onto a single compute node, where you can directly call `make` or anything else.
+
 ## Running
 
 To run an interactive job on Vortex with a proper shell run:
@@ -51,6 +59,8 @@ To run an interactive job on Vortex with a proper shell run:
 ```bash
 bsub -nnodes 16 -Is bash
 ```
+
+You will still need to use `jsrun` from an interactive allocation as everything run without it will run on the node that launches all jobs.
 
 ## Scheduling
 
