@@ -62,6 +62,20 @@ bsub -nnodes 16 -Is bash
 
 You will still need to use `jsrun` from an interactive allocation as everything run without it will run on the node that launches all jobs.
 
+My primary `jsrun` line often looks like:
+
+```bash
+jsrun -M -gpu -p <num_procs> --rs_per_host=<num_procs_per_node> --gpu_per_rs=1 --cpu_per_rs=10 -b rs --latency_priority=gpu-gpu -d packed <script>
+```
+
+Some MPI performance problems can crop up if you do not turn off CUDA-aware MPI at least in Tpetra.  To turn it off in Tpetra, do:
+
+```bash
+export TPETRA_ASSUME_CUDA_AWARE_MPI=0
+```
+
+You can also turn it off in MPI by omitting `-M -gpu`.  Do not omit `-M -gpu` without exporting as described above.
+
 ## Scheduling
 
 The scheduler is [IBM LSF](The scheduler is IBM LSF: https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0/lsf_users_guide/chap_jobs_lsf.html).
