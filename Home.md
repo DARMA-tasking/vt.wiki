@@ -50,6 +50,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 * Cezary Skrzynski
 * Braden Mailloux
 * Jakub Domagala
+* Jakub Strzeboński
 
 # Releases
 
