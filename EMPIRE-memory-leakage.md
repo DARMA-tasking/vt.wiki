@@ -9,8 +9,8 @@
 ### Adjusted against No LB
 
 ```
-|    | LB every 3 | LB Every 1 |
-| 1c |            |            |
-| 4c |   0.19     |            |
-| 8c |   0.36     |   1.05     |
+|    | LB every 3 | LB Every 1      |
+| 1c |            |                 |
+| 4c |   0.19     |                 |
+| 8c |   0.36     |   1.05  (2.91x) |
 ```
