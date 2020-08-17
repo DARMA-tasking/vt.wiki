@@ -11,8 +11,6 @@
 * Other aspects of phase management
 * Focuses substantial effort on application developer productivity, in addition to advances in the core programming model and API
 
-Re MPI generalized requests - we and other AMT runtimes would benefit from widespread implementation of https://www.mcs.anl.gov/~thakur/papers/grequest-redesign.pdf for improved integration. There's an open request for this [in Open MPI](https://github.com/open-mpi/ompi/issues/24)
-
 # LB related stuff, maybe not for general vt paper
 
 * Gossip LB improvements - call it something else; RumorLB? ChatterLB? current design is much more annealing-like than original, with multiple iterations
