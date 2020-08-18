@@ -5,6 +5,7 @@
 - [[JJL|JJL-paper-brainstorm]]
 - [[PM|PM-paper-brainstorm]]
 - [[PPP|PPP-paper-brainstorm]]
+- [[NMM|NMM-paper-brainstorm]]
 
 ### TODO
 
