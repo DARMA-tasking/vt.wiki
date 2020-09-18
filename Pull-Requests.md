@@ -81,10 +81,15 @@ To merge the PR, there are several requirements which are enforced by GitHub.
         2. Nvidia nvcc 10.1 with mpich (ubuntu)
         3. Nvidia nvcc 11.0 with mpich (ubuntu)
 3. All **required checks must pass**
-    - Three required formatting checks
+    - Four required formatting checks
         1. `git --check` must pass on all new commits
         2. The trailing whitespace checker must pass indicating that **no new trailing space has been added**
         3. The commit style will check that all commits messages conform to the **required style** (see above for commit message requirements)
+        4. PR description checker will pass if:
+            - branch name follows naming guideline `<IssueNumber>-<short>-<description>`
+            - PR title starts with the issue number (prefixed or not with `#`)
+            - PR description links to the issue with usage of GitHub closing keyword (close, fix, resolve, etc - [Linking a pull request to an issue using a keyword](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword))
+            - PR branch name, title and description refer to the same issue
     - Codacy analyzes the commits to check for quality problems in the new code
     - Code coverage for the new development will be analyzed and must remain close to the level of coverage before this PR
 
