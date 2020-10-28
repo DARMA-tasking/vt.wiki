@@ -8,6 +8,6 @@
 6. For instance, if you want to turn on trace: `export VT_TRACE=1`
 
 7. Pull the pre-built image, selected based on environment variables: `docker-compose pull ubuntu-cpp`
-8. Run the interactive image: `docker-compose run ubuntu-cpp-interactive`
+8. Run the image in interactive mode: `docker-compose run ubuntu-cpp-interactive`
 9. In the image run: `/vt/ci/build_cpp.sh /vt /build`
 10. After cmake runs, you can control-c and `cd build/vt`. From here you can edit, rebuild, etc.
