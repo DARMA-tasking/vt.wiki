@@ -44,6 +44,16 @@ Epoch scoping has the potential to solve both these problems (and make races eve
 
 Initially, I proposed a design in #1052/[#1053](https://github.com/DARMA-tasking/vt/pull/1053) with a low number of bits (~5-8 bits) dedicated to epoch scopes. However, even a [simple program](https://github.com/DARMA-tasking/vt/pull/1053#issuecomment-698047685) that uses epoch scopes can fail with a couple layers of nesting.
 
+**For collective epochs:**
+```
+w-h-c-1 .............w-h-c-s-1............0
+|     <EpochScopeID>     |  <SeqEpochID>  |
+
+where s = number of bits allocated for the epoch scope
+```
+
+*Note: I believe that rooted epochs do not need a scope in any use case since they are created in a single location*
+
 **Fundamental Problem:**
 
 The key here is that once a scope is allocated, there is a logical "task" that uses that scope along with a "continuation" following it that might also use it. If these are concurrent and they both create collective epochs, execution order will cause non-determinism. Note that in the implementation epoch scopes propagate. So if a handler is within an epoch scope and creates a new collective epoch it will inherit that epoch scope (similar semantics to how it would inherit the epoch).
