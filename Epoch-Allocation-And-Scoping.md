@@ -41,3 +41,5 @@ Correct collective epoch allocation relies on ordered execution across nodes/ran
 Epoch scoping has the potential to solve both these problems (and make races even more unlikely). We could also attempt to completely eradicate the possibility of a race---but that might not worth the effort or communication cost.
 
 ## Proposed design
+
+Initially, I proposed a design with a low number of bits (~5-8 bits) dedicated to epoch scopes. However, even a [simple program](https://github.com/DARMA-tasking/vt/pull/1053#issuecomment-698047685) that uses epoch scopes
