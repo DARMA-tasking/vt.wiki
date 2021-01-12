@@ -1,8 +1,7 @@
 The current epoch allocation/bit layout follows this pattern:
 
+**Basic epoch Layout:**
 ```
-Basic epoch Layout:
-
    w-1 .............. w-h-1 ...............w-h-c-1 ....................0
    | <EpochHeader> ... | <EpochCategory> ... |      <SeqEpochID>       |
 
@@ -10,8 +9,12 @@ Basic epoch Layout:
                  c = epoch_category_num_bits (1 bit)
                  w = sizeof(EpochType) * 8 (i.e., 64-bit/int64_t field)
                  
-  
-Rooted epoch breakdown:                   w-h-c-1      w-h-c-n-1       0
+```
+
+**Rooted epoch breakdown:**
+
+```  
+                                          w-h-c-1      w-h-c-n-1       0
                                              ^             ^           ^
                                              | .... n .... | ..........|
                                                <NodeType>  <SeqEpochID>
