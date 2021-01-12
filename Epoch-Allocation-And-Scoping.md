@@ -63,3 +63,4 @@ The key here is that once a scope is allocated, there is a logical "task" that u
   1. Instead of allocating a small number of bits for the epoch scope increase it to a large chunk (maybe 50% or more?) of the bits available for `SeqEpochID`. (Thus, we may need to expect wrap around for some programs?)
   2. Once the user allocates a collective epoch scope, each epoch it returns (e.g., though `scope.makeEpochCollective()`) should actually return a new, free epoch scope for each call. 
   3. Epoch propagation works as it is currently implemented now (just propagates on new collective epochs created and does not change unless a new epoch scope is allocated)
+  4. It's technically possible for the user to run out of bits for the epoch scope or even the epoch sequential ID. If the user has a well-structured program we can probably spin until allocation is possible for the next scope. If arbitrary dependencies are allowed across epoch scopes, that could cause a deadlock.
