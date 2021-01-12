@@ -18,5 +18,6 @@ The current epoch allocation/bit layout follows this pattern:
                                              ^             ^           ^
                                              | .... n .... | ..........|
                                                <NodeType>  <SeqEpochID>
-      where      n = sizeof(NodeType)
+
+      where      n = sizeof(NodeType) (configurable, default 16 bits)
 ```
