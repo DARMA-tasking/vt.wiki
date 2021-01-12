@@ -32,6 +32,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 
 - [API Availability](https://github.com/DARMA-tasking/vt/wiki/API-Availability)
 - [Message Ownership](https://github.com/DARMA-tasking/vt/wiki/Message-Ownership)
+- [Epoch Allocation & Scoping](https://github.com/DARMA-tasking/vt/wiki/Epoch-Allocation-And-Scoping)
 
 # Papers
 - [Notes about papers](https://github.com/DARMA-tasking/vt/wiki/Papers)
