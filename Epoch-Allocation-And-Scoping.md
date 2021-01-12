@@ -6,9 +6,9 @@ Basic epoch Layout:
    w-1 .............. w-h-1 ...............w-h-c-1 ....................0
    | <EpochHeader> ... | <EpochCategory> ... |      <SeqEpochID>       |
 
-       where     h = epoch_header_num_bits,
-                 c = epoch_category_num_bits,
-                 w = sizeof(EpochType) * 8
+       where     h = epoch_header_num_bits (~2 bits)
+                 c = epoch_category_num_bits (1 bit)
+                 w = sizeof(EpochType) * 8 (i.e., 64-bit/int64_t field)
                  
   
 Rooted epoch breakdown:                   w-h-c-1      w-h-c-n-1       0
