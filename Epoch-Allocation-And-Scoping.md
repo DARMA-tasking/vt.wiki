@@ -21,3 +21,5 @@ The current epoch allocation/bit layout follows this pattern:
 
       where      n = sizeof(NodeType) (configurable, default 16 bits)
 ```
+
+Thus, with default sizes, a collective epoch has **61 bits** for the sequential epoch ID; a rooted epoch has 16 less bits **45 bits** for the sequential epoch ID (assuming # of nodes fit in 16-bits).
