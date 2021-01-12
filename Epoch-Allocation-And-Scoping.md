@@ -4,7 +4,7 @@ The current epoch allocation/bit layout follows this pattern:
 Basic epoch Layout:
 
    w-1 .............. w-h-1 ...............w-h-c-1 ....................0
-   | <EpochHeader> ... | <EpochCategory> ... | <Sequential Epoch ID>   |
+   | <EpochHeader> ... | <EpochCategory> ... |      <SeqEpochID>       |
 
        where     h = epoch_header_num_bits,
                  c = epoch_category_num_bits,
