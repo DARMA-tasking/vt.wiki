@@ -90,4 +90,6 @@ https://github.com/DARMA-tasking/vt/blob/1237-polling-epoch-task/tests/unit/acti
   }) ;
 ```
 
-The key observation is that we want to enqueue an action after the `sort` event completes. However, this operation should not be inserted in the chain. Instead, it's a "hanging dependency" that is part of the outer collective epoch, but does not contain downstream dependencies. The `cleanupSort` action will attach after the `sort` operation completes it `AsyncOpCUDA`.
+The key observation is that we want to enqueue an action after the `sort` event completes. However, this operation should not be inserted in the chain. Instead, it's a "hanging dependency" that is part of the outer collective epoch, but does not contain downstream dependencies. The `cleanupSort` action will attach after362 the `sort` operation completes it `AsyncOpCUDA`.
+
+4. **`Storable` collection trait**: 
