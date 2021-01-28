@@ -26,7 +26,7 @@ Beyond this, CUDA provides `cudaStreamWaitEvent(stream , event)`, which tells CU
 
 I modified the particle sort benchmarks, written by Matt, to use CUDA events instead of explicit stream synchronization. With 8 colors, we are getting nearly a 3x speedup over the baseline of a single chunk of work. With 16 colors, we get about a 2x speedup. The conclusion is that streams can provide substantial speedups by enabling concurrent kernel dispatch across colors.
 
-## Kokkos with streams
+### Kokkos with streams
 
 To use Kokkos with streams, one has to provide a special wrapper around the `RangePolicy`, which is then passed as the second argument (with a label) to the `parallel_for`, etc.
 
@@ -56,3 +56,22 @@ timing-nohint3.log:|   sort2 color: 0.142604 [10]
 timing-nohint4.log:|   sort2 color: 0.140307 [10]
 timing-nohint5.log:|   sort2 color: 0.140636 [10]
 ```
+
+## Abstractions in VT for CUDA
+
+Based on conversation with Matt, he would like as much of the stream management/coordination to come from VT.
+
+1. **Kokkos stream dispatch**: the `DeviceSpace(stream)` and require hint to Kokkos will be passed through the application wrappers we are implementing that will check whether a collection is executing and request the stream, which will be passed to the `parallel_for`, etc.
+    * The next step here is to merge the wrappers and then use them across the codebase
+    * I'm thinking of using the Clang frontend transformer we wrote to insert fences (which already finds the `Kokkos::parallel_for`, etc) to make this transformation uniformly across the codes
+    * Matt and Roger would like us to benchmark the change with a branch to make sure it doesn't add undue overhead to the dispatches. I doubt this will be a problem with the granularity we currently have.
+
+2. **General async operations in VT** ([#1238](https://github.com/DARMA-tasking/vt/pull/1238)): implement a general mechanism for tracking a pollable operation in VT that produces/consumes the current epoch when created. This abstraction will be useful for operations that are operation asynchronously in the background, but should hold up the epoch's termination.
+
+Here's the implementation of `AsyncOp`:
+
+https://github.com/DARMA-tasking/vt/blob/a9484df71a21113c52907961335b4e00ca01beb1/src/vt/messaging/async_op.h#L52-L99
+
+And the specialization of it for CUDA streams/events:
+
+https://github.com/DARMA-tasking/vt/blob/a9484df71a21113c52907961335b4e00ca01beb1/src/vt/messaging/async_op_cuda.h#L54-L92
