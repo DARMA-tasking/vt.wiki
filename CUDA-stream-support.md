@@ -75,3 +75,7 @@ https://github.com/DARMA-tasking/vt/blob/a9484df71a21113c52907961335b4e00ca01beb
 And the specialization of it for CUDA streams/events:
 
 https://github.com/DARMA-tasking/vt/blob/a9484df71a21113c52907961335b4e00ca01beb1/src/vt/messaging/async_op_cuda.h#L54-L92
+
+The test including in this PR shows how this operation can be used with MPI operations in the background, allowing for even better integration with MPI:
+
+https://github.com/DARMA-tasking/vt/blob/1237-polling-epoch-task/tests/unit/active/test_async_op.cc
