@@ -92,7 +92,9 @@ https://github.com/DARMA-tasking/vt/blob/1237-polling-epoch-task/tests/unit/acti
 
 The key observation is that we want to enqueue an action after the `sort` event completes. However, this operation should not be inserted in the chain. Instead, it's a "hanging dependency" that is part of the outer collective epoch, but does not contain downstream dependencies. The `cleanupSort` action will attach after362 the `sort` operation completes it `AsyncOpCUDA`.
 
-4. **`Storable` collection trait** [#1236](https://github.com/DARMA-tasking/vt/pull/1236): this PR implements a general mechanism to store persistent data in a collection. I plan to store streams and device spaces with this mechanism and I think it's generally useful. With this PR, the `StreamableCollection` will look something like this:
+4. **`Storable` collection trait** [#1236](https://github.com/DARMA-tasking/vt/pull/1236): this PR implements a general mechanism to store persistent data in a collection. I plan to store streams and device spaces with this mechanism and I think it's generally useful. 
+
+5. **Streamable collection** (no PR): this code will probably start in the application and possibly make its way to VT at some point.
 
 ```C++
 struct StreamWrapper {
