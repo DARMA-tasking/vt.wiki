@@ -79,3 +79,15 @@ https://github.com/DARMA-tasking/vt/blob/a9484df71a21113c52907961335b4e00ca01beb
 The test including in this PR shows how this operation can be used with MPI operations in the background, allowing for even better integration with MPI:
 
 https://github.com/DARMA-tasking/vt/blob/1237-polling-epoch-task/tests/unit/active/test_async_op.cc
+
+3. **Extending collection chain set** (no PR yet): Based on discussions with Matt, the idea here is to provide an extra cleanup lambda that executes after the async CUDA operations are enqueued by next step. Here's a strawman API for the cleanup.
+
+```C++
+  chains_->nextStep("sort", [=](vt::Index2D idx) {
+    return backend_proxy_(idx).template send<NullMsg, &BackendType::sort>();
+  }).cleanup([=](vt::Index2D idx) {
+    return backend_proxy_(idx).template send<NullMsg, &BackendType::cleanupSort>();
+  }) ;
+```
+
+The key observation is that we want to enqueue an action after the `sort` event completes. However, this operation should not be inserted in the chain. Instead, it's a "hanging dependency" that is part of the outer collective epoch, but does not contain downstream dependencies. The `cleanupSort` action will attach after the `sort` operation completes it `AsyncOpCUDA`.
