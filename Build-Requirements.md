@@ -25,6 +25,8 @@ These are chosen due to usage in research and HPC builds. It is recommended to u
 * IBM compilers (xlc) (??)
 
 The list of supported compilers (and minimum versions) can change with newer VT releases.
+### Build time history
+![](build_times.png)
 
 ### Current Build Status Configurations
 
