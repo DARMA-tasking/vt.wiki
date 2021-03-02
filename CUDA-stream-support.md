@@ -18,7 +18,7 @@ The CUDA event API allows asynchronous polling of events which simplifies the im
     }
 ```
 
-The Kokkos `DeviceSpace()` has the attached stream (passed during construction), but Kokkos does not allow the extraction of the stream from the device space. Thus, we will need to store both to use events until Kokkos provides an API for accessing that private data member.
+The Kokkos `DeviceSpace()` has the attached stream (passed during construction), which can be retrieved using the `cuda_stream()` method.
 
 Beyond this, CUDA provides `cudaStreamWaitEvent(stream , event)`, which tells CUDA to halt progress on `stream` until the `event` is complete. Users can actually enqueue future operations for the stream, but they are automatically held back by CUDA until the `event` completions. This allows the creation of cross-dependencies for different streams. This API is currently not planning to be supported in the initial implementation, but might be needed later for more complex dependencies.
 
