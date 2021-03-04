@@ -77,6 +77,10 @@ You can use `vt_asan_enabled` (CMake), `VT_ASAN_ENABLED` (build script) or `VT_A
 
 ## Arm DDT (Allinea DDT)
 
+## heaptrack
+[heaptrack](https://github.com/KDE/heaptrack) is a simple heap memory profiler with low time and memory overhead.
+* see it in use when fixing bug in `checkpoint`: [checkpoint#180](https://github.com/DARMA-tasking/checkpoint/issues/180) 
+* [comparison with Valgrind's massif](https://github.com/KDE/heaptrack#comparison-to-valgrinds-massif)
 
 ***
 ## References
