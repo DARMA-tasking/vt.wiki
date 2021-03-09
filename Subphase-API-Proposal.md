@@ -45,5 +45,11 @@ The calls will be stateful calls on the chain set that will start/stop a new sub
   void CollectionChainSet::startCollectiveSubphase(std::string const& label);
   void CollectionChainSet::endCollectiveSubphase(std::string const& label);
 ```
+## Regular epochs and subphases
 
+I propose we add two calls:
 
+```C++
+  vt::runInEpochCollectiveSubphase(std::string const& label, Callable&& action);
+  vt::runInEpochRootedSubphase(std::string const& label, Callable&& action);
+```
