@@ -2,6 +2,11 @@ Now that we have the PR [#1255](https://github.com/DARMA-tasking/vt/pull/1255) f
 
 There are two elements to the design. First, is the interaction with `vt::CollectionChainSet`; second, the pure epoch variant:
 
+## Potential Problems
+  * How do we deal with nesting? It's definitely possible to end up with nested subphases because epochs can be easily nested. Do we need to keep a stack of live subphases? That starts to sound complicated.
+  * Potential conflicts in names between rooted and collective subphase labels. Right now, they are handled individually so they will be distinct IDs in the output file.
+  * How do we represent work that doesn't end up in a subphase when other work is in a subphase. Should be have a default "null" subphase that means it wasn't assigned to one?
+
 ## CollectionChainSet
 
 ### nextStep
