@@ -1,250 +1,250 @@
 Analyzing build trace from 'vt-build'...
 **** Time summary:
 Compilation (795 times):
-  Parsing (frontend):         2713.4 s
-  Codegen & opts (backend):   5284.6 s
+  Parsing (frontend):         3287.1 s
+  Codegen & opts (backend):   5836.0 s
 
 **** Files that took longest to parse (compiler frontend):
- 22942 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_construct_no_idx.extended.cc.o
- 21052 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_broadcast.extended.cc.o
- 20603 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_send.extended.cc.o
- 17771 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_index_types.extended.cc.o
- 14213 ms: build/vt/tests/CMakeFiles/termination_basic.dir/unit/termination/test_term_dep_send_chain.cc.o
- 13801 ms: build/vt/tests/CMakeFiles/rdma_extended.dir/unit/rdma/test_rdma_collection_handle.extended.cc.o
- 12743 ms: build/vt/tests/CMakeFiles/rdma_extended.dir/unit/rdma/test_rdma_static_sub_handle.extended.cc.o
- 12601 ms: build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_reduce_collection.cc.o
- 12297 ms: build/vt/examples/CMakeFiles/tutorial.dir/tutorial.cc.o
- 12104 ms: build/vt/examples/collection/CMakeFiles/jacobi2d_vt.dir/jacobi2d_vt.cc.o
+ 26874 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_construct_no_idx.extended.cc.o
+ 26417 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_broadcast.extended.cc.o
+ 24437 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_send.extended.cc.o
+ 20367 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_index_types.extended.cc.o
+ 17347 ms: build/vt/tests/CMakeFiles/rdma_extended.dir/unit/rdma/test_rdma_collection_handle.extended.cc.o
+ 17046 ms: build/vt/tests/CMakeFiles/termination_basic.dir/unit/termination/test_term_dep_send_chain.cc.o
+ 16189 ms: build/vt/src/CMakeFiles/vt.dir/vt/runtime/runtime.cc.o
+ 16161 ms: build/vt/tests/CMakeFiles/rdma_extended.dir/unit/rdma/test_rdma_static_sub_handle.extended.cc.o
+ 16020 ms: build/vt/examples/CMakeFiles/tutorial.dir/tutorial.cc.o
+ 15298 ms: build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_construct.cc.o
 
 **** Files that took longest to codegen (compiler backend):
-159995 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_construct_no_idx.extended.cc.o
-141804 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_send.extended.cc.o
-141488 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_broadcast.extended.cc.o
-116994 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_index_types.extended.cc.o
- 75959 ms: build/vt/tests/CMakeFiles/termination_basic.dir/unit/termination/test_term_dep_send_chain.cc.o
- 75480 ms: build/vt/examples/CMakeFiles/tutorial.dir/tutorial.cc.o
- 74975 ms: build/vt/tests/CMakeFiles/rdma_extended.dir/unit/rdma/test_rdma_collection_handle.extended.cc.o
- 70169 ms: build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_construct.cc.o
- 69718 ms: build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_reduce_collection.cc.o
- 63631 ms: build/vt/tests/CMakeFiles/rdma_extended.dir/unit/rdma/test_rdma_static_sub_handle.extended.cc.o
+168659 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_construct_no_idx.extended.cc.o
+159490 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_send.extended.cc.o
+151047 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_broadcast.extended.cc.o
+129226 ms: build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_index_types.extended.cc.o
+ 84684 ms: build/vt/tests/CMakeFiles/termination_basic.dir/unit/termination/test_term_dep_send_chain.cc.o
+ 82373 ms: build/vt/tests/CMakeFiles/rdma_extended.dir/unit/rdma/test_rdma_collection_handle.extended.cc.o
+ 82312 ms: build/vt/examples/CMakeFiles/tutorial.dir/tutorial.cc.o
+ 76260 ms: build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_construct.cc.o
+ 74909 ms: build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_reduce_collection.cc.o
+ 72245 ms: build/vt/tests/CMakeFiles/rdma_extended.dir/unit/rdma/test_rdma_static_sub_handle.extended.cc.o
 
 **** Templates that took longest to instantiate:
-101292 ms: checkpoint::instantiateObjSerializer<vt::runtime::component::detail:... (358 times, avg 282 ms)
-101237 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 282 ms)
- 98103 ms: fmt::v7::detail::vformat_to<char> (393 times, avg 249 ms)
- 72881 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 203 ms)
- 57736 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 161 ms)
- 57537 ms: fmt::v7::detail::format_handler<fmt::v7::detail::buffer_appender<cha... (393 times, avg 146 ms)
- 55010 ms: vt::location::EntityLocationCoord<int>::EntityLocationCoord (488 times, avg 112 ms)
- 46619 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 130 ms)
- 44950 ms: std::make_unique<vt::location::EntityLocationCoord<int>> (244 times, avg 184 ms)
- 31584 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 88 ms)
- 30675 ms: vt::messaging::MsgSharedPtr<vt::messaging::ActiveMsg<vt::messaging::... (306 times, avg 100 ms)
- 30618 ms: vt::messaging::MsgSharedPtr<vt::messaging::ActiveMsg<vt::messaging::... (309 times, avg 99 ms)
- 30523 ms: vt::messageRef<vt::messaging::ActiveMsg<vt::messaging::ActiveEnvelop... (306 times, avg 99 ms)
- 30019 ms: vt::envelopeRef<vt::messaging::ActiveEnvelope> (306 times, avg 98 ms)
- 29977 ms: vt::location::EntityLocationCoord<unsigned long>::EntityLocationCoord (488 times, avg 61 ms)
- 29668 ms: vt::debug::assert::assertOutInfo<short, const char *, const char *, ... (306 times, avg 96 ms)
- 29367 ms: fmt::v7::detail::write<char, std::back_insert_iterator<std::__cxx11:... (786 times, avg 37 ms)
- 28326 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime:... (358 times, avg 79 ms)
- 26809 ms: checkpoint::dispatch::vrt::InstantiateIfPossible<vt::runtime::compon... (358 times, avg 74 ms)
- 26695 ms: checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<vt::runti... (358 times, avg 74 ms)
- 26529 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtim... (358 times, avg 74 ms)
- 20960 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 58 ms)
- 20805 ms: checkpoint::instantiateObjSerializer<vt::vrt::collection::storage::S... (244 times, avg 85 ms)
- 20773 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::vrt::collectio... (244 times, avg 85 ms)
- 18661 ms: checkpoint::operator|<checkpoint::Footprinter, vt::runtime::componen... (358 times, avg 52 ms)
- 18627 ms: checkpoint::dispatch::Traverse::with<vt::runtime::component::detail:... (358 times, avg 52 ms)
- 17710 ms: checkpoint::dispatch::SerializerDispatchByte<checkpoint::Footprinter... (358 times, avg 49 ms)
- 17430 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprin... (358 times, avg 48 ms)
- 16996 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprin... (358 times, avg 47 ms)
- 16786 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprin... (358 times, avg 46 ms)
+127842 ms: checkpoint::instantiateObjSerializer<vt::runtime::component::detail:... (358 times, avg 357 ms)
+127771 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 356 ms)
+118145 ms: fmt::v7::detail::vformat_to<char> (393 times, avg 300 ms)
+ 91263 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 254 ms)
+ 71683 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 200 ms)
+ 68857 ms: fmt::v7::detail::format_handler<fmt::v7::detail::buffer_appender<cha... (393 times, avg 175 ms)
+ 67548 ms: vt::location::EntityLocationCoord<int>::EntityLocationCoord (488 times, avg 138 ms)
+ 57792 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 161 ms)
+ 53858 ms: std::make_unique<vt::location::EntityLocationCoord<int>> (244 times, avg 220 ms)
+ 39131 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 109 ms)
+ 38114 ms: vt::messaging::MsgSharedPtr<vt::messaging::ActiveMsg<vt::messaging::... (318 times, avg 119 ms)
+ 38097 ms: vt::messaging::MsgSharedPtr<vt::messaging::ActiveMsg<vt::messaging::... (306 times, avg 124 ms)
+ 37947 ms: vt::messageRef<vt::messaging::ActiveMsg<vt::messaging::ActiveEnvelop... (306 times, avg 124 ms)
+ 37398 ms: vt::envelopeRef<vt::messaging::ActiveEnvelope> (306 times, avg 122 ms)
+ 37040 ms: vt::debug::assert::assertOutInfo<short, const char *, const char *, ... (306 times, avg 121 ms)
+ 36703 ms: vt::location::EntityLocationCoord<unsigned long>::EntityLocationCoord (488 times, avg 75 ms)
+ 36456 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime:... (358 times, avg 101 ms)
+ 34603 ms: fmt::v7::detail::write<char, std::back_insert_iterator<std::__cxx11:... (786 times, avg 44 ms)
+ 34534 ms: checkpoint::dispatch::vrt::InstantiateIfPossible<vt::runtime::compon... (358 times, avg 96 ms)
+ 34426 ms: checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<vt::runti... (358 times, avg 96 ms)
+ 34214 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtim... (358 times, avg 95 ms)
+ 26492 ms: checkpoint::instantiateObjSerializer<vt::vrt::collection::storage::S... (244 times, avg 108 ms)
+ 26440 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::vrt::collectio... (244 times, avg 108 ms)
+ 26166 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::compo... (358 times, avg 73 ms)
+ 24208 ms: checkpoint::operator|<checkpoint::Footprinter, vt::runtime::componen... (358 times, avg 67 ms)
+ 24169 ms: checkpoint::dispatch::Traverse::with<vt::runtime::component::detail:... (358 times, avg 67 ms)
+ 22919 ms: checkpoint::dispatch::SerializerDispatchByte<checkpoint::Footprinter... (358 times, avg 64 ms)
+ 22648 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprin... (358 times, avg 63 ms)
+ 22153 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprin... (358 times, avg 61 ms)
+ 21866 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprin... (358 times, avg 61 ms)
 
 **** Template sets that took longest to instantiate:
-302644 ms: std::unordered_map<$> (22623 times, avg 13 ms)
-280670 ms: std::_Hashtable<$> (23713 times, avg 11 ms)
-186081 ms: std::unique_ptr<$> (16118 times, avg 11 ms)
-163645 ms: std::__uniq_ptr_impl<$> (16118 times, avg 10 ms)
-159983 ms: std::__detail::_Hashtable_alloc<$> (23713 times, avg 6 ms)
-135382 ms: std::tuple<$> (29101 times, avg 4 ms)
-134474 ms: std::pair<$> (29451 times, avg 4 ms)
-124855 ms: checkpoint::instantiateObjSerializer<$> (614 times, avg 203 ms)
-124766 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register (614 times, avg 203 ms)
-124333 ms: checkpoint::dispatch::Traverse::with<$> (4981 times, avg 24 ms)
-124219 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$> (4298 times, avg 28 ms)
-122050 ms: std::__and_<$> (76271 times, avg 1 ms)
-121619 ms: std::__detail::_Hash_node<$> (22638 times, avg 5 ms)
-120932 ms: std::__detail::_Hash_node_value_base<$> (22637 times, avg 5 ms)
-119581 ms: __gnu_cxx::__aligned_buffer<$> (22641 times, avg 5 ms)
-119543 ms: std::make_unique<$> (3851 times, avg 31 ms)
-114855 ms: checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$> (4969 times, avg 23 ms)
-110038 ms: checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$> (3275 times, avg 33 ms)
-108445 ms: checkpoint::dispatch::BasicDispatcher<$>::serializeIntrusive (3197 times, avg 33 ms)
-103606 ms: checkpoint::dispatch::vrt::InstantiateIfPossible<$>::registerIt (4298 times, avg 24 ms)
-102259 ms: checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<$> (4298 times, avg 23 ms)
-100130 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Regist... (4298 times, avg 23 ms)
- 98103 ms: fmt::v7::detail::vformat_to<$> (393 times, avg 249 ms)
- 83237 ms: testing::internal::TypeParameterizedTestSuite<$>::Register (21 times, avg 3963 ms)
- 83202 ms: testing::internal::TypeParameterizedTest<$>::Register (38 times, avg 2189 ms)
- 82843 ms: testing::internal::TestFactoryImpl<$>::CreateTest (156 times, avg 531 ms)
- 79736 ms: vt::vrt::collection::CollectionManager::construct<$> (46 times, avg 1733 ms)
- 78950 ms: vt::vrt::collection::CollectionManager::constructMap<$> (46 times, avg 1716 ms)
- 78279 ms: vt::messaging::ActiveMessenger::sendMsg<$> (1428 times, avg 54 ms)
- 76413 ms: vt::vrt::collection::CollectionBase<$>::migrate (66 times, avg 1157 ms)
+352165 ms: std::unordered_map<$> (22623 times, avg 15 ms)
+326939 ms: std::_Hashtable<$> (23713 times, avg 13 ms)
+229789 ms: std::unique_ptr<$> (16118 times, avg 14 ms)
+202771 ms: std::__uniq_ptr_impl<$> (16118 times, avg 12 ms)
+189469 ms: std::__detail::_Hashtable_alloc<$> (23713 times, avg 7 ms)
+168772 ms: std::__and_<$> (105293 times, avg 1 ms)
+162820 ms: std::tuple<$> (29101 times, avg 5 ms)
+160706 ms: std::pair<$> (29451 times, avg 5 ms)
+157301 ms: checkpoint::instantiateObjSerializer<$> (614 times, avg 256 ms)
+157177 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register (614 times, avg 255 ms)
+156445 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$> (4298 times, avg 36 ms)
+155443 ms: checkpoint::dispatch::Traverse::with<$> (4986 times, avg 31 ms)
+146028 ms: std::__detail::_Hash_node<$> (22643 times, avg 6 ms)
+145275 ms: std::make_unique<$> (4240 times, avg 34 ms)
+145124 ms: std::__detail::_Hash_node_value_base<$> (22641 times, avg 6 ms)
+143621 ms: __gnu_cxx::__aligned_buffer<$> (22659 times, avg 6 ms)
+143156 ms: checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$> (4969 times, avg 28 ms)
+137134 ms: checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$> (3358 times, avg 40 ms)
+135006 ms: checkpoint::dispatch::BasicDispatcher<$>::serializeIntrusive (3205 times, avg 42 ms)
+130044 ms: checkpoint::dispatch::vrt::InstantiateIfPossible<$>::registerIt (4298 times, avg 30 ms)
+128409 ms: checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<$> (4298 times, avg 29 ms)
+125932 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Regist... (4298 times, avg 29 ms)
+118145 ms: fmt::v7::detail::vformat_to<$> (393 times, avg 300 ms)
+ 99186 ms: testing::internal::TypeParameterizedTestSuite<$>::Register (21 times, avg 4723 ms)
+ 99170 ms: testing::internal::TypeParameterizedTest<$>::Register (38 times, avg 2609 ms)
+ 98673 ms: testing::internal::TestFactoryImpl<$>::CreateTest (157 times, avg 628 ms)
+ 97497 ms: vt::messaging::ActiveMessenger::sendMsg<$> (1446 times, avg 67 ms)
+ 94285 ms: vt::vrt::collection::CollectionManager::construct<$> (46 times, avg 2049 ms)
+ 93353 ms: vt::vrt::collection::CollectionManager::constructMap<$> (46 times, avg 2029 ms)
+ 93239 ms: vt::vrt::collection::CollectionBase<$>::migrate (66 times, avg 1412 ms)
 
 **** Functions that took longest to compile:
- 22151 ms: void fmt::v7::detail::fallback_format<double>(double, int, bool, fmt... (../../tests/unit/main.cc)
- 10484 ms: void fmt::v7::detail::fallback_format<long double>(long double, int,... (../../tests/unit/main.cc)
-  8457 ms: std::enable_if<(std::tuple_size<std::tuple<short, char const*> >::va... (../../tests/unit/main.cc)
-  7696 ms: fmt::v7::detail::vformat[abi:cxx11](fmt::v7::basic_string_view<char>... (../../tests/unit/main.cc)
-  7075 ms: char const* fmt::v7::detail::parse_replacement_field<char, fmt::v7::... (../../tests/unit/main.cc)
-  7029 ms: int fmt::v7::detail::format_float<double>(double, int, fmt::v7::deta... (../../tests/unit/main.cc)
-  6970 ms: fmt::v7::detail::dragonbox::decimal_fp<double> fmt::v7::detail::drag... (../../tests/unit/main.cc)
-  6035 ms: fmt::v7::detail::int_writer<fmt::v7::detail::buffer_appender<char>, ... (../../tests/unit/main.cc)
-  5608 ms: fmt::v7::detail::int_writer<fmt::v7::detail::buffer_appender<char>, ... (../../tests/unit/main.cc)
-  5552 ms: void fmt::v7::detail::vformat_to<char>(fmt::v7::detail::buffer<char>... (../../tests/unit/main.cc)
-  5452 ms: fmt::v7::detail::int_writer<fmt::v7::detail::buffer_appender<char>, ... (../../tests/unit/main.cc)
-  4925 ms: std::back_insert_iterator<std::__cxx11::basic_string<char, std::char... (../../tests/unit/main.cc)
-  4719 ms: std::back_insert_iterator<std::__cxx11::basic_string<char, std::char... (../../tests/unit/main.cc)
-  4705 ms: fmt::v7::detail::bigint::divmod_assign(fmt::v7::detail::bigint const&) (../../tests/unit/main.cc)
-  4491 ms: fmt::v7::detail::format_handler<fmt::v7::detail::buffer_appender<cha... (../../tests/unit/main.cc)
-  4249 ms: std::back_insert_iterator<std::__cxx11::basic_string<char, std::char... (../../tests/unit/main.cc)
-  4022 ms: fmt::v7::detail::bigint::square() (../../tests/unit/main.cc)
-  3571 ms: int fmt::v7::detail::snprintf_float<long double>(long double, int, f... (../../tests/unit/main.cc)
-  3409 ms: int fmt::v7::detail::snprintf_float<double>(double, int, fmt::v7::de... (../../tests/unit/main.cc)
-  3283 ms: fmt::v7::detail::dragonbox::decimal_fp<float> fmt::v7::detail::drago... (../../tests/unit/main.cc)
-  3093 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write_float<... (../../tests/unit/main.cc)
-  3080 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write_float<... (../../tests/unit/main.cc)
-  2945 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write_float<... (../../tests/unit/main.cc)
-  2933 ms: std::back_insert_iterator<std::__cxx11::basic_string<char, std::char... (../../tests/unit/main.cc)
-  2925 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write<char, ... (../../tests/unit/main.cc)
-  2716 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write<char, ... (../../tests/unit/main.cc)
-  2647 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write<char, ... (../../tests/unit/main.cc)
-  2613 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write<char, ... (../../tests/unit/main.cc)
-  2586 ms: vt::debug::proc[abi:cxx11](short const&) (../../tests/unit/main.cc)
-  2500 ms: vt::runtime::Runtime::printStartupBanner() (../../src/vt/runtime/runtime_banner.cc)
+ 24730 ms: void fmt::v7::detail::fallback_format<double>(double, int, bool, fmt... (../../tests/unit/main.cc)
+ 12077 ms: void fmt::v7::detail::fallback_format<long double>(long double, int,... (../../tests/unit/main.cc)
+  9336 ms: std::enable_if<(std::tuple_size<std::tuple<short, char const*> >::va... (../../tests/unit/main.cc)
+  8718 ms: fmt::v7::detail::vformat[abi:cxx11](fmt::v7::basic_string_view<char>... (../../tests/unit/main.cc)
+  8314 ms: char const* fmt::v7::detail::parse_replacement_field<char, fmt::v7::... (../../tests/unit/main.cc)
+  8079 ms: fmt::v7::detail::dragonbox::decimal_fp<double> fmt::v7::detail::drag... (../../tests/unit/main.cc)
+  7378 ms: int fmt::v7::detail::format_float<double>(double, int, fmt::v7::deta... (../../tests/unit/main.cc)
+  7122 ms: fmt::v7::detail::int_writer<fmt::v7::detail::buffer_appender<char>, ... (../../tests/unit/main.cc)
+  6547 ms: void fmt::v7::detail::vformat_to<char>(fmt::v7::detail::buffer<char>... (../../tests/unit/main.cc)
+  6378 ms: fmt::v7::detail::int_writer<fmt::v7::detail::buffer_appender<char>, ... (../../tests/unit/main.cc)
+  6287 ms: fmt::v7::detail::int_writer<fmt::v7::detail::buffer_appender<char>, ... (../../tests/unit/main.cc)
+  5479 ms: std::back_insert_iterator<std::__cxx11::basic_string<char, std::char... (../../tests/unit/main.cc)
+  5477 ms: fmt::v7::detail::bigint::divmod_assign(fmt::v7::detail::bigint const&) (../../tests/unit/main.cc)
+  5465 ms: std::back_insert_iterator<std::__cxx11::basic_string<char, std::char... (../../tests/unit/main.cc)
+  5149 ms: fmt::v7::detail::format_handler<fmt::v7::detail::buffer_appender<cha... (../../tests/unit/main.cc)
+  4664 ms: std::back_insert_iterator<std::__cxx11::basic_string<char, std::char... (../../tests/unit/main.cc)
+  4541 ms: fmt::v7::detail::bigint::square() (../../tests/unit/main.cc)
+  4264 ms: int fmt::v7::detail::snprintf_float<long double>(long double, int, f... (../../tests/unit/main.cc)
+  4231 ms: int fmt::v7::detail::snprintf_float<double>(double, int, fmt::v7::de... (../../tests/unit/main.cc)
+  3769 ms: fmt::v7::detail::dragonbox::decimal_fp<float> fmt::v7::detail::drago... (../../tests/unit/main.cc)
+  3517 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write_float<... (../../tests/unit/main.cc)
+  3471 ms: std::back_insert_iterator<std::__cxx11::basic_string<char, std::char... (../../tests/unit/main.cc)
+  3439 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write_float<... (../../tests/unit/main.cc)
+  3318 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write_float<... (../../tests/unit/main.cc)
+  3040 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write<char, ... (../../tests/unit/main.cc)
+  2992 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write<char, ... (../../tests/unit/main.cc)
+  2988 ms: vt::runtime::Runtime::printStartupBanner() (../../src/vt/runtime/runtime_banner.cc)
+  2886 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write<char, ... (../../tests/unit/main.cc)
+  2775 ms: vt::debug::proc[abi:cxx11](short const&) (../../tests/unit/main.cc)
+  2730 ms: fmt::v7::detail::buffer_appender<char> fmt::v7::detail::write<char, ... (../../tests/unit/main.cc)
 
 **** Function sets that took longest to compile / optimize:
- 80557 ms: void fmt::v7::detail::fallback_format<$>(double, int, bool, fmt::v7:... (530 times, avg 151 ms)
- 79348 ms: std::enable_if<$>::type vt::debug::assert::assertOutInfo<$>(bool, st... (804 times, avg 98 ms)
- 62003 ms: fmt::v7::detail::int_writer<$>::on_num() (1549 times, avg 40 ms)
- 42773 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Regist... (3114 times, avg 13 ms)
- 38384 ms: void fmt::v7::detail::fallback_format<$>(long double, int, bool, fmt... (530 times, avg 72 ms)
- 34450 ms: std::back_insert_iterator<$> fmt::v7::detail::write_float<$>(std::ba... (625 times, avg 55 ms)
- 32167 ms: vt::util::error::PrinterNameValue<$>::make[abi:cxx11](std::tuple<$> ... (2322 times, avg 13 ms)
- 30779 ms: std::_Hashtable<$>::_M_insert_unique_node(unsigned long, unsigned lo... (1695 times, avg 18 ms)
- 27211 ms: fmt::v7::detail::vformat[abi:cxx11](fmt::v7::basic_string_view<$>, f... (225 times, avg 120 ms)
- 25529 ms: char const* fmt::v7::detail::parse_replacement_field<$>(char const*,... (226 times, avg 112 ms)
- 25361 ms: fmt::v7::detail::dragonbox::decimal_fp<$> fmt::v7::detail::dragonbox... (287 times, avg 88 ms)
- 24645 ms: int fmt::v7::detail::format_float<$>(double, int, fmt::v7::detail::f... (356 times, avg 69 ms)
- 22503 ms: vt::auto_registry::RegistrarGen<$>::RegistrarGen() (2234 times, avg 10 ms)
- 22441 ms: fmt::v7::detail::buffer_appender<$> fmt::v7::detail::write_float<$>(... (949 times, avg 23 ms)
- 20328 ms: void fmt::v7::detail::vformat_to<$>(fmt::v7::detail::buffer<$>&, fmt... (225 times, avg 90 ms)
- 20017 ms: std::_Function_base::_Base_manager<$>::_M_manager(std::_Any_data&, s... (7391 times, avg 2 ms)
- 17665 ms: vt::messaging::MsgSharedPtr<$>::get() const (1362 times, avg 12 ms)
- 16126 ms: fmt::v7::detail::format_handler<$>::on_format_specs(int, char const*... (223 times, avg 72 ms)
- 15103 ms: void vt::collective::reduce::Reduce::startReduce<$>(vt::util::adt::A... (296 times, avg 51 ms)
- 15050 ms: std::back_insert_iterator<$> fmt::v7::detail::write_float<$>(std::ba... (285 times, avg 52 ms)
- 13879 ms: void std::vector<$>::_M_realloc_insert<$>(__gnu_cxx::__normal_iterat... (445 times, avg 31 ms)
- 13155 ms: int fmt::v7::detail::snprintf_float<$>(long double, int, fmt::v7::de... (530 times, avg 24 ms)
- 12855 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (64 times, avg 200 ms)
- 12846 ms: int fmt::v7::detail::snprintf_float<$>(double, int, fmt::v7::detail:... (528 times, avg 24 ms)
- 12697 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (62 times, avg 204 ms)
- 12480 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (62 times, avg 201 ms)
- 12239 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (62 times, avg 197 ms)
- 12134 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (63 times, avg 192 ms)
- 11953 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (62 times, avg 192 ms)
- 11850 ms: fmt::v7::detail::dragonbox::decimal_fp<$> fmt::v7::detail::dragonbox... (248 times, avg 47 ms)
+ 89180 ms: void fmt::v7::detail::fallback_format<$>(double, int, bool, fmt::v7:... (530 times, avg 168 ms)
+ 88137 ms: std::enable_if<$>::type vt::debug::assert::assertOutInfo<$>(bool, st... (1028 times, avg 85 ms)
+ 68487 ms: fmt::v7::detail::int_writer<$>::on_num() (1439 times, avg 47 ms)
+ 44943 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Regist... (3113 times, avg 14 ms)
+ 43385 ms: void fmt::v7::detail::fallback_format<$>(long double, int, bool, fmt... (530 times, avg 81 ms)
+ 39323 ms: std::back_insert_iterator<$> fmt::v7::detail::write_float<$>(std::ba... (831 times, avg 47 ms)
+ 35586 ms: vt::util::error::PrinterNameValue<$>::make[abi:cxx11](std::tuple<$> ... (2322 times, avg 15 ms)
+ 33435 ms: std::_Hashtable<$>::_M_insert_unique_node(unsigned long, unsigned lo... (1705 times, avg 19 ms)
+ 30693 ms: fmt::v7::detail::vformat[abi:cxx11](fmt::v7::basic_string_view<$>, f... (226 times, avg 135 ms)
+ 28585 ms: fmt::v7::detail::dragonbox::decimal_fp<$> fmt::v7::detail::dragonbox... (413 times, avg 69 ms)
+ 28423 ms: char const* fmt::v7::detail::parse_replacement_field<$>(char const*,... (229 times, avg 124 ms)
+ 26757 ms: int fmt::v7::detail::format_float<$>(double, int, fmt::v7::detail::f... (410 times, avg 65 ms)
+ 24812 ms: vt::auto_registry::RegistrarGen<$>::RegistrarGen() (2240 times, avg 11 ms)
+ 24715 ms: fmt::v7::detail::buffer_appender<$> fmt::v7::detail::write_float<$>(... (892 times, avg 27 ms)
+ 22708 ms: void fmt::v7::detail::vformat_to<$>(fmt::v7::detail::buffer<$>&, fmt... (225 times, avg 100 ms)
+ 22132 ms: std::_Function_base::_Base_manager<$>::_M_manager(std::_Any_data&, s... (7393 times, avg 2 ms)
+ 19353 ms: vt::messaging::MsgSharedPtr<$>::get() const (1376 times, avg 14 ms)
+ 17873 ms: fmt::v7::detail::format_handler<$>::on_format_specs(int, char const*... (228 times, avg 78 ms)
+ 16754 ms: std::back_insert_iterator<$> fmt::v7::detail::write_float<$>(std::ba... (391 times, avg 42 ms)
+ 16656 ms: void vt::collective::reduce::Reduce::startReduce<$>(vt::util::adt::A... (296 times, avg 56 ms)
+ 15234 ms: int fmt::v7::detail::snprintf_float<$>(long double, int, fmt::v7::de... (522 times, avg 29 ms)
+ 15014 ms: void std::vector<$>::_M_realloc_insert<$>(__gnu_cxx::__normal_iterat... (450 times, avg 33 ms)
+ 14452 ms: int fmt::v7::detail::snprintf_float<$>(double, int, fmt::v7::detail:... (524 times, avg 27 ms)
+ 14011 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (65 times, avg 215 ms)
+ 13785 ms: std::vector<$>::~vector() (2487 times, avg 5 ms)
+ 13770 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (62 times, avg 222 ms)
+ 13678 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (62 times, avg 220 ms)
+ 13609 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (63 times, avg 216 ms)
+ 13526 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (62 times, avg 218 ms)
+ 13408 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)256, (vt::config:... (62 times, avg 216 ms)
 
 *** Expensive headers:
-918895 ms: ../../src/vt/transport.h (included 229 times, avg 4012 ms), included via:
-  param.cc.o  (5046 ms)
-  termination_rooted.cc.o  (5043 ms)
-  rdma_simple_get.cc.o  (4880 ms)
-  test_active_send_large.cc.o  (4857 ms)
-  test_checkpoint.extended.cc.o  (4841 ms)
-  lb_iter.cc.o  (4765 ms)
+1104498 ms: ../../src/vt/transport.h (included 229 times, avg 4823 ms), included via:
+  test_model_persistence_median_last_n.nompi.cc.o  (6086 ms)
+  ring.cc.o  (5949 ms)
+  rdma_simple_get_direct.cc.o  (5921 ms)
+  test_model_naive_persistence.nompi.cc.o  (5893 ms)
+  objgroup.cc.o  (5796 ms)
+  rdma_simple_put_direct.cc.o  (5788 ms)
   ...
 
-630221 ms: ../../tests/unit/test_harness.h (included 200 times, avg 3151 ms), included via:
-  test_objgroup.cc.o test_objgroup_common.h test_parallel_harness.h  (4740 ms)
-  test_storage.cc.o test_parallel_harness.h  (4614 ms)
-  test_termination_action_common.cc.o test_parallel_harness.h  (4486 ms)
-  main.cc.o  (4485 ms)
-  test_invoke.cc.o test_parallel_harness.h  (4482 ms)
-  main.cc.o  (4424 ms)
+756093 ms: ../../tests/unit/test_harness.h (included 200 times, avg 3780 ms), included via:
+  test_termination_action_common.cc.o test_parallel_harness.h  (5763 ms)
+  test_invoke.cc.o test_parallel_harness.h  (5561 ms)
+  test_objgroup.cc.o test_objgroup_common.h test_parallel_harness.h  (5465 ms)
+  test_memory_active.cc.o test_parallel_harness.h  (5292 ms)
+  main.cc.o  (5209 ms)
+  main.cc.o  (5190 ms)
   ...
 
-298698 ms: ../../src/vt/vrt/collection/collection_headers.h (included 230 times, avg 1298 ms), included via:
-  param.cc.o transport.h  (1633 ms)
-  main.cc.o test_harness.h data_message.h transport.h  (1633 ms)
-  hello_world_virtual_context_remote.cc.o transport.h  (1617 ms)
-  main.cc.o test_harness.h data_message.h transport.h  (1569 ms)
-  test_checkpoint.extended.cc.o transport.h  (1567 ms)
-  main.cc.o test_harness.h data_message.h transport.h  (1559 ms)
+358109 ms: ../../src/vt/vrt/collection/collection_headers.h (included 230 times, avg 1556 ms), included via:
+  rdma_simple_get_direct.cc.o transport.h  (1939 ms)
+  main.cc.o test_harness.h data_message.h transport.h  (1889 ms)
+  test_model_naive_persistence.nompi.cc.o transport.h  (1885 ms)
+  test_epoch.nompi.cc.o test_harness.h data_message.h transport.h  (1882 ms)
+  test_histogram_approx.nompi.cc.o test_harness.h data_message.h transport.h  (1881 ms)
+  main.cc.o test_harness.h data_message.h transport.h  (1868 ms)
   ...
 
-285872 ms: ../../src/vt/vrt/collection/manager.h (included 291 times, avg 982 ms), included via:
-  lb_stats.cc.o  (3036 ms)
-  manager.cc.o  (2337 ms)
-  scheduler.cc.o  (1684 ms)
-  main.cc.o test_harness.h data_message.h transport.h collection_headers.h  (1515 ms)
-  hello_world_virtual_context_remote.cc.o transport.h collection_headers.h  (1488 ms)
-  main.cc.o test_harness.h data_message.h transport.h collection_headers.h  (1478 ms)
+342164 ms: ../../src/vt/vrt/collection/manager.h (included 288 times, avg 1188 ms), included via:
+  lb_stats.cc.o  (3569 ms)
+  manager.cc.o  (2811 ms)
+  scheduler.cc.o  (1939 ms)
+  test_epoch.nompi.cc.o test_harness.h data_message.h transport.h collection_headers.h  (1795 ms)
+  main.cc.o test_harness.h data_message.h transport.h collection_headers.h  (1776 ms)
+  rdma_simple_get_direct.cc.o transport.h collection_headers.h  (1743 ms)
   ...
 
-253228 ms: ../../tests/unit/test_parallel_harness.h (included 182 times, avg 1391 ms), included via:
-  test_objgroup.cc.o test_objgroup_common.h  (5191 ms)
-  test_storage.cc.o  (4951 ms)
-  test_invoke.cc.o  (4871 ms)
-  test_termination_action_common.cc.o  (4785 ms)
-  test_invoke.cc.o  (4652 ms)
-  test_phase_management.cc.o  (4339 ms)
+306272 ms: ../../tests/unit/test_parallel_harness.h (included 182 times, avg 1682 ms), included via:
+  test_termination_action_common.cc.o  (6244 ms)
+  test_invoke.cc.o  (6019 ms)
+  test_objgroup.cc.o test_objgroup_common.h  (5885 ms)
+  test_invoke.cc.o  (5578 ms)
+  test_storage.cc.o  (5424 ms)
+  test_memory_active.cc.o  (5324 ms)
   ...
 
-233584 ms: ../../src/vt/config.h (included 392 times, avg 595 ms), included via:
-  collective_scope.cc.o  (1146 ms)
-  pipe_id.cc.o  (1141 ms)
-  callback_anon_tl.cc.o  (1122 ms)
-  hello_world_virtual_context.cc.o transport.h  (1115 ms)
-  rdma_simple_get.cc.o transport.h  (1103 ms)
-  seq_ult_context.cc.o  (1102 ms)
+282479 ms: ../../src/vt/config.h (included 392 times, avg 720 ms), included via:
+  greedylb.cc.o  (1383 ms)
+  transpose.cc.o transport.h  (1356 ms)
+  base_unit.cc.o base_unit.h  (1335 ms)
+  read_lb.cc.o  (1310 ms)
+  rdma_handle.cc.o rdma_handle.h  (1307 ms)
+  comm_overhead.cc.o comm_overhead.h composed_model.h  (1299 ms)
   ...
 
-203695 ms: ../../src/vt/pool/pool.h (included 339 times, avg 600 ms), included via:
-  set_context.cc.o context_attorney.h runtime_headers.h runtime_inst.h runtime_inst.impl.h runtime.h runtime_component_fwd.h sequencer_fwd.h seq_common.h activefn.h message.h message.h  (875 ms)
-  seq_node.cc.o seq_common.h activefn.h message.h message.h  (842 ms)
-  test_handler.cc.o test_parallel_harness.h test_harness.h data_message.h transport.h  (834 ms)
-  test_model_comm_overhead.nompi.cc.o transport.h  (834 ms)
-  test_model_raw_data.nompi.cc.o transport.h  (824 ms)
-  test_pending_send.cc.o test_parallel_harness.h test_harness.h data_message.h transport.h  (815 ms)
+247332 ms: ../../src/vt/pool/pool.h (included 339 times, avg 729 ms), included via:
+  main.cc.o test_harness.h data_message.h transport.h  (1214 ms)
+  rdma_handle.cc.o rdma_handle.h rdma_common.h message.h message.h  (1072 ms)
+  test_async_op.cc.o transport.h  (1017 ms)
+  test_tls.nompi.cc.o test_harness.h data_message.h transport.h  (1014 ms)
+  runtime.cc.o runtime.h runtime_component_fwd.h sequencer_fwd.h seq_common.h activefn.h message.h message.h  (1007 ms)
+  insertable_collection.cc.o transport.h  (1004 ms)
   ...
 
-199099 ms: ../../src/vt/collective/collective_alg.h (included 274 times, avg 726 ms), included via:
-  collective_alg.cc.o  (2347 ms)
-  trace.cc.o  (2156 ms)
-  collective_scope.cc.o  (1673 ms)
-  test_termination_action_callable.extended.cc.o test_termination_action_common.h test_parallel_harness.h test_harness.h data_message.h transport.h  (1046 ms)
-  test_model_persistence_median_last_n.nompi.cc.o transport.h  (1037 ms)
-  test_sequencer_nested.extended.cc.o test_parallel_harness.h test_harness.h data_message.h transport.h  (1037 ms)
+241047 ms: ../../src/vt/collective/collective_alg.h (included 275 times, avg 876 ms), included via:
+  trace.cc.o  (2925 ms)
+  collective_alg.cc.o  (2899 ms)
+  collective_scope.cc.o  (1660 ms)
+  test_collection_group.extended.cc.o test_parallel_harness.h test_harness.h data_message.h transport.h  (1311 ms)
+  main.cc.o test_harness.h data_message.h transport.h  (1308 ms)
+  test_rdma_collection_handle.extended.cc.o transport.h  (1285 ms)
   ...
 
-187575 ms: ../../src/vt/messaging/active.h (included 313 times, avg 599 ms), included via:
-  rdma_collection.cc.o  (2126 ms)
-  async_op.cc.o  (1868 ms)
-  active.cc.o  (1460 ms)
-  trace_user_event.cc.o  (1388 ms)
-  epoch_tags.cc.o  (1198 ms)
-  thread_action.cc.o  (1172 ms)
+226035 ms: ../../src/vt/messaging/active.h (included 308 times, avg 733 ms), included via:
+  async_op.cc.o  (2810 ms)
+  rdma_collection.cc.o  (2628 ms)
+  trace_user_event.cc.o  (2040 ms)
+  active.cc.o  (1722 ms)
+  thread_action.cc.o  (1700 ms)
+  epoch_tags.cc.o  (1574 ms)
   ...
 
-171866 ms: ../../src/vt/runtime/component/component_pack.h (included 356 times, avg 482 ms), included via:
-  component_pack.cc.o  (1207 ms)
-  phase_manager.cc.o phase_manager.h  (1147 ms)
-  mpi_max_tag.cc.o mpi_max_tag.h context.h  (680 ms)
-  test_trace_spec_reader.cc.o transport.h pool.h  (664 ms)
-  set_context.cc.o context_attorney.h runtime_headers.h runtime_inst.h runtime_inst.impl.h runtime.h runtime_component_fwd.h sequencer_fwd.h seq_common.h activefn.h message.h message.h pool.h  (664 ms)
-  test_pending_send.cc.o test_parallel_harness.h test_harness.h data_message.h transport.h pool.h  (652 ms)
+206898 ms: ../../src/vt/runtime/component/component_pack.h (included 355 times, avg 582 ms), included via:
+  component_pack.cc.o  (1592 ms)
+  phase_manager.cc.o phase_manager.h  (1426 ms)
+  main.cc.o test_harness.h data_message.h transport.h pool.h  (934 ms)
+  rdma_handle.cc.o rdma_handle.h rdma_common.h message.h message.h pool.h  (819 ms)
+  test_tls.nompi.cc.o test_harness.h data_message.h transport.h pool.h  (794 ms)
+  test_async_op.cc.o transport.h pool.h  (784 ms)
   ...
 
-  done in 8.8s.
+  done in 10.7s.
