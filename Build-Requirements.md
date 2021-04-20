@@ -1,8 +1,6 @@
 # Language #
 
-VT conforms to C++14.
-
-VT can currently compile with many C++11 compilers as long as `detector` is disabled. The `detector` component provides extra static checks (e.g., type traits enforcement) but is not required for "correctness".
+VT conforms to and requires C++14.
 
 ## Library Dependencies ##
 
