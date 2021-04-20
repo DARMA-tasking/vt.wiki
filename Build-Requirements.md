@@ -11,7 +11,7 @@ The remainder of libraries are all embedded with the proper version in VT's sour
 
 ## Supported Compilers ##
 
-A supported compiler is one which a mainline VT build _SHOULD_ be able to target. Other compilers are expected to work if they sufficiently implement the C++11/14 standard.
+A supported compiler is one which a mainline VT build _SHOULD_ be able to target. Other compilers are expected to work if they sufficiently implement the C++14 standard.
 
 These are chosen due to usage in research and HPC builds. It is recommended to use newer compiler versions whenever possible.
 
