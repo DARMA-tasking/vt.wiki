@@ -53,6 +53,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 * Braden Mailloux
 * Jakub Domagala
 * Jakub Strzeboński
+* Mikołaj Zuzek
 
 # Releases
 
