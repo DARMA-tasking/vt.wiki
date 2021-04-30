@@ -68,6 +68,56 @@ See more at the [Usage](https://github.com/mozilla/rr/wiki/Usage) page.
 
 ## `--vt_pause` argument
 
+## Non-interactive `gdb` at scale
+
+If your bug is only reproducible at scale on an HPC system, you might try running `gdb` non-interactively.  Your command-line would look something like:
+
+`mpiexec <mpiexec-args> <wrapio-script> gdb -x <gdb-command-file> -batch <app-executable>`
+
+Here, `<wrapio-script>` is a script that can separate the output from each MPI process into a separate file.  For OpenMPI, it would be:
+
+```
+#!/bin/bash
+file="output-${OMPI_COMM_WORLD_SIZE}-${OMPI_COMM_WORLD_RANK}.log"
+# for stdout to be line buffered
+stdbuf -oL $@ &>${file}
+```
+
+For Slurm, it would be:
+
+```
+#!/bin/bash
+file="output-${SLURM_NPROCS}-${SLURM_PROCID}.log"
+# for stdout to be line buffered
+stdbuf -oL $@ &>${file}
+```
+
+Your `<gdb-command-file>` lists the `gdb` commands that you want to run, e.g.:
+
+```
+catch throw
+commands
+backtrace
+list
+continue
+end
+catch signal SIGTRAP
+commands
+backtrace
+list
+continue
+end
+catch signal SIGABRT
+commands
+backtrace
+list
+continue
+end
+run <app-args>
+```
+
+where `<app-args>` are the command-line arguments for your executable.
+
 ## Valgrind
 
 ## address sanitizer
