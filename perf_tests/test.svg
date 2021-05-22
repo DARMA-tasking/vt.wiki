@@ -1,0 +1,1180 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" width="1200" height="390" onload="init(evt)" viewBox="0 0 1200 390" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<!-- Flame graph stack visualization. See https://github.com/brendangregg/FlameGraph for latest version, and http://www.brendangregg.com/flamegraphs.html for examples. -->
+<!-- NOTES:  -->
+<defs>
+	<linearGradient id="background" y1="0" y2="1" x1="0" x2="0" >
+		<stop stop-color="#eeeeee" offset="5%" />
+		<stop stop-color="#eeeeb0" offset="95%" />
+	</linearGradient>
+</defs>
+<style type="text/css">
+	text { font-family:Verdana; font-size:12px; fill:rgb(0,0,0); }
+	#search, #ignorecase { opacity:0.1; cursor:pointer; }
+	#search:hover, #search.show, #ignorecase:hover, #ignorecase.show { opacity:1; }
+	#subtitle { text-anchor:middle; font-color:rgb(160,160,160); }
+	#title { text-anchor:middle; font-size:17px}
+	#unzoom { cursor:pointer; }
+	#frames > *:hover { stroke:black; stroke-width:0.5; cursor:pointer; }
+	.hide { display:none; }
+	.parent { opacity:0.5; }
+</style>
+<script type="text/ecmascript">
+<![CDATA[
+	"use strict";
+	var details, searchbtn, unzoombtn, matchedtxt, svg, searching, currentSearchTerm, ignorecase, ignorecaseBtn;
+	function init(evt) {
+		details = document.getElementById("details").firstChild;
+		searchbtn = document.getElementById("search");
+		ignorecaseBtn = document.getElementById("ignorecase");
+		unzoombtn = document.getElementById("unzoom");
+		matchedtxt = document.getElementById("matched");
+		svg = document.getElementsByTagName("svg")[0];
+		searching = 0;
+		currentSearchTerm = null;
+	}
+
+	window.addEventListener("click", function(e) {
+		var target = find_group(e.target);
+		if (target) {
+			if (target.nodeName == "a") {
+				if (e.ctrlKey === false) return;
+				e.preventDefault();
+			}
+			if (target.classList.contains("parent")) unzoom();
+			zoom(target);
+		}
+		else if (e.target.id == "unzoom") unzoom();
+		else if (e.target.id == "search") search_prompt();
+		else if (e.target.id == "ignorecase") toggle_ignorecase();
+	}, false)
+
+	// mouse-over for info
+	// show
+	window.addEventListener("mouseover", function(e) {
+		var target = find_group(e.target);
+		if (target) details.nodeValue = "Function: " + g_to_text(target);
+	}, false)
+
+	// clear
+	window.addEventListener("mouseout", function(e) {
+		var target = find_group(e.target);
+		if (target) details.nodeValue = ' ';
+	}, false)
+
+	// ctrl-F for search
+	window.addEventListener("keydown",function (e) {
+		if (e.keyCode === 114 || (e.ctrlKey && e.keyCode === 70)) {
+			e.preventDefault();
+			search_prompt();
+		}
+	}, false)
+
+	// ctrl-I to toggle case-sensitive search
+	window.addEventListener("keydown",function (e) {
+		if (e.ctrlKey && e.keyCode === 73) {
+			e.preventDefault();
+			toggle_ignorecase();
+		}
+	}, false)
+
+	// functions
+	function find_child(node, selector) {
+		var children = node.querySelectorAll(selector);
+		if (children.length) return children[0];
+		return;
+	}
+	function find_group(node) {
+		var parent = node.parentElement;
+		if (!parent) return;
+		if (parent.id == "frames") return node;
+		return find_group(parent);
+	}
+	function orig_save(e, attr, val) {
+		if (e.attributes["_orig_" + attr] != undefined) return;
+		if (e.attributes[attr] == undefined) return;
+		if (val == undefined) val = e.attributes[attr].value;
+		e.setAttribute("_orig_" + attr, val);
+	}
+	function orig_load(e, attr) {
+		if (e.attributes["_orig_"+attr] == undefined) return;
+		e.attributes[attr].value = e.attributes["_orig_" + attr].value;
+		e.removeAttribute("_orig_"+attr);
+	}
+	function g_to_text(e) {
+		var text = find_child(e, "title").firstChild.nodeValue;
+		return (text)
+	}
+	function g_to_func(e) {
+		var func = g_to_text(e);
+		// if there's any manipulation we want to do to the function
+		// name before it's searched, do it here before returning.
+		return (func);
+	}
+	function update_text(e) {
+		var r = find_child(e, "rect");
+		var t = find_child(e, "text");
+		var w = parseFloat(r.attributes.width.value) -3;
+		var txt = find_child(e, "title").textContent.replace(/\([^(]*\)$/,"");
+		t.attributes.x.value = parseFloat(r.attributes.x.value) + 3;
+
+		// Smaller than this size won't fit anything
+		if (w < 2 * 12 * 0.59) {
+			t.textContent = "";
+			return;
+		}
+
+		t.textContent = txt;
+		// Fit in full text width
+		if (/^ *$/.test(txt) || t.getSubStringLength(0, txt.length) < w)
+			return;
+
+		for (var x = txt.length - 2; x > 0; x--) {
+			if (t.getSubStringLength(0, x + 2) <= w) {
+				t.textContent = txt.substring(0, x) + "..";
+				return;
+			}
+		}
+		t.textContent = "";
+	}
+
+	// zoom
+	function zoom_reset(e) {
+		if (e.attributes != undefined) {
+			orig_load(e, "x");
+			orig_load(e, "width");
+		}
+		if (e.childNodes == undefined) return;
+		for (var i = 0, c = e.childNodes; i < c.length; i++) {
+			zoom_reset(c[i]);
+		}
+	}
+	function zoom_child(e, x, ratio) {
+		if (e.attributes != undefined) {
+			if (e.attributes.x != undefined) {
+				orig_save(e, "x");
+				e.attributes.x.value = (parseFloat(e.attributes.x.value) - x - 10) * ratio + 10;
+				if (e.tagName == "text")
+					e.attributes.x.value = find_child(e.parentNode, "rect[x]").attributes.x.value + 3;
+			}
+			if (e.attributes.width != undefined) {
+				orig_save(e, "width");
+				e.attributes.width.value = parseFloat(e.attributes.width.value) * ratio;
+			}
+		}
+
+		if (e.childNodes == undefined) return;
+		for (var i = 0, c = e.childNodes; i < c.length; i++) {
+			zoom_child(c[i], x - 10, ratio);
+		}
+	}
+	function zoom_parent(e) {
+		if (e.attributes) {
+			if (e.attributes.x != undefined) {
+				orig_save(e, "x");
+				e.attributes.x.value = 10;
+			}
+			if (e.attributes.width != undefined) {
+				orig_save(e, "width");
+				e.attributes.width.value = parseInt(svg.width.baseVal.value) - (10 * 2);
+			}
+		}
+		if (e.childNodes == undefined) return;
+		for (var i = 0, c = e.childNodes; i < c.length; i++) {
+			zoom_parent(c[i]);
+		}
+	}
+	function zoom(node) {
+		var attr = find_child(node, "rect").attributes;
+		var width = parseFloat(attr.width.value);
+		var xmin = parseFloat(attr.x.value);
+		var xmax = parseFloat(xmin + width);
+		var ymin = parseFloat(attr.y.value);
+		var ratio = (svg.width.baseVal.value - 2 * 10) / width;
+
+		// XXX: Workaround for JavaScript float issues (fix me)
+		var fudge = 0.0001;
+
+		unzoombtn.classList.remove("hide");
+
+		var el = document.getElementById("frames").children;
+		for (var i = 0; i < el.length; i++) {
+			var e = el[i];
+			var a = find_child(e, "rect").attributes;
+			var ex = parseFloat(a.x.value);
+			var ew = parseFloat(a.width.value);
+			var upstack;
+			// Is it an ancestor
+			if (0 == 0) {
+				upstack = parseFloat(a.y.value) > ymin;
+			} else {
+				upstack = parseFloat(a.y.value) < ymin;
+			}
+			if (upstack) {
+				// Direct ancestor
+				if (ex <= xmin && (ex+ew+fudge) >= xmax) {
+					e.classList.add("parent");
+					zoom_parent(e);
+					update_text(e);
+				}
+				// not in current path
+				else
+					e.classList.add("hide");
+			}
+			// Children maybe
+			else {
+				// no common path
+				if (ex < xmin || ex + fudge >= xmax) {
+					e.classList.add("hide");
+				}
+				else {
+					zoom_child(e, xmin, ratio);
+					update_text(e);
+				}
+			}
+		}
+		search();
+	}
+	function unzoom() {
+		unzoombtn.classList.add("hide");
+		var el = document.getElementById("frames").children;
+		for(var i = 0; i < el.length; i++) {
+			el[i].classList.remove("parent");
+			el[i].classList.remove("hide");
+			zoom_reset(el[i]);
+			update_text(el[i]);
+		}
+		search();
+	}
+
+	// search
+	function toggle_ignorecase() {
+		ignorecase = !ignorecase;
+		if (ignorecase) {
+			ignorecaseBtn.classList.add("show");
+		} else {
+			ignorecaseBtn.classList.remove("show");
+		}
+		reset_search();
+		search();
+	}
+	function reset_search() {
+		var el = document.querySelectorAll("#frames rect");
+		for (var i = 0; i < el.length; i++) {
+			orig_load(el[i], "fill")
+		}
+	}
+	function search_prompt() {
+		if (!searching) {
+			var term = prompt("Enter a search term (regexp " +
+			    "allowed, eg: ^ext4_)"
+			    + (ignorecase ? ", ignoring case" : "")
+			    + "\nPress Ctrl-i to toggle case sensitivity", "");
+			if (term != null) {
+				currentSearchTerm = term;
+				search();
+			}
+		} else {
+			reset_search();
+			searching = 0;
+			currentSearchTerm = null;
+			searchbtn.classList.remove("show");
+			searchbtn.firstChild.nodeValue = "Search"
+			matchedtxt.classList.add("hide");
+			matchedtxt.firstChild.nodeValue = ""
+		}
+	}
+	function search(term) {
+		if (currentSearchTerm === null) return;
+		var term = currentSearchTerm;
+
+		var re = new RegExp(term, ignorecase ? 'i' : '');
+		var el = document.getElementById("frames").children;
+		var matches = new Object();
+		var maxwidth = 0;
+		for (var i = 0; i < el.length; i++) {
+			var e = el[i];
+			var func = g_to_func(e);
+			var rect = find_child(e, "rect");
+			if (func == null || rect == null)
+				continue;
+
+			// Save max width. Only works as we have a root frame
+			var w = parseFloat(rect.attributes.width.value);
+			if (w > maxwidth)
+				maxwidth = w;
+
+			if (func.match(re)) {
+				// highlight
+				var x = parseFloat(rect.attributes.x.value);
+				orig_save(rect, "fill");
+				rect.attributes.fill.value = "rgb(230,0,230)";
+
+				// remember matches
+				if (matches[x] == undefined) {
+					matches[x] = w;
+				} else {
+					if (w > matches[x]) {
+						// overwrite with parent
+						matches[x] = w;
+					}
+				}
+				searching = 1;
+			}
+		}
+		if (!searching)
+			return;
+
+		searchbtn.classList.add("show");
+		searchbtn.firstChild.nodeValue = "Reset Search";
+
+		// calculate percent matched, excluding vertical overlap
+		var count = 0;
+		var lastx = -1;
+		var lastw = 0;
+		var keys = Array();
+		for (k in matches) {
+			if (matches.hasOwnProperty(k))
+				keys.push(k);
+		}
+		// sort the matched frames by their x location
+		// ascending, then width descending
+		keys.sort(function(a, b){
+			return a - b;
+		});
+		// Step through frames saving only the biggest bottom-up frames
+		// thanks to the sort order. This relies on the tree property
+		// where children are always smaller than their parents.
+		var fudge = 0.0001;	// JavaScript floating point
+		for (var k in keys) {
+			var x = parseFloat(keys[k]);
+			var w = matches[keys[k]];
+			if (x >= lastx + lastw - fudge) {
+				count += w;
+				lastx = x;
+				lastw = w;
+			}
+		}
+		// display matched percent
+		matchedtxt.classList.remove("hide");
+		var pct = 100 * count / maxwidth;
+		if (pct != 100) pct = pct.toFixed(1)
+		matchedtxt.firstChild.nodeValue = "Matched: " + pct + "%";
+	}
+]]>
+</script>
+<rect x="0.0" y="0" width="1200.0" height="390.0" fill="url(#background)"  />
+<text id="title" x="600.00" y="24" >Flame Graph</text>
+<text id="details" x="10.00" y="373" > </text>
+<text id="unzoom" x="10.00" y="24" class="hide">Reset Zoom</text>
+<text id="search" x="1090.00" y="24" >Search</text>
+<text id="ignorecase" x="1174.00" y="24" >ic</text>
+<text id="matched" x="1090.00" y="373" > </text>
+<g id="frames">
+<g >
+<title>_IO_file_underflow (1 samples, 0.09%)</title><rect x="1171.8" y="149" width="1.1" height="15.0" fill="rgb(240,149,2)" rx="2" ry="2" />
+<text  x="1174.83" y="159.5" ></text>
+</g>
+<g >
+<title>strdup (30 samples, 2.72%)</title><rect x="912.1" y="277" width="32.1" height="15.0" fill="rgb(252,49,34)" rx="2" ry="2" />
+<text  x="915.10" y="287.5" >st..</text>
+</g>
+<g >
+<title>strdup (14 samples, 1.27%)</title><rect x="950.6" y="277" width="14.9" height="15.0" fill="rgb(206,106,54)" rx="2" ry="2" />
+<text  x="953.58" y="287.5" ></text>
+</g>
+<g >
+<title>HYDU_int_to_str_pad (string.c) (16 samples, 1.45%)</title><rect x="787.0" y="277" width="17.1" height="15.0" fill="rgb(215,131,5)" rx="2" ry="2" />
+<text  x="790.05" y="287.5" ></text>
+</g>
+<g >
+<title>getifaddrs (6 samples, 0.54%)</title><rect x="1178.2" y="293" width="6.5" height="15.0" fill="rgb(217,187,0)" rx="2" ry="2" />
+<text  x="1181.24" y="303.5" ></text>
+</g>
+<g >
+<title>fn_put (pmiserv_pmi_v1.c) (8 samples, 0.72%)</title><rect x="1082.0" y="245" width="8.6" height="15.0" fill="rgb(242,69,5)" rx="2" ry="2" />
+<text  x="1085.05" y="255.5" ></text>
+</g>
+<g >
+<title>HYDU_append_env_str_to_list (env.c) (228 samples, 20.65%)</title><rect x="18.6" y="293" width="243.6" height="15.0" fill="rgb(210,174,24)" rx="2" ry="2" />
+<text  x="21.55" y="303.5" >HYDU_append_env_str_to_list (env..</text>
+</g>
+<g >
+<title>__nss_hosts_lookup2 (31 samples, 2.81%)</title><rect x="1123.7" y="229" width="33.2" height="15.0" fill="rgb(235,139,18)" rx="2" ry="2" />
+<text  x="1126.73" y="239.5" >__..</text>
+</g>
+<g >
+<title>HYD_uii_mpx_get_parameters (utils.c) (3 samples, 0.27%)</title><rect x="1185.7" y="293" width="3.2" height="15.0" fill="rgb(209,191,19)" rx="2" ry="2" />
+<text  x="1188.72" y="303.5" ></text>
+</g>
+<g >
+<title>0x7f47ff27f946 (1 samples, 0.09%)</title><rect x="1183.6" y="277" width="1.1" height="15.0" fill="rgb(223,117,19)" rx="2" ry="2" />
+<text  x="1186.59" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4da53e (1 samples, 0.09%)</title><rect x="1160.1" y="37" width="1.0" height="15.0" fill="rgb(211,84,13)" rx="2" ry="2" />
+<text  x="1163.07" y="47.5" ></text>
+</g>
+<g >
+<title>HYD_pmci_launch_procs (pmiserv_pmci.c) (614 samples, 55.62%)</title><rect x="323.2" y="309" width="656.2" height="15.0" fill="rgb(246,77,37)" rx="2" ry="2" />
+<text  x="326.17" y="319.5" >HYD_pmci_launch_procs (pmiserv_pmci.c)</text>
+</g>
+<g >
+<title>0x7f47ff2875a8 (1 samples, 0.09%)</title><rect x="1172.9" y="165" width="1.1" height="15.0" fill="rgb(227,129,17)" rx="2" ry="2" />
+<text  x="1175.90" y="175.5" ></text>
+</g>
+<g >
+<title>_IO_doallocbuf (1 samples, 0.09%)</title><rect x="1122.7" y="149" width="1.0" height="15.0" fill="rgb(241,101,54)" rx="2" ry="2" />
+<text  x="1125.66" y="159.5" ></text>
+</g>
+<g >
+<title>HYDU_sock_create_and_listen_portstr (sock.c) (5 samples, 0.45%)</title><rect x="400.1" y="293" width="5.4" height="15.0" fill="rgb(240,179,14)" rx="2" ry="2" />
+<text  x="403.13" y="303.5" ></text>
+</g>
+<g >
+<title>HYDU_alloc_exec (alloc.c) (1 samples, 0.09%)</title><rect x="14.3" y="277" width="1.0" height="15.0" fill="rgb(220,101,15)" rx="2" ry="2" />
+<text  x="17.28" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff27f775 (3 samples, 0.27%)</title><rect x="1178.2" y="277" width="3.2" height="15.0" fill="rgb(218,52,21)" rx="2" ry="2" />
+<text  x="1181.24" y="287.5" ></text>
+</g>
+<g >
+<title>getaddrinfo (54 samples, 4.89%)</title><rect x="1120.5" y="277" width="57.7" height="15.0" fill="rgb(241,185,4)" rx="2" ry="2" />
+<text  x="1123.53" y="287.5" >getadd..</text>
+</g>
+<g >
+<title>0x7f47ff2871b2 (7 samples, 0.63%)</title><rect x="1167.6" y="197" width="7.4" height="15.0" fill="rgb(226,62,18)" rx="2" ry="2" />
+<text  x="1170.55" y="207.5" ></text>
+</g>
+<g >
+<title>strdup (2 samples, 0.18%)</title><rect x="1118.4" y="293" width="2.1" height="15.0" fill="rgb(252,133,46)" rx="2" ry="2" />
+<text  x="1121.39" y="303.5" ></text>
+</g>
+<g >
+<title>0x7f47ff288156 (16 samples, 1.45%)</title><rect x="1136.6" y="197" width="17.1" height="15.0" fill="rgb(251,6,22)" rx="2" ry="2" />
+<text  x="1139.56" y="207.5" ></text>
+</g>
+<g >
+<title>0x7f47fe69f7fd (1 samples, 0.09%)</title><rect x="1122.7" y="213" width="1.0" height="15.0" fill="rgb(209,96,40)" rx="2" ry="2" />
+<text  x="1125.66" y="223.5" ></text>
+</g>
+<g >
+<title>strdup (290 samples, 26.27%)</title><rect x="477.1" y="261" width="309.9" height="15.0" fill="rgb(207,215,38)" rx="2" ry="2" />
+<text  x="480.08" y="271.5" >strdup</text>
+</g>
+<g >
+<title>_IO_fopen (1 samples, 0.09%)</title><rect x="1167.6" y="133" width="1.0" height="15.0" fill="rgb(218,143,49)" rx="2" ry="2" />
+<text  x="1170.55" y="143.5" ></text>
+</g>
+<g >
+<title>HYDT_bsci_launch_procs (bsci_launch.c) (67 samples, 6.07%)</title><rect x="324.2" y="293" width="71.7" height="15.0" fill="rgb(251,69,30)" rx="2" ry="2" />
+<text  x="327.24" y="303.5" >HYDT_bsc..</text>
+</g>
+<g >
+<title>fgets_unlocked (1 samples, 0.09%)</title><rect x="1168.6" y="133" width="1.1" height="15.0" fill="rgb(214,216,42)" rx="2" ry="2" />
+<text  x="1171.62" y="143.5" ></text>
+</g>
+<g >
+<title>__libc_alloc_buffer_allocate (1 samples, 0.09%)</title><rect x="1172.9" y="149" width="1.1" height="15.0" fill="rgb(237,0,5)" rx="2" ry="2" />
+<text  x="1175.90" y="159.5" ></text>
+</g>
+<g >
+<title>HYDT_dmx_register_fd (demux.c) (4 samples, 0.36%)</title><rect x="1009.4" y="261" width="4.2" height="15.0" fill="rgb(252,19,31)" rx="2" ry="2" />
+<text  x="1012.37" y="271.5" ></text>
+</g>
+<g >
+<title>HYDT_dmxu_poll_wait_for_event (demux_poll.c) (3 samples, 0.27%)</title><rect x="979.4" y="261" width="3.2" height="15.0" fill="rgb(238,196,33)" rx="2" ry="2" />
+<text  x="982.44" y="271.5" ></text>
+</g>
+<g >
+<title>_IO_default_uflow (1 samples, 0.09%)</title><rect x="1168.6" y="101" width="1.1" height="15.0" fill="rgb(241,35,34)" rx="2" ry="2" />
+<text  x="1171.62" y="111.5" ></text>
+</g>
+<g >
+<title>strdup (2 samples, 0.18%)</title><rect x="393.7" y="229" width="2.2" height="15.0" fill="rgb(216,204,50)" rx="2" ry="2" />
+<text  x="396.71" y="239.5" ></text>
+</g>
+<g >
+<title>HYD_pmcd_pmi_fill_in_exec_launch_info (pmiserv_utils.c) (500 samples, 45.29%)</title><rect x="409.7" y="293" width="534.5" height="15.0" fill="rgb(247,141,43)" rx="2" ry="2" />
+<text  x="412.75" y="303.5" >HYD_pmcd_pmi_fill_in_exec_launch_info (pmiserv_utils.c)</text>
+</g>
+<g >
+<title>0x7f47ff28585a (1 samples, 0.09%)</title><rect x="1167.6" y="149" width="1.0" height="15.0" fill="rgb(206,34,11)" rx="2" ry="2" />
+<text  x="1170.55" y="159.5" ></text>
+</g>
+<g >
+<title>_IO_file_doallocate (1 samples, 0.09%)</title><rect x="1168.6" y="53" width="1.1" height="15.0" fill="rgb(205,92,2)" rx="2" ry="2" />
+<text  x="1171.62" y="63.5" ></text>
+</g>
+<g >
+<title>fn_barrier_in (pmiserv_pmi_v1.c) (20 samples, 1.81%)</title><rect x="1060.7" y="245" width="21.3" height="15.0" fill="rgb(254,20,1)" rx="2" ry="2" />
+<text  x="1063.67" y="255.5" >f..</text>
+</g>
+<g >
+<title>_IO_doallocbuf (1 samples, 0.09%)</title><rect x="1168.6" y="69" width="1.1" height="15.0" fill="rgb(246,158,47)" rx="2" ry="2" />
+<text  x="1171.62" y="79.5" ></text>
+</g>
+<g >
+<title>strdup (1 samples, 0.09%)</title><rect x="408.7" y="277" width="1.0" height="15.0" fill="rgb(207,22,45)" rx="2" ry="2" />
+<text  x="411.68" y="287.5" ></text>
+</g>
+<g >
+<title>strdup (8 samples, 0.72%)</title><rect x="1044.6" y="213" width="8.6" height="15.0" fill="rgb(219,23,27)" rx="2" ry="2" />
+<text  x="1047.64" y="223.5" ></text>
+</g>
+<g >
+<title>0x7f47ff2846e7 (2 samples, 0.18%)</title><rect x="1170.8" y="181" width="2.1" height="15.0" fill="rgb(225,34,7)" rx="2" ry="2" />
+<text  x="1173.76" y="191.5" ></text>
+</g>
+<g >
+<title>HYDU_getcwd (args.c) (2 samples, 0.18%)</title><rect x="1185.7" y="261" width="2.2" height="15.0" fill="rgb(232,162,8)" rx="2" ry="2" />
+<text  x="1188.72" y="271.5" ></text>
+</g>
+<g >
+<title>np_fn (utils.c) (1 samples, 0.09%)</title><rect x="1116.2" y="245" width="1.1" height="15.0" fill="rgb(206,186,22)" rx="2" ry="2" />
+<text  x="1119.25" y="255.5" ></text>
+</g>
+<g >
+<title>HYDU_str_alloc_and_join (string.c) (2 samples, 0.18%)</title><rect x="1062.8" y="213" width="2.1" height="15.0" fill="rgb(213,41,33)" rx="2" ry="2" />
+<text  x="1065.81" y="223.5" ></text>
+</g>
+<g >
+<title>get_current_exec (utils.c) (1 samples, 0.09%)</title><rect x="1116.2" y="229" width="1.1" height="15.0" fill="rgb(222,23,40)" rx="2" ry="2" />
+<text  x="1119.25" y="239.5" ></text>
+</g>
+<g >
+<title>HYDU_str_alloc_and_join (string.c) (2 samples, 0.18%)</title><rect x="804.1" y="277" width="2.2" height="15.0" fill="rgb(212,80,38)" rx="2" ry="2" />
+<text  x="807.15" y="287.5" ></text>
+</g>
+<g >
+<title>HYDU_str_alloc_and_join (string.c) (58 samples, 5.25%)</title><rect x="415.1" y="261" width="62.0" height="15.0" fill="rgb(243,153,39)" rx="2" ry="2" />
+<text  x="418.09" y="271.5" >HYDU_s..</text>
+</g>
+<g >
+<title>strdup (7 samples, 0.63%)</title><rect x="972.0" y="261" width="7.4" height="15.0" fill="rgb(218,175,22)" rx="2" ry="2" />
+<text  x="974.96" y="271.5" ></text>
+</g>
+<g >
+<title>0x7f47ff285897 (1 samples, 0.09%)</title><rect x="1168.6" y="149" width="1.1" height="15.0" fill="rgb(208,129,10)" rx="2" ry="2" />
+<text  x="1171.62" y="159.5" ></text>
+</g>
+<g >
+<title>0x7f47ff2825e4 (1 samples, 0.09%)</title><rect x="1177.2" y="261" width="1.0" height="15.0" fill="rgb(221,82,0)" rx="2" ry="2" />
+<text  x="1180.17" y="271.5" ></text>
+</g>
+<g >
+<title>_IO_doallocbuf (1 samples, 0.09%)</title><rect x="1155.8" y="165" width="1.1" height="15.0" fill="rgb(227,64,2)" rx="2" ry="2" />
+<text  x="1158.80" y="175.5" ></text>
+</g>
+<g >
+<title>control_cb (pmiserv_cb.c) (25 samples, 2.26%)</title><rect x="1013.6" y="277" width="26.8" height="15.0" fill="rgb(252,28,33)" rx="2" ry="2" />
+<text  x="1016.64" y="287.5" >c..</text>
+</g>
+<g >
+<title>HYD_uii_mpx_get_parameters (utils.c) (28 samples, 2.54%)</title><rect x="1090.6" y="309" width="29.9" height="15.0" fill="rgb(210,170,44)" rx="2" ry="2" />
+<text  x="1093.60" y="319.5" >HY..</text>
+</g>
+<g >
+<title>main (mpiexec.c) (1,103 samples, 99.91%)</title><rect x="11.1" y="325" width="1178.9" height="15.0" fill="rgb(244,63,16)" rx="2" ry="2" />
+<text  x="14.07" y="335.5" >main (mpiexec.c)</text>
+</g>
+<g >
+<title>strdup (98 samples, 8.88%)</title><rect x="807.4" y="261" width="104.7" height="15.0" fill="rgb(228,226,36)" rx="2" ry="2" />
+<text  x="810.36" y="271.5" >strdup</text>
+</g>
+<g >
+<title>0x7f47ff4c8273 (1 samples, 0.09%)</title><rect x="1157.9" y="37" width="1.1" height="15.0" fill="rgb(207,179,32)" rx="2" ry="2" />
+<text  x="1160.93" y="47.5" ></text>
+</g>
+<g >
+<title>bcast_keyvals (pmiserv_pmi_v1.c) (20 samples, 1.81%)</title><rect x="1060.7" y="229" width="21.3" height="15.0" fill="rgb(222,88,43)" rx="2" ry="2" />
+<text  x="1063.67" y="239.5" >b..</text>
+</g>
+<g >
+<title>HYD_pmcd_pmi_allocate_kvs (common.c) (1 samples, 0.09%)</title><rect x="407.6" y="277" width="1.1" height="15.0" fill="rgb(244,105,43)" rx="2" ry="2" />
+<text  x="410.61" y="287.5" ></text>
+</g>
+<g >
+<title>__nss_lookup_function (8 samples, 0.72%)</title><rect x="1156.9" y="213" width="8.5" height="15.0" fill="rgb(251,189,9)" rx="2" ry="2" />
+<text  x="1159.87" y="223.5" ></text>
+</g>
+<g >
+<title>add_exec_to_proxy (alloc.c) (3 samples, 0.27%)</title><rect x="14.3" y="293" width="3.2" height="15.0" fill="rgb(209,135,6)" rx="2" ry="2" />
+<text  x="17.28" y="303.5" ></text>
+</g>
+<g >
+<title>HYDU_env_create (env.c) (3 samples, 0.27%)</title><rect x="330.7" y="261" width="3.2" height="15.0" fill="rgb(220,202,48)" rx="2" ry="2" />
+<text  x="333.65" y="271.5" ></text>
+</g>
+<g >
+<title>_IO_file_doallocate (1 samples, 0.09%)</title><rect x="1155.8" y="149" width="1.1" height="15.0" fill="rgb(245,133,32)" rx="2" ry="2" />
+<text  x="1158.80" y="159.5" ></text>
+</g>
+<g >
+<title>_IO_fopen (1 samples, 0.09%)</title><rect x="1121.6" y="197" width="1.1" height="15.0" fill="rgb(222,128,52)" rx="2" ry="2" />
+<text  x="1124.59" y="207.5" ></text>
+</g>
+<g >
+<title>_dl_catch_error (5 samples, 0.45%)</title><rect x="1157.9" y="165" width="5.4" height="15.0" fill="rgb(210,43,13)" rx="2" ry="2" />
+<text  x="1160.93" y="175.5" ></text>
+</g>
+<g >
+<title>HYDU_strsplit (string.c) (8 samples, 0.72%)</title><rect x="1044.6" y="229" width="8.6" height="15.0" fill="rgb(208,170,20)" rx="2" ry="2" />
+<text  x="1047.64" y="239.5" ></text>
+</g>
+<g >
+<title>HYDU_str_alloc_and_join (string.c) (1 samples, 0.09%)</title><rect x="970.9" y="261" width="1.1" height="15.0" fill="rgb(207,87,37)" rx="2" ry="2" />
+<text  x="973.89" y="271.5" ></text>
+</g>
+<g >
+<title>strdup (19 samples, 1.72%)</title><rect x="336.0" y="261" width="20.3" height="15.0" fill="rgb(235,9,40)" rx="2" ry="2" />
+<text  x="339.00" y="271.5" ></text>
+</g>
+<g >
+<title>HYDU_find_in_path (args.c) (34 samples, 3.08%)</title><rect x="356.3" y="229" width="36.3" height="15.0" fill="rgb(237,32,3)" rx="2" ry="2" />
+<text  x="359.30" y="239.5" >HYD..</text>
+</g>
+<g >
+<title>HYD_pmcd_pmiserv_proxy_init_cb (pmiserv_cb.c) (6 samples, 0.54%)</title><rect x="1007.2" y="277" width="6.4" height="15.0" fill="rgb(217,52,20)" rx="2" ry="2" />
+<text  x="1010.23" y="287.5" ></text>
+</g>
+<g >
+<title>HYDU_int_to_str_pad (string.c) (3 samples, 0.27%)</title><rect x="967.7" y="261" width="3.2" height="15.0" fill="rgb(242,29,27)" rx="2" ry="2" />
+<text  x="970.68" y="271.5" ></text>
+</g>
+<g >
+<title>MPL_host_is_local (60 samples, 5.43%)</title><rect x="1120.5" y="309" width="64.2" height="15.0" fill="rgb(245,54,31)" rx="2" ry="2" />
+<text  x="1123.53" y="319.5" >MPL_hos..</text>
+</g>
+<g >
+<title>0x7f47ff24991e (51 samples, 4.62%)</title><rect x="1121.6" y="261" width="54.5" height="15.0" fill="rgb(248,71,13)" rx="2" ry="2" />
+<text  x="1124.59" y="271.5" >0x7f4..</text>
+</g>
+<g >
+<title>HYDU_env_create (env.c) (171 samples, 15.49%)</title><rect x="18.6" y="261" width="182.7" height="15.0" fill="rgb(217,11,17)" rx="2" ry="2" />
+<text  x="21.55" y="271.5" >HYDU_env_create (env.c)</text>
+</g>
+<g >
+<title>HYDT_bscd_common_launch_procs (external_common_launch.c) (37 samples, 3.35%)</title><rect x="356.3" y="261" width="39.6" height="15.0" fill="rgb(212,105,13)" rx="2" ry="2" />
+<text  x="359.30" y="271.5" >HYD..</text>
+</g>
+<g >
+<title>strdup (2 samples, 0.18%)</title><rect x="1092.7" y="261" width="2.2" height="15.0" fill="rgb(237,36,14)" rx="2" ry="2" />
+<text  x="1095.74" y="271.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4c1e96 (2 samples, 0.18%)</title><rect x="1157.9" y="53" width="2.2" height="15.0" fill="rgb(207,200,16)" rx="2" ry="2" />
+<text  x="1160.93" y="63.5" ></text>
+</g>
+<g >
+<title>strdup (114 samples, 10.33%)</title><rect x="79.5" y="245" width="121.8" height="15.0" fill="rgb(245,10,3)" rx="2" ry="2" />
+<text  x="82.47" y="255.5" >strdup</text>
+</g>
+<g >
+<title>__nss_database_lookup2 (31 samples, 2.81%)</title><rect x="1123.7" y="213" width="33.2" height="15.0" fill="rgb(208,53,40)" rx="2" ry="2" />
+<text  x="1126.73" y="223.5" >__..</text>
+</g>
+<g >
+<title>__pthread_once_slow (2 samples, 0.18%)</title><rect x="1167.6" y="165" width="2.1" height="15.0" fill="rgb(237,3,10)" rx="2" ry="2" />
+<text  x="1170.55" y="175.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4c85a7 (1 samples, 0.09%)</title><rect x="1159.0" y="37" width="1.1" height="15.0" fill="rgb(230,135,16)" rx="2" ry="2" />
+<text  x="1162.00" y="47.5" ></text>
+</g>
+<g >
+<title>ssh_get_path (external_common_launch.c) (37 samples, 3.35%)</title><rect x="356.3" y="277" width="39.6" height="15.0" fill="rgb(236,21,25)" rx="2" ry="2" />
+<text  x="359.30" y="287.5" >ssh..</text>
+</g>
+<g >
+<title>HYDT_bscu_stdio_cb (bscu_cb.c) (2 samples, 0.18%)</title><rect x="980.5" y="245" width="2.1" height="15.0" fill="rgb(231,22,27)" rx="2" ry="2" />
+<text  x="983.51" y="255.5" ></text>
+</g>
+<g >
+<title>0x7f47ff284582 (1 samples, 0.09%)</title><rect x="1169.7" y="181" width="1.1" height="15.0" fill="rgb(252,52,54)" rx="2" ry="2" />
+<text  x="1172.69" y="191.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4d0d9f (1 samples, 0.09%)</title><rect x="1161.1" y="85" width="1.1" height="15.0" fill="rgb(225,45,7)" rx="2" ry="2" />
+<text  x="1164.14" y="95.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4d4a81 (1 samples, 0.09%)</title><rect x="1160.1" y="53" width="1.0" height="15.0" fill="rgb(235,166,8)" rx="2" ry="2" />
+<text  x="1163.07" y="63.5" ></text>
+</g>
+<g >
+<title>HYDT_dmxu_poll_wait_for_event (demux_poll.c) (101 samples, 9.15%)</title><rect x="982.6" y="293" width="108.0" height="15.0" fill="rgb(234,161,12)" rx="2" ry="2" />
+<text  x="985.64" y="303.5" >HYDT_dmxu_pol..</text>
+</g>
+<g >
+<title>_IO_file_underflow (1 samples, 0.09%)</title><rect x="1168.6" y="85" width="1.1" height="15.0" fill="rgb(231,12,14)" rx="2" ry="2" />
+<text  x="1171.62" y="95.5" ></text>
+</g>
+<g >
+<title>HYDU_str_alloc_and_join (string.c) (1 samples, 0.09%)</title><rect x="392.6" y="229" width="1.1" height="15.0" fill="rgb(250,136,36)" rx="2" ry="2" />
+<text  x="395.64" y="239.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4ce30a (1 samples, 0.09%)</title><rect x="1162.2" y="69" width="1.1" height="15.0" fill="rgb(233,69,45)" rx="2" ry="2" />
+<text  x="1165.21" y="79.5" ></text>
+</g>
+<g >
+<title>_IO_doallocbuf (1 samples, 0.09%)</title><rect x="1171.8" y="133" width="1.1" height="15.0" fill="rgb(217,223,53)" rx="2" ry="2" />
+<text  x="1174.83" y="143.5" ></text>
+</g>
+<g >
+<title>strdup (26 samples, 2.36%)</title><rect x="364.9" y="213" width="27.7" height="15.0" fill="rgb(250,88,54)" rx="2" ry="2" />
+<text  x="367.86" y="223.5" >s..</text>
+</g>
+<g >
+<title>pmi_process_mapping (pmiserv_utils.c) (13 samples, 1.18%)</title><rect x="965.5" y="293" width="13.9" height="15.0" fill="rgb(220,194,7)" rx="2" ry="2" />
+<text  x="968.54" y="303.5" ></text>
+</g>
+<g >
+<title>HYDU_str_alloc_and_join (string.c) (1 samples, 0.09%)</title><rect x="949.5" y="277" width="1.1" height="15.0" fill="rgb(244,194,36)" rx="2" ry="2" />
+<text  x="952.51" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4bc139 (1 samples, 0.09%)</title><rect x="10.0" y="325" width="1.1" height="15.0" fill="rgb(210,116,19)" rx="2" ry="2" />
+<text  x="13.00" y="335.5" ></text>
+</g>
+<g >
+<title>0x7f47fe69f934 (2 samples, 0.18%)</title><rect x="1121.6" y="229" width="2.1" height="15.0" fill="rgb(245,196,16)" rx="2" ry="2" />
+<text  x="1124.59" y="239.5" ></text>
+</g>
+<g >
+<title>0x7f47ff249987 (1 samples, 0.09%)</title><rect x="1176.1" y="261" width="1.1" height="15.0" fill="rgb(231,143,29)" rx="2" ry="2" />
+<text  x="1179.11" y="271.5" ></text>
+</g>
+<g >
+<title>all (1,104 samples, 100%)</title><rect x="10.0" y="341" width="1180.0" height="15.0" fill="rgb(244,172,48)" rx="2" ry="2" />
+<text  x="13.00" y="351.5" ></text>
+</g>
+<g >
+<title>__libc_dynarray_emplace_enlarge (1 samples, 0.09%)</title><rect x="1175.0" y="181" width="1.1" height="15.0" fill="rgb(239,77,30)" rx="2" ry="2" />
+<text  x="1178.04" y="191.5" ></text>
+</g>
+<g >
+<title>0x7f47fe69f7c2 (1 samples, 0.09%)</title><rect x="1121.6" y="213" width="1.1" height="15.0" fill="rgb(252,5,24)" rx="2" ry="2" />
+<text  x="1124.59" y="223.5" ></text>
+</g>
+<g >
+<title>handle_pmi_cmd (pmiserv_cb.c) (47 samples, 4.26%)</title><rect x="1040.4" y="277" width="50.2" height="15.0" fill="rgb(211,65,34)" rx="2" ry="2" />
+<text  x="1043.36" y="287.5" >handl..</text>
+</g>
+<g >
+<title>HYDU_env_to_str (env.c) (348 samples, 31.52%)</title><rect x="415.1" y="277" width="371.9" height="15.0" fill="rgb(243,121,2)" rx="2" ry="2" />
+<text  x="418.09" y="287.5" >HYDU_env_to_str (env.c)</text>
+</g>
+<g >
+<title>HYDT_bsci_wait_for_completion (bsci_wait.c) (3 samples, 0.27%)</title><rect x="979.4" y="293" width="3.2" height="15.0" fill="rgb(232,176,28)" rx="2" ry="2" />
+<text  x="982.44" y="303.5" ></text>
+</g>
+<g >
+<title>HYDU_create_proxy_list (alloc.c) (1 samples, 0.09%)</title><rect x="1184.7" y="293" width="1.0" height="15.0" fill="rgb(226,187,22)" rx="2" ry="2" />
+<text  x="1187.66" y="303.5" ></text>
+</g>
+<g >
+<title>alloc_proxy (alloc.c) (1 samples, 0.09%)</title><rect x="1184.7" y="309" width="1.0" height="15.0" fill="rgb(230,85,32)" rx="2" ry="2" />
+<text  x="1187.66" y="319.5" ></text>
+</g>
+<g >
+<title>HYD_pmci_wait_for_completion (pmiserv_pmci.c) (104 samples, 9.42%)</title><rect x="979.4" y="309" width="111.2" height="15.0" fill="rgb(205,38,31)" rx="2" ry="2" />
+<text  x="982.44" y="319.5" >HYD_pmci_wait..</text>
+</g>
+<g >
+<title>0x7f47fe69e59f (1 samples, 0.09%)</title><rect x="1122.7" y="197" width="1.0" height="15.0" fill="rgb(227,42,11)" rx="2" ry="2" />
+<text  x="1125.66" y="207.5" ></text>
+</g>
+<g >
+<title>0x7f47ff28866d (1 samples, 0.09%)</title><rect x="1163.3" y="197" width="1.0" height="15.0" fill="rgb(253,136,4)" rx="2" ry="2" />
+<text  x="1166.28" y="207.5" ></text>
+</g>
+<g >
+<title>HYDU_int_to_str_pad (string.c) (2 samples, 0.18%)</title><rect x="333.9" y="261" width="2.1" height="15.0" fill="rgb(250,218,41)" rx="2" ry="2" />
+<text  x="336.86" y="271.5" ></text>
+</g>
+<g >
+<title>0x7f47ff248d79 (1 samples, 0.09%)</title><rect x="1120.5" y="261" width="1.1" height="15.0" fill="rgb(242,167,23)" rx="2" ry="2" />
+<text  x="1123.53" y="271.5" ></text>
+</g>
+<g >
+<title>HYDU_int_to_str_pad (string.c) (3 samples, 0.27%)</title><rect x="946.3" y="277" width="3.2" height="15.0" fill="rgb(219,77,52)" rx="2" ry="2" />
+<text  x="949.30" y="287.5" ></text>
+</g>
+<g >
+<title>_IO_file_doallocate (1 samples, 0.09%)</title><rect x="1171.8" y="117" width="1.1" height="15.0" fill="rgb(234,56,53)" rx="2" ry="2" />
+<text  x="1174.83" y="127.5" ></text>
+</g>
+<g >
+<title>strdup (1 samples, 0.09%)</title><rect x="13.2" y="293" width="1.1" height="15.0" fill="rgb(245,105,7)" rx="2" ry="2" />
+<text  x="16.21" y="303.5" ></text>
+</g>
+<g >
+<title>strdup (1 samples, 0.09%)</title><rect x="1188.9" y="309" width="1.1" height="15.0" fill="rgb(216,51,15)" rx="2" ry="2" />
+<text  x="1191.93" y="319.5" ></text>
+</g>
+<g >
+<title>strdup (15 samples, 1.36%)</title><rect x="1100.2" y="277" width="16.0" height="15.0" fill="rgb(213,61,8)" rx="2" ry="2" />
+<text  x="1103.22" y="287.5" ></text>
+</g>
+<g >
+<title>strdup (57 samples, 5.16%)</title><rect x="262.2" y="293" width="61.0" height="15.0" fill="rgb(207,197,44)" rx="2" ry="2" />
+<text  x="265.25" y="303.5" >strdup</text>
+</g>
+<g >
+<title>MPL_get_sockaddr (54 samples, 4.89%)</title><rect x="1120.5" y="293" width="57.7" height="15.0" fill="rgb(245,50,4)" rx="2" ry="2" />
+<text  x="1123.53" y="303.5" >MPL_ge..</text>
+</g>
+<g >
+<title>strdup (1 samples, 0.09%)</title><rect x="11.1" y="293" width="1.0" height="15.0" fill="rgb(213,42,35)" rx="2" ry="2" />
+<text  x="14.07" y="303.5" ></text>
+</g>
+<g >
+<title>0x7f47ff2483bc (1 samples, 0.09%)</title><rect x="1176.1" y="245" width="1.1" height="15.0" fill="rgb(220,59,13)" rx="2" ry="2" />
+<text  x="1179.11" y="255.5" ></text>
+</g>
+<g >
+<title>__libc_readline_unlocked (1 samples, 0.09%)</title><rect x="1122.7" y="181" width="1.0" height="15.0" fill="rgb(205,120,47)" rx="2" ry="2" />
+<text  x="1125.66" y="191.5" ></text>
+</g>
+<g >
+<title>_dl_catch_exception (5 samples, 0.45%)</title><rect x="1157.9" y="149" width="5.4" height="15.0" fill="rgb(245,222,10)" rx="2" ry="2" />
+<text  x="1160.93" y="159.5" ></text>
+</g>
+<g >
+<title>HYDU_int_to_str_pad (string.c) (1 samples, 0.09%)</title><rect x="403.3" y="277" width="1.1" height="15.0" fill="rgb(234,6,53)" rx="2" ry="2" />
+<text  x="406.33" y="287.5" ></text>
+</g>
+<g >
+<title>HYD_pmcd_pmi_add_kvs (common.c) (3 samples, 0.27%)</title><rect x="1082.0" y="229" width="3.3" height="15.0" fill="rgb(219,113,8)" rx="2" ry="2" />
+<text  x="1085.05" y="239.5" ></text>
+</g>
+<g >
+<title>strdup (1 samples, 0.09%)</title><rect x="1117.3" y="277" width="1.1" height="15.0" fill="rgb(229,190,29)" rx="2" ry="2" />
+<text  x="1120.32" y="287.5" ></text>
+</g>
+<g >
+<title>HYDU_str_alloc_and_join (string.c) (5 samples, 0.45%)</title><rect x="1094.9" y="277" width="5.3" height="15.0" fill="rgb(219,99,1)" rx="2" ry="2" />
+<text  x="1097.87" y="287.5" ></text>
+</g>
+<g >
+<title>strdup (1 samples, 0.09%)</title><rect x="1186.8" y="245" width="1.1" height="15.0" fill="rgb(238,123,12)" rx="2" ry="2" />
+<text  x="1189.79" y="255.5" ></text>
+</g>
+<g >
+<title>0x7f47fefe2c19 (1 samples, 0.09%)</title><rect x="10.0" y="277" width="1.1" height="15.0" fill="rgb(210,153,48)" rx="2" ry="2" />
+<text  x="13.00" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff287d0e (1 samples, 0.09%)</title><rect x="1175.0" y="197" width="1.1" height="15.0" fill="rgb(241,77,29)" rx="2" ry="2" />
+<text  x="1178.04" y="207.5" ></text>
+</g>
+<g >
+<title>getdelim (2 samples, 0.18%)</title><rect x="1154.7" y="197" width="2.2" height="15.0" fill="rgb(246,116,40)" rx="2" ry="2" />
+<text  x="1157.73" y="207.5" ></text>
+</g>
+<g >
+<title>HYDU_find_in_path (args.c) (20 samples, 1.81%)</title><rect x="1094.9" y="293" width="21.3" height="15.0" fill="rgb(208,151,25)" rx="2" ry="2" />
+<text  x="1097.87" y="303.5" >H..</text>
+</g>
+<g >
+<title>_IO_getline_info (1 samples, 0.09%)</title><rect x="1168.6" y="117" width="1.1" height="15.0" fill="rgb(210,33,50)" rx="2" ry="2" />
+<text  x="1171.62" y="127.5" ></text>
+</g>
+<g >
+<title>0x7f47ff286ade (1 samples, 0.09%)</title><rect x="1166.5" y="181" width="1.1" height="15.0" fill="rgb(212,8,33)" rx="2" ry="2" />
+<text  x="1169.49" y="191.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4d05f9 (5 samples, 0.45%)</title><rect x="1157.9" y="117" width="5.4" height="15.0" fill="rgb(242,35,15)" rx="2" ry="2" />
+<text  x="1160.93" y="127.5" ></text>
+</g>
+<g >
+<title>gethostbyname2_r (51 samples, 4.62%)</title><rect x="1121.6" y="245" width="54.5" height="15.0" fill="rgb(244,49,39)" rx="2" ry="2" />
+<text  x="1124.59" y="255.5" >getho..</text>
+</g>
+<g >
+<title>HYDT_dmx_register_fd (demux.c) (4 samples, 0.36%)</title><rect x="395.9" y="293" width="4.2" height="15.0" fill="rgb(246,117,38)" rx="2" ry="2" />
+<text  x="398.85" y="303.5" ></text>
+</g>
+<g >
+<title>HYDT_dbg_setup_procdesc (debugger.c) (3 samples, 0.27%)</title><rect x="1037.2" y="261" width="3.2" height="15.0" fill="rgb(229,11,14)" rx="2" ry="2" />
+<text  x="1040.16" y="271.5" ></text>
+</g>
+<g >
+<title>HYDT_bscu_wait_for_completion (bscu_wait.c) (3 samples, 0.27%)</title><rect x="979.4" y="277" width="3.2" height="15.0" fill="rgb(246,4,54)" rx="2" ry="2" />
+<text  x="982.44" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff2a4860 (5 samples, 0.45%)</title><rect x="1157.9" y="133" width="5.4" height="15.0" fill="rgb(249,56,32)" rx="2" ry="2" />
+<text  x="1160.93" y="143.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4c5989 (1 samples, 0.09%)</title><rect x="1160.1" y="69" width="1.0" height="15.0" fill="rgb(206,100,38)" rx="2" ry="2" />
+<text  x="1163.07" y="79.5" ></text>
+</g>
+<g >
+<title>strdup (16 samples, 1.45%)</title><rect x="1064.9" y="213" width="17.1" height="15.0" fill="rgb(210,165,40)" rx="2" ry="2" />
+<text  x="1067.95" y="223.5" ></text>
+</g>
+<g >
+<title>__tsearch (1 samples, 0.09%)</title><rect x="1164.3" y="197" width="1.1" height="15.0" fill="rgb(243,46,44)" rx="2" ry="2" />
+<text  x="1167.35" y="207.5" ></text>
+</g>
+<g >
+<title>__libc_dlopen_mode (5 samples, 0.45%)</title><rect x="1157.9" y="181" width="5.4" height="15.0" fill="rgb(222,53,20)" rx="2" ry="2" />
+<text  x="1160.93" y="191.5" ></text>
+</g>
+<g >
+<title>control_cb (pmiserv_cb.c) (47 samples, 4.26%)</title><rect x="1040.4" y="261" width="50.2" height="15.0" fill="rgb(243,55,22)" rx="2" ry="2" />
+<text  x="1043.36" y="271.5" >contr..</text>
+</g>
+<g >
+<title>_IO_fopen (1 samples, 0.09%)</title><rect x="1169.7" y="165" width="1.1" height="15.0" fill="rgb(219,4,42)" rx="2" ry="2" />
+<text  x="1172.69" y="175.5" ></text>
+</g>
+<g >
+<title>HYDU_sock_forward_stdio (sock.c) (2 samples, 0.18%)</title><rect x="980.5" y="213" width="2.1" height="15.0" fill="rgb(243,223,6)" rx="2" ry="2" />
+<text  x="983.51" y="223.5" ></text>
+</g>
+<g >
+<title>match_arg (args.c) (1 samples, 0.09%)</title><rect x="1116.2" y="277" width="1.1" height="15.0" fill="rgb(249,190,38)" rx="2" ry="2" />
+<text  x="1119.25" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff28862b (5 samples, 0.45%)</title><rect x="1157.9" y="197" width="5.4" height="15.0" fill="rgb(238,166,30)" rx="2" ry="2" />
+<text  x="1160.93" y="207.5" ></text>
+</g>
+<g >
+<title>HYDU_strdup_list (string.c) (99 samples, 8.97%)</title><rect x="806.3" y="277" width="105.8" height="15.0" fill="rgb(233,79,53)" rx="2" ry="2" />
+<text  x="809.29" y="287.5" >HYDU_strdup_..</text>
+</g>
+<g >
+<title>0x7f47ff4ccc90 (1 samples, 0.09%)</title><rect x="10.0" y="309" width="1.1" height="15.0" fill="rgb(254,41,43)" rx="2" ry="2" />
+<text  x="13.00" y="319.5" ></text>
+</g>
+<g >
+<title>set_default_values (utils.c) (3 samples, 0.27%)</title><rect x="1185.7" y="309" width="3.2" height="15.0" fill="rgb(233,54,39)" rx="2" ry="2" />
+<text  x="1188.72" y="319.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4d0d36 (3 samples, 0.27%)</title><rect x="1157.9" y="85" width="3.2" height="15.0" fill="rgb(208,64,15)" rx="2" ry="2" />
+<text  x="1160.93" y="95.5" ></text>
+</g>
+<g >
+<title>HYDT_dmx_register_fd (demux.c) (4 samples, 0.36%)</title><rect x="326.4" y="261" width="4.3" height="15.0" fill="rgb(238,3,42)" rx="2" ry="2" />
+<text  x="329.38" y="271.5" ></text>
+</g>
+<g >
+<title>strdup (57 samples, 5.16%)</title><rect x="201.3" y="277" width="60.9" height="15.0" fill="rgb(253,112,25)" rx="2" ry="2" />
+<text  x="204.32" y="287.5" >strdup</text>
+</g>
+<g >
+<title>0x7f47ff27f792 (2 samples, 0.18%)</title><rect x="1181.4" y="277" width="2.2" height="15.0" fill="rgb(231,215,21)" rx="2" ry="2" />
+<text  x="1184.45" y="287.5" ></text>
+</g>
+<g >
+<title>HYDU_correct_wdir (alloc.c) (2 samples, 0.18%)</title><rect x="1185.7" y="277" width="2.2" height="15.0" fill="rgb(236,71,22)" rx="2" ry="2" />
+<text  x="1188.72" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4c561a (2 samples, 0.18%)</title><rect x="1157.9" y="69" width="2.2" height="15.0" fill="rgb(232,42,53)" rx="2" ry="2" />
+<text  x="1160.93" y="79.5" ></text>
+</g>
+<g >
+<title>strdup (3 samples, 0.27%)</title><rect x="1087.4" y="213" width="3.2" height="15.0" fill="rgb(230,183,49)" rx="2" ry="2" />
+<text  x="1090.39" y="223.5" ></text>
+</g>
+<g >
+<title>_IO_file_doallocate (1 samples, 0.09%)</title><rect x="1122.7" y="133" width="1.0" height="15.0" fill="rgb(232,135,2)" rx="2" ry="2" />
+<text  x="1125.66" y="143.5" ></text>
+</g>
+<g >
+<title>strdup (7 samples, 0.63%)</title><rect x="1053.2" y="229" width="7.5" height="15.0" fill="rgb(250,111,12)" rx="2" ry="2" />
+<text  x="1056.19" y="239.5" ></text>
+</g>
+<g >
+<title>HYDU_parse_array (args.c) (1 samples, 0.09%)</title><rect x="1116.2" y="261" width="1.1" height="15.0" fill="rgb(206,70,3)" rx="2" ry="2" />
+<text  x="1119.25" y="271.5" ></text>
+</g>
+<g >
+<title>0x7f47ff287187 (1 samples, 0.09%)</title><rect x="1166.5" y="197" width="1.1" height="15.0" fill="rgb(234,161,26)" rx="2" ry="2" />
+<text  x="1169.49" y="207.5" ></text>
+</g>
+<g >
+<title>0x7f47ff28456f (2 samples, 0.18%)</title><rect x="1167.6" y="181" width="2.1" height="15.0" fill="rgb(219,112,27)" rx="2" ry="2" />
+<text  x="1170.55" y="191.5" ></text>
+</g>
+<g >
+<title>HYD_pmcd_pmi_parse_pmi_cmd (common.c) (15 samples, 1.36%)</title><rect x="1044.6" y="245" width="16.1" height="15.0" fill="rgb(224,80,2)" rx="2" ry="2" />
+<text  x="1047.64" y="255.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4ccb89 (1 samples, 0.09%)</title><rect x="10.0" y="293" width="1.1" height="15.0" fill="rgb(246,19,15)" rx="2" ry="2" />
+<text  x="13.00" y="303.5" ></text>
+</g>
+<g >
+<title>HYDU_str_alloc_and_join (string.c) (8 samples, 0.72%)</title><rect x="356.3" y="213" width="8.6" height="15.0" fill="rgb(210,123,50)" rx="2" ry="2" />
+<text  x="359.30" y="223.5" ></text>
+</g>
+<g >
+<title>0x7f47ff27f518 (3 samples, 0.27%)</title><rect x="1178.2" y="261" width="3.2" height="15.0" fill="rgb(234,77,25)" rx="2" ry="2" />
+<text  x="1181.24" y="271.5" ></text>
+</g>
+<g >
+<title>0x7f47ff27f518 (2 samples, 0.18%)</title><rect x="1181.4" y="261" width="2.2" height="15.0" fill="rgb(236,32,21)" rx="2" ry="2" />
+<text  x="1184.45" y="271.5" ></text>
+</g>
+<g >
+<title>getdelim (2 samples, 0.18%)</title><rect x="1170.8" y="165" width="2.1" height="15.0" fill="rgb(209,151,43)" rx="2" ry="2" />
+<text  x="1173.76" y="175.5" ></text>
+</g>
+<g >
+<title>__nss_lookup (8 samples, 0.72%)</title><rect x="1156.9" y="229" width="8.5" height="15.0" fill="rgb(240,115,45)" rx="2" ry="2" />
+<text  x="1159.87" y="239.5" ></text>
+</g>
+<g >
+<title>alloc_fwd_hash (sock.c) (2 samples, 0.18%)</title><rect x="980.5" y="229" width="2.1" height="15.0" fill="rgb(209,36,48)" rx="2" ry="2" />
+<text  x="983.51" y="239.5" ></text>
+</g>
+<g >
+<title>HYD_pmcd_pmi_args_to_tokens (common.c) (5 samples, 0.45%)</title><rect x="1085.3" y="229" width="5.3" height="15.0" fill="rgb(218,142,2)" rx="2" ry="2" />
+<text  x="1088.25" y="239.5" ></text>
+</g>
+<g >
+<title>HYDT_dmx_register_fd (demux.c) (2 samples, 0.18%)</title><rect x="401.2" y="277" width="2.1" height="15.0" fill="rgb(234,38,40)" rx="2" ry="2" />
+<text  x="404.20" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff4cac39 (1 samples, 0.09%)</title><rect x="1161.1" y="69" width="1.1" height="15.0" fill="rgb(251,12,21)" rx="2" ry="2" />
+<text  x="1164.14" y="79.5" ></text>
+</g>
+<g >
+<title>_IO_file_underflow (1 samples, 0.09%)</title><rect x="1122.7" y="165" width="1.0" height="15.0" fill="rgb(215,85,41)" rx="2" ry="2" />
+<text  x="1125.66" y="175.5" ></text>
+</g>
+<g >
+<title>HYDT_bscd_common_launch_procs (external_common_launch.c) (30 samples, 2.72%)</title><rect x="324.2" y="277" width="32.1" height="15.0" fill="rgb(227,38,8)" rx="2" ry="2" />
+<text  x="327.24" y="287.5" >HY..</text>
+</g>
+<g >
+<title>HYDT_dmx_init (demux.c) (1 samples, 0.09%)</title><rect x="11.1" y="309" width="1.0" height="15.0" fill="rgb(221,68,2)" rx="2" ry="2" />
+<text  x="14.07" y="319.5" ></text>
+</g>
+<g >
+<title>HYDU_find_full_path (args.c) (37 samples, 3.35%)</title><rect x="356.3" y="245" width="39.6" height="15.0" fill="rgb(226,224,25)" rx="2" ry="2" />
+<text  x="359.30" y="255.5" >HYD..</text>
+</g>
+<g >
+<title>HYDU_dbg_init (dbg.c) (1 samples, 0.09%)</title><rect x="17.5" y="309" width="1.1" height="15.0" fill="rgb(249,16,52)" rx="2" ry="2" />
+<text  x="20.48" y="319.5" ></text>
+</g>
+<g >
+<title>HYDU_env_create (env.c) (3 samples, 0.27%)</title><rect x="1091.7" y="277" width="3.2" height="15.0" fill="rgb(229,34,42)" rx="2" ry="2" />
+<text  x="1094.67" y="287.5" ></text>
+</g>
+<g >
+<title>__resolv_context_get (10 samples, 0.91%)</title><rect x="1165.4" y="229" width="10.7" height="15.0" fill="rgb(238,30,23)" rx="2" ry="2" />
+<text  x="1168.42" y="239.5" ></text>
+</g>
+<g >
+<title>0x7f47ff284ee3 (1 samples, 0.09%)</title><rect x="1174.0" y="181" width="1.0" height="15.0" fill="rgb(228,38,37)" rx="2" ry="2" />
+<text  x="1176.97" y="191.5" ></text>
+</g>
+<g >
+<title>HYDU_add_to_node_list (others.c) (2 samples, 0.18%)</title><rect x="12.1" y="309" width="2.2" height="15.0" fill="rgb(226,6,33)" rx="2" ry="2" />
+<text  x="15.14" y="319.5" ></text>
+</g>
+<g >
+<title>HYDU_append_env_to_list (env.c) (171 samples, 15.49%)</title><rect x="18.6" y="277" width="182.7" height="15.0" fill="rgb(225,40,37)" rx="2" ry="2" />
+<text  x="21.55" y="287.5" >HYDU_append_env_to_list..</text>
+</g>
+<g >
+<title>HYDU_alloc_exec (alloc.c) (1 samples, 0.09%)</title><rect x="1116.2" y="213" width="1.1" height="15.0" fill="rgb(233,36,27)" rx="2" ry="2" />
+<text  x="1119.25" y="223.5" ></text>
+</g>
+<g >
+<title>strdup (2 samples, 0.18%)</title><rect x="15.3" y="277" width="2.2" height="15.0" fill="rgb(249,182,14)" rx="2" ry="2" />
+<text  x="18.34" y="287.5" ></text>
+</g>
+<g >
+<title>strdup (1 samples, 0.09%)</title><rect x="1187.9" y="277" width="1.0" height="15.0" fill="rgb(241,24,22)" rx="2" ry="2" />
+<text  x="1190.86" y="287.5" ></text>
+</g>
+<g >
+<title>HYD_pmcd_pmi_fill_in_proxy_args (pmiserv_utils.c) (20 samples, 1.81%)</title><rect x="944.2" y="293" width="21.3" height="15.0" fill="rgb(223,190,4)" rx="2" ry="2" />
+<text  x="947.17" y="303.5" >H..</text>
+</g>
+<g >
+<title>0x7f47ff4d10ec (1 samples, 0.09%)</title><rect x="1162.2" y="85" width="1.1" height="15.0" fill="rgb(205,188,21)" rx="2" ry="2" />
+<text  x="1165.21" y="95.5" ></text>
+</g>
+<g >
+<title>HYD_pmcd_pmi_alloc_pg_scratch (pmiserv_utils.c) (4 samples, 0.36%)</title><rect x="405.5" y="293" width="4.2" height="15.0" fill="rgb(219,60,46)" rx="2" ry="2" />
+<text  x="408.47" y="303.5" ></text>
+</g>
+<g >
+<title>parse_args (utils.c) (2 samples, 0.18%)</title><rect x="1116.2" y="293" width="2.2" height="15.0" fill="rgb(244,200,33)" rx="2" ry="2" />
+<text  x="1119.25" y="303.5" ></text>
+</g>
+<g >
+<title>strdup (2 samples, 0.18%)</title><rect x="331.7" y="245" width="2.2" height="15.0" fill="rgb(247,206,36)" rx="2" ry="2" />
+<text  x="334.72" y="255.5" ></text>
+</g>
+<g >
+<title>0x7f47ff285464 (8 samples, 0.72%)</title><rect x="1166.5" y="213" width="8.5" height="15.0" fill="rgb(226,181,46)" rx="2" ry="2" />
+<text  x="1169.49" y="223.5" ></text>
+</g>
+<g >
+<title>HYDU_list_inherited_env (env.c) (285 samples, 25.82%)</title><rect x="18.6" y="309" width="304.6" height="15.0" fill="rgb(254,27,41)" rx="2" ry="2" />
+<text  x="21.55" y="319.5" >HYDU_list_inherited_env (env.c)</text>
+</g>
+<g >
+<title>HYDU_alloc_node (alloc.c) (1 samples, 0.09%)</title><rect x="12.1" y="293" width="1.1" height="15.0" fill="rgb(241,179,24)" rx="2" ry="2" />
+<text  x="15.14" y="303.5" ></text>
+</g>
+<g >
+<title>strdup (1 samples, 0.09%)</title><rect x="404.4" y="277" width="1.1" height="15.0" fill="rgb(246,174,3)" rx="2" ry="2" />
+<text  x="407.40" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff285477 (1 samples, 0.09%)</title><rect x="1175.0" y="213" width="1.1" height="15.0" fill="rgb(253,21,25)" rx="2" ry="2" />
+<text  x="1178.04" y="223.5" ></text>
+</g>
+<g >
+<title>strdup (2 samples, 0.18%)</title><rect x="1038.2" y="245" width="2.2" height="15.0" fill="rgb(227,131,28)" rx="2" ry="2" />
+<text  x="1041.22" y="255.5" ></text>
+</g>
+<g >
+<title>_IO_fopen (1 samples, 0.09%)</title><rect x="1153.7" y="197" width="1.0" height="15.0" fill="rgb(209,31,18)" rx="2" ry="2" />
+<text  x="1156.66" y="207.5" ></text>
+</g>
+<g >
+<title>_IO_file_underflow (1 samples, 0.09%)</title><rect x="1155.8" y="181" width="1.1" height="15.0" fill="rgb(237,22,6)" rx="2" ry="2" />
+<text  x="1158.80" y="191.5" ></text>
+</g>
+<g >
+<title>HYDU_create_proxy_list (alloc.c) (3 samples, 0.27%)</title><rect x="14.3" y="309" width="3.2" height="15.0" fill="rgb(240,33,46)" rx="2" ry="2" />
+<text  x="17.28" y="319.5" ></text>
+</g>
+<g >
+<title>HYDU_append_env_to_list (env.c) (3 samples, 0.27%)</title><rect x="1091.7" y="293" width="3.2" height="15.0" fill="rgb(210,190,15)" rx="2" ry="2" />
+<text  x="1094.67" y="303.5" ></text>
+</g>
+<g >
+<title>_dl_catch_exception (5 samples, 0.45%)</title><rect x="1157.9" y="101" width="5.4" height="15.0" fill="rgb(254,228,32)" rx="2" ry="2" />
+<text  x="1160.93" y="111.5" ></text>
+</g>
+<g >
+<title>HYD_pmcd_pmi_fill_in_exec_launch_info (pmiserv_utils.c) (13 samples, 1.18%)</title><rect x="965.5" y="277" width="13.9" height="15.0" fill="rgb(246,25,4)" rx="2" ry="2" />
+<text  x="968.54" y="287.5" ></text>
+</g>
+<g >
+<title>0x7f47ff284eb1 (1 samples, 0.09%)</title><rect x="1172.9" y="181" width="1.1" height="15.0" fill="rgb(227,137,12)" rx="2" ry="2" />
+<text  x="1175.90" y="191.5" ></text>
+</g>
+</g>
+</svg>
