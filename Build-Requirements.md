@@ -40,21 +40,21 @@ The list of supported compilers (and minimum versions) can change with newer VT 
 | `develop` | Mac OS X | Clang | clang-8 | ![apple clang 8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20macosx,%20mpich)/badge.svg?branch=develop) |
 | `develop` | alpine | Clang | clang-8 | [![clang-8, alpine, mpich](https://dev.azure.com/DARMA-tasking/DARMA/_apis/build/status/PR%20tests%20(clang-8%2C%20alpine%2C%20mpich)?branchName=develop&Label=(clang-8.0%2C%20alpine%2C%20mpich))](https://dev.azure.com/DARMA-tasking/DARMA/_build/latest?definitionId=6&branchName=develop) |
 | `develop` | ubuntu 18.04 | Intel | icc-18 |[![intel 18.03, ubuntu, mpich](https://dev.azure.com/DARMA-tasking/DARMA/_apis/build/status/PR%20tests%20(intel%2018.03%2C%20ubuntu%2C%20mpich)?branchName=develop&Label=(intel-18.03%2C%20ubuntu%2C%20mpich))](https://dev.azure.com/DARMA-tasking/DARMA/_build/latest?definitionId=13&branchName=develop) |
-| `develop` | ubuntu 18.04 | Intel | icc-19 | ![icc-19](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2019.1,%20ubuntu,%20mpich)/badge.svg?branch=develop) |
+| `develop` | ubuntu 18.04 | Intel | icc-19 |  [![intel 19, ubuntu, mpich](https://dev.azure.com/DARMA-tasking/DARMA/_apis/build/status/PR%20tests%20(intel%2019%2C%20ubuntu-mpich)?branchName=develop&Label=(intel-19%2C%20ubuntu%2C%20mpich))](https://dev.azure.com/DARMA-tasking/DARMA/_build?definitionId=18&branchName=develop)  |
 | `develop` | ubuntu 18.04 | Nvidia | nvcc-10.1 | [![nvidia cuda 10.1, ubuntu, mpich](https://dev.azure.com/DARMA-tasking/DARMA/_apis/build/status/PR%20tests%20(nvidia%20cuda%2010.1%2C%20ubuntu%2C%20mpich)?branchName=develop&Label=(nvidia%20cuda%2010.1%2C%20ubuntu%2C%20mpich))](https://dev.azure.com/DARMA-tasking/DARMA/_build/latest?definitionId=11&branchName=develop) |
 | `develop` | ubuntu 18.04 | Nvidia | nvcc-11.0 | [![nvidia cuda 11.0, ubuntu, mpich](https://dev.azure.com/DARMA-tasking/DARMA/_apis/build/status/PR%20tests%20(nvidia%20cuda%2011.0%2C%20ubuntu%2C%20mpich)?branchName=develop&Label=(nvidia%20cuda%2011.0%2C%20ubuntu%2C%20mpich))](https://dev.azure.com/DARMA-tasking/DARMA/_build/latest?definitionId=12&branchName=develop) |
-| `1.0.1` | ubuntu 18.04 | GNU | gcc-5 | ![gcc-5](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-5,%20ubuntu,%20mpich)/badge.svg?branch=1.0) |
-| `1.0.1` | ubuntu 18.04 | GNU | gcc-6 | ![gcc-6](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-6,%20ubuntu,%20mpich)/badge.svg?branch=1.0) |
-| `1.0.1` | ubuntu 18.04 | GNU | gcc-7 | ![gcc-7](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-7,%20ubuntu,%20mpich,%20trace%20runtime,%20LB)/badge.svg?branch=1.0) |
-| `1.0.1` | ubuntu 18.04 | GNU | gcc-8 | ![gcc-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-8,%20ubuntu,%20mpich,%20address%20sanitizer)/badge.svg?branch=1.0) |
-| `1.0.1` | ubuntu 18.04 | Clang | clang-3.9 | ![clang-3.9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-3.9,%20ubuntu,%20mpich)/badge.svg?branch=1.0) |
-| `1.0.1` | ubuntu 18.04 | Clang | clang-5 | ![clang-5, ubuntu, mpich, trace](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-5.0,%20ubuntu,%20mpich,%20trace)/badge.svg?branch=1.0) |
-| `1.0.1` | Mac OS X | Clang | clang-8 | ![apple clang 8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20macosx,%20mpich)/badge.svg?branch=1.0) |
-| `1.0.1` | alpine | Clang | clang-8 | ![clang-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20alpine,%20mpich)/badge.svg?branch=1.0) |
-| `1.0.1` | ubuntu 18.04 | Intel | icc-18 | ![icc-18](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2018.03,%20ubuntu,%20mpich)/badge.svg?branch=1.0) |
-| `1.0.1` | ubuntu 18.04 | Intel | icc-19 |  |
-| `1.0.1` | ubuntu 18.04 | Nvidia | nvcc-10.1 |  |
-| `1.0.1` | ubuntu 18.04 | Nvidia | nvcc-11.0 |  |
+| `1.0.2` | ubuntu 18.04 | GNU | gcc-5 | ![gcc-5](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-5,%20ubuntu,%20mpich)/badge.svg?branch=1.0) |
+| `1.0.2` | ubuntu 18.04 | GNU | gcc-6 | ![gcc-6](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-6,%20ubuntu,%20mpich)/badge.svg?branch=1.0) |
+| `1.0.2` | ubuntu 18.04 | GNU | gcc-7 | ![gcc-7](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-7,%20ubuntu,%20mpich,%20trace%20runtime,%20LB)/badge.svg?branch=1.0) |
+| `1.0.2` | ubuntu 18.04 | GNU | gcc-8 | ![gcc-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(gcc-8,%20ubuntu,%20mpich,%20address%20sanitizer)/badge.svg?branch=1.0) |
+| `1.0.2` | ubuntu 18.04 | Clang | clang-3.9 | ![clang-3.9](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-3.9,%20ubuntu,%20mpich)/badge.svg?branch=1.0) |
+| `1.0.2` | ubuntu 18.04 | Clang | clang-5 | ![clang-5, ubuntu, mpich, trace](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-5.0,%20ubuntu,%20mpich,%20trace)/badge.svg?branch=1.0) |
+| `1.0.2` | Mac OS X | Clang | clang-8 | ![apple clang 8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20macosx,%20mpich)/badge.svg?branch=1.0) |
+| `1.0.2` | alpine | Clang | clang-8 | ![clang-8](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(clang-8,%20alpine,%20mpich)/badge.svg?branch=1.0) |
+| `1.0.2` | ubuntu 18.04 | Intel | icc-18 | ![icc-18](https://github.com/DARMA-tasking/vt/workflows/PR%20tests%20(intel%2018.03,%20ubuntu,%20mpich)/badge.svg?branch=1.0) |
+| `1.0.2` | ubuntu 18.04 | Intel | icc-19 | [![intel 19, ubuntu, mpich](https://dev.azure.com/DARMA-tasking/DARMA/_apis/build/status/PR%20tests%20(intel%2019%2C%20ubuntu-mpich)?branchName=develop&Label=(intel-19%2C%20ubuntu%2C%20mpich))](https://dev.azure.com/DARMA-tasking/DARMA/_build?definitionId=18&branchName=1.0) |
+| `1.0.2` | ubuntu 18.04 | Nvidia | nvcc-10.1 | [![nvidia cuda 10.1, ubuntu, mpich](https://dev.azure.com/DARMA-tasking/DARMA/_apis/build/status/PR%20tests%20(nvidia%20cuda%2010.1%2C%20ubuntu%2C%20mpich)?branchName=develop&Label=(nvidia%20cuda%2010.1%2C%20ubuntu%2C%20mpich))](https://dev.azure.com/DARMA-tasking/DARMA/_build/latest?definitionId=11&branchName=1.0) |
+| `1.0.2` | ubuntu 18.04 | Nvidia | nvcc-11.0 | [![nvidia cuda 11.0, ubuntu, mpich](https://dev.azure.com/DARMA-tasking/DARMA/_apis/build/status/PR%20tests%20(nvidia%20cuda%2011.0%2C%20ubuntu%2C%20mpich)?branchName=develop&Label=(nvidia%20cuda%2011.0%2C%20ubuntu%2C%20mpich))](https://dev.azure.com/DARMA-tasking/DARMA/_build/latest?definitionId=12&branchName=1.0) |
 
 ## Compiler Features
 
