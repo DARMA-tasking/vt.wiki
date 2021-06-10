@@ -10,7 +10,6 @@ If you are a new developer, you should browse the "Developers" section to learn 
 
 - [Build Requirements](https://github.com/DARMA-tasking/vt/wiki/Build-Requirements)
 - [Supported Compiler Targets](https://github.com/DARMA-tasking/vt/wiki/Build-Requirements#supported-compilers)
-- [Current Release Status](https://github.com/DARMA-tasking/vt/wiki/Release-Status)
 - [Documentation](https://github.com/DARMA-tasking/vt/wiki/Documentation)
 - [Third-Party Libraries (TPLs)](https://github.com/DARMA-tasking/vt/wiki/Third-Party-Libraries-(TPLs))
 - [Container Building](https://github.com/DARMA-tasking/vt/wiki/Container-Building)
