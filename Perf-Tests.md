@@ -6,6 +6,9 @@ Configuration:
 - Build Type: **Release**
 - Unity Build: **OFF**
 - Production Mode: **OFF**
+[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_past_runs.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_past_runs.png)
+[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_time.png)
+[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)
 Following flamegraphs were generated using [Heaptrack](https://github.com/KDE/heaptrack) and [Flamegraph](https://github.com/brendangregg/FlameGraph)
 ### jacobi2d_vt node: 0
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_0.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_0.svg)
