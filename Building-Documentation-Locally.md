@@ -4,6 +4,7 @@ To build the documentation locally, it is best to do it inside a container. Howe
   1. Clone `vt`, then `cd vt`.
   1. Configure the build through variables: `export VT_DOCS=1; export COMPILER_TYPE=gnu; export COMPILER=gcc-8`
   1. Set the cache directory so that generated docs are available on host machine: `export CACHE=/tmp/docs`
+  1. `docker-compose pull ubuntu-docs-interactive`
   1. `docker-compose run ubuntu-docs-interactive`
   1. Once the container builds and it is running:
       1. `/vt/ci/build_cpp.sh /vt /build`
