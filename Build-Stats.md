@@ -25,84 +25,84 @@ Following graphs were generated using data created by [ClangBuildAnalyzer](https
 [![](https://github.com/DARMA-tasking/vt/wiki/build_stats_tmp/most_expensive_templates.png)](https://github.com/DARMA-tasking/vt/wiki/build_stats_tmp/most_expensive_templates.png)
 | Label | Name | Times | Avg (ms) |
 |---|:---:|---|---|
-| **0** | ` checkpoint::instantiateObjSerializer<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>` | **363** | **367** |
-| **1** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **367** |
-| **2** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **269** |
-| **3** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **213** |
-| **4** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **173** |
-| **5** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **117** |
-| **6** | ` checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>` | **363** | **97** |
-| **7** | ` checkpoint::dispatch::vrt::InstantiateIfPossible<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, void>::registerIt` | **363** | **92** |
-| **8** | ` checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>` | **363** | **91** |
-| **9** | ` checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>::Registrar` | **363** | **91** |
-| **10** | ` vt::messaging::MsgSharedPtr<vt::messaging::ActiveMsg<vt::messaging::ActiveEnvelope> >::MsgSharedPtr` | **210** | **139** |
-| **11** | ` vt::messaging::MsgSharedPtr<vt::messaging::ActiveMsg<vt::messaging::ActiveEnvelope> >::init` | **204** | **143** |
-| **12** | ` vt::messageRef<vt::messaging::ActiveMsg<vt::messaging::ActiveEnvelope> >` | **204** | **142** |
-| **13** | ` vt::envelopeRef<vt::messaging::ActiveEnvelope>` | **204** | **141** |
-| **14** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **78** |
-| **15** | ` vt::debug::assert::assertOutInfo<short, const char *, const char *, const char *>` | **204** | **139** |
-| **16** | ` checkpoint::operator\|<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>` | **363** | **66** |
-| **17** | ` checkpoint::dispatch::Traverse::with<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>` | **364** | **66** |
-| **18** | ` vt::location::EntityLocationCoord<int>::EntityLocationCoord` | **158** | **148** |
-| **19** | ` checkpoint::dispatch::SerializerDispatchByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> >::operator()<vt::runtime::component::detail::DiagnosticBase>` | **363** | **63** |
-| **20** | ` checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> >::operator()<vt::runtime::component::detail::DiagnosticBase>` | **363** | **62** |
-| **21** | ` checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> >::apply<vt::runtime::component::detail::DiagnosticBase>` | **363** | **61** |
-| **22** | ` checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> >::applyStatic<vt::runtime::component::detail::DiagnosticBase>` | **363** | **60** |
-| **23** | ` testing::internal::TypeParameterizedTestSuite<TestConstruct, testing::internal::Templates1<test_construct_1>, testing::internal::Types8<vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<int>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<long>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<std::__cxx11::basic_string<char> >, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<test_data::A>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<test_data::B>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<test_data::C>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<int, int>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<long, long> > >::Register` | **1** | **20689** |
-| **24** | ` testing::internal::TypeParameterizedTest<TestConstruct, testing::internal::TemplateSel<test_construct_1>, testing::internal::Types8<vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<int>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<long>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<std::__cxx11::basic_string<char> >, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<test_data::A>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<test_data::B>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<test_data::C>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<int, int>, vt::tests::unit::no_idx::multi_param_no_idx_::TestCol<long, long> > >::Register` | **1** | **20689** |
+| **0** | ` checkpoint::instantiateObjSerializer<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>` | **363** | **356** |
+| **1** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **356** |
+| **2** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **262** |
+| **3** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **208** |
+| **4** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **168** |
+| **5** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **114** |
+| **6** | ` checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>` | **363** | **93** |
+| **7** | ` checkpoint::dispatch::vrt::InstantiateIfPossible<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, void>::registerIt` | **363** | **88** |
+| **8** | ` checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>` | **363** | **87** |
+| **9** | ` checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>::Registrar` | **363** | **87** |
+| **10** | ` vt::messaging::MsgSharedPtr<vt::messaging::ActiveMsg<vt::messaging::ActiveEnvelope> >::MsgSharedPtr` | **208** | **138** |
+| **11** | ` vt::messaging::MsgSharedPtr<vt::messaging::ActiveMsg<vt::messaging::ActiveEnvelope> >::init` | **204** | **141** |
+| **12** | ` vt::messageRef<vt::messaging::ActiveMsg<vt::messaging::ActiveEnvelope> >` | **204** | **140** |
+| **13** | ` vt::envelopeRef<vt::messaging::ActiveEnvelope>` | **204** | **138** |
+| **14** | ` vt::debug::assert::assertOutInfo<short, const char *, const char *, const char *>` | **204** | **137** |
+| **15** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer>::_recur_register` | **363** | **76** |
+| **16** | ` checkpoint::operator\|<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>` | **363** | **64** |
+| **17** | ` checkpoint::dispatch::Traverse::with<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>` | **364** | **63** |
+| **18** | ` checkpoint::dispatch::SerializerDispatchByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> >::operator()<vt::runtime::component::detail::DiagnosticBase>` | **363** | **61** |
+| **19** | ` checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> >::operator()<vt::runtime::component::detail::DiagnosticBase>` | **363** | **60** |
+| **20** | ` checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> >::apply<vt::runtime::component::detail::DiagnosticBase>` | **363** | **58** |
+| **21** | ` vt::location::EntityLocationCoord<int>::EntityLocationCoord` | **158** | **133** |
+| **22** | ` checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> >::applyStatic<vt::runtime::component::detail::DiagnosticBase>` | **363** | **58** |
+| **23** | ` checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::serializeIntrusive` | **363** | **55** |
+| **24** | ` vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::Footprinter>` | **363** | **55** |
 *** 
 ## Template sets that took longest to instantiate 
 [![](https://github.com/DARMA-tasking/vt/wiki/build_stats_tmp/most_expensive_templates_sets.png)](https://github.com/DARMA-tasking/vt/wiki/build_stats_tmp/most_expensive_templates_sets.png)
 | Label | Name | Times | Avg (ms) |
 |---|:---:|---|---|
-| **0** | ` checkpoint::dispatch::Traverse::with<$>` | **3840** | **42** |
-| **1** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$>` | **3817** | **39** |
-| **2** | ` checkpoint::instantiateObjSerializer<$>` | **448** | **324** |
-| **3** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register` | **448** | **323** |
-| **4** | ` checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$>` | **3136** | **46** |
-| **5** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$>` | **3327** | **43** |
-| **6** | ` checkpoint::dispatch::BasicDispatcher<$>::serializeIntrusive` | **3250** | **43** |
-| **7** | ` checkpoint::dispatch::vrt::InstantiateIfPossible<$>::registerIt` | **3136** | **38** |
-| **8** | ` checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<$>` | **3136** | **38** |
-| **9** | ` checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Registrar` | **3136** | **37** |
-| **10** | ` testing::internal::TypeParameterizedTestSuite<$>::Register` | **21** | **5135** |
-| **11** | ` testing::internal::TypeParameterizedTest<$>::Register` | **38** | **2837** |
-| **12** | ` testing::internal::TestFactoryImpl<$>::CreateTest` | **157** | **683** |
-| **13** | ` vt::vrt::collection::CollectionManager::construct<$>` | **46** | **2286** |
-| **14** | ` vt::vrt::collection::CollectionBase<$>::migrate` | **66** | **1578** |
-| **15** | ` vt::vrt::collection::CollectionManager::constructMap<$>` | **46** | **2262** |
-| **16** | ` vt::vrt::collection::CollectionElmAttorney<$>::migrate` | **66** | **1575** |
-| **17** | ` vt::vrt::collection::CollectionManager::migrate<$>` | **66** | **1574** |
-| **18** | ` vt::vrt::collection::CollectionManager::migrateOut<$>` | **66** | **1568** |
-| **19** | ` std::make_unique<$>` | **3120** | **32** |
-| **20** | ` vt::messaging::ActiveMessenger::sendMsg<$>` | **1330** | **72** |
-| **21** | ` vt::messaging::ActiveMessenger::sendMsgImpl<$>` | **914** | **104** |
-| **22** | ` vt::vrt::collection::CollectionManager::distConstruct<$>` | **46** | **1903** |
-| **23** | ` vt::messaging::ActiveMessenger::sendMsgSerializableImpl<$>` | **119** | **723** |
+| **0** | ` checkpoint::dispatch::Traverse::with<$>` | **3837** | **41** |
+| **1** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$>` | **3817** | **38** |
+| **2** | ` checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$>` | **3332** | **42** |
+| **3** | ` checkpoint::instantiateObjSerializer<$>` | **448** | **314** |
+| **4** | ` checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register` | **448** | **314** |
+| **5** | ` checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$>` | **3136** | **44** |
+| **6** | ` checkpoint::dispatch::BasicDispatcher<$>::serializeIntrusive` | **3253** | **42** |
+| **7** | ` checkpoint::dispatch::vrt::InstantiateIfPossible<$>::registerIt` | **3136** | **37** |
+| **8** | ` checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<$>` | **3136** | **36** |
+| **9** | ` checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Registrar` | **3136** | **36** |
+| **10** | ` testing::internal::TypeParameterizedTestSuite<$>::Register` | **21** | **5068** |
+| **11** | ` testing::internal::TypeParameterizedTest<$>::Register` | **38** | **2800** |
+| **12** | ` testing::internal::TestFactoryImpl<$>::CreateTest` | **157** | **675** |
+| **13** | ` vt::vrt::collection::CollectionManager::construct<$>` | **46** | **2239** |
+| **14** | ` vt::vrt::collection::CollectionManager::constructMap<$>` | **46** | **2213** |
+| **15** | ` vt::vrt::collection::CollectionBase<$>::migrate` | **66** | **1537** |
+| **16** | ` vt::vrt::collection::CollectionElmAttorney<$>::migrate` | **66** | **1534** |
+| **17** | ` vt::vrt::collection::CollectionManager::migrate<$>` | **66** | **1534** |
+| **18** | ` vt::vrt::collection::CollectionManager::migrateOut<$>` | **66** | **1529** |
+| **19** | ` std::make_unique<$>` | **3127** | **31** |
+| **20** | ` vt::messaging::ActiveMessenger::sendMsg<$>` | **1329** | **73** |
+| **21** | ` vt::messaging::ActiveMessenger::sendMsgImpl<$>` | **914** | **105** |
+| **22** | ` vt::messaging::ActiveMessenger::sendMsgSerializableImpl<$>` | **119** | **726** |
+| **23** | ` vt::vrt::collection::CollectionManager::distConstruct<$>` | **46** | **1857** |
 | **24** | ` vt::runtime::component::detail::DiagnosticBase::serialize<$>` | **2541** | **30** |
 *** 
 ## Most expensive headers 
 [![](https://github.com/DARMA-tasking/vt/wiki/build_stats_tmp/most_expensive_headers.png)](https://github.com/DARMA-tasking/vt/wiki/build_stats_tmp/most_expensive_headers.png)
 | Label | Name | Times | Avg (ms) |
 |---|:---:|---|---|
-| **0** | `src/vt/pool/pool.h` | **344** | **831** |
-| **1** | `src/vt/messaging/message.h` | **343** | **765** |
-| **2** | `src/vt/runtime/component/component_pack.h` | **360** | **717** |
-| **3** | `src/vt/runtime/component/component.h` | **362** | **660** |
-| **4** | `tests/extern/googletest/googletest/include/gtest/gtest.h` | **212** | **1112** |
-| **5** | `src/vt/runtime/component/diagnostic.h` | **363** | **554** |
-| **6** | `tests/unit/test_harness.h` | **203** | **973** |
-| **7** | `src/vt/messaging/active.h` | **207** | **877** |
-| **8** | `src/vt/config.h` | **398** | **442** |
-| **9** | `tests/unit/data_message.h` | **203** | **831** |
-| **10** | `tests/unit/test_parallel_harness.h` | **95** | **1692** |
-| **11** | `src/vt/transport.h` | **29** | **5445** |
-| **12** | `checkpoint/install/include/checkpoint/checkpoint.h` | **364** | **364** |
-| **13** | `src/vt/vrt/collection/manager.h` | **87** | **1372** |
-| **14** | `src/vt/scheduler/scheduler.h` | **203** | **446** |
-| **15** | `lib/fmt/include/fmt/core.h` | **400** | **211** |
-| **16** | `src/vt/pipe/callback/cb_union/cb_raw_base.h` | **138** | **490** |
-| **17** | `src/vt/pipe/callback/handler_send/callback_send_tl.h` | **139** | **469** |
-| **18** | `src/vt/context/context.h` | **358** | **176** |
-| **19** | `src/vt/collective/reduce/operators/default_msg.h` | **127** | **482** |
+| **0** | `src/vt/pool/pool.h` | **344** | **830** |
+| **1** | `src/vt/messaging/message.h` | **343** | **761** |
+| **2** | `src/vt/runtime/component/component_pack.h` | **360** | **710** |
+| **3** | `src/vt/runtime/component/component.h` | **362** | **654** |
+| **4** | `tests/extern/googletest/googletest/include/gtest/gtest.h` | **209** | **1104** |
+| **5** | `src/vt/runtime/component/diagnostic.h` | **364** | **545** |
+| **6** | `tests/unit/test_harness.h` | **203** | **965** |
+| **7** | `src/vt/messaging/active.h` | **206** | **869** |
+| **8** | `src/vt/config.h` | **398** | **445** |
+| **9** | `tests/unit/data_message.h` | **203** | **822** |
+| **10** | `src/vt/transport.h` | **29** | **5552** |
+| **11** | `tests/unit/test_parallel_harness.h` | **95** | **1670** |
+| **12** | `checkpoint/install/include/checkpoint/checkpoint.h` | **364** | **354** |
+| **13** | `src/vt/vrt/collection/manager.h` | **74** | **1607** |
+| **14** | `src/vt/scheduler/scheduler.h` | **203** | **435** |
+| **15** | `lib/fmt/include/fmt/core.h` | **400** | **218** |
+| **16** | `src/vt/pipe/callback/cb_union/cb_raw_base.h` | **138** | **488** |
+| **17** | `src/vt/pipe/callback/handler_send/callback_send_tl.h` | **139** | **466** |
+| **18** | `src/vt/context/context.h` | **358** | **180** |
+| **19** | `src/vt/collective/reduce/operators/default_msg.h` | **127** | **481** |
 *** 

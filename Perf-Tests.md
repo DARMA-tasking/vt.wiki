@@ -6,23 +6,11 @@ Configuration:
 - Build Type: **Release**
 - Unity Build: **OFF**
 - Production Mode: **OFF**
-## 
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/_past_runs.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/_past_runs.png)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_count_1.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_count_1.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_leaked_0.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_leaked_0.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_1.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_1.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_size_1.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_size_1.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_size_0.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_size_0.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_time.png)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_0.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_0.svg)
+## test_ping_pong
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_past_runs.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_past_runs.png)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_another.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_another.svg)
+[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_time.png)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_count_0.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_count_0.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/Bytes_Bytes_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/Bytes_Bytes_time.png)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_leaked_1.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_leaked_1.svg)
 *** 
 
 # Heaptrack result
