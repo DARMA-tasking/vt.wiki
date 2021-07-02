@@ -20,6 +20,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 - [Doxygen Style Guidelines](https://github.com/DARMA-tasking/vt/wiki/Doxygen-Style-Guidelines)
 - [Building Documentation Locally](https://github.com/DARMA-tasking/vt/wiki/Building-Documentation-Locally)
 - [Updating CI/workflows](https://github.com/DARMA-tasking/vt/wiki/Updating-CI-Targets)
+- [Using performance tests harness](https://github.com/DARMA-tasking/vt/wiki/Using-performance-test-harness)
 - [MPI Version/Configuration Info](https://github.com/DARMA-tasking/vt/wiki/MPI-Configuration)
 - [Application Configuration](https://github.com/DARMA-tasking/vt/wiki/Application-Configuration)
 - [Debugging](https://github.com/DARMA-tasking/vt/wiki/Debugging)
