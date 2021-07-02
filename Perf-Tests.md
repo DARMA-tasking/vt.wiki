@@ -11,7 +11,6 @@ Configuration:
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_Bytes_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_Bytes_time.png)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times_bk.csv)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times_bk.csv)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_time.png)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)
 *** 
 
