@@ -57,7 +57,8 @@ If you are a new developer, you should browse the "Developers" section to learn 
 
 # Releases
 
-* Latest stable release: [1.0.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.2)
+* Latest stable release: [1.1.0](https://github.com/DARMA-tasking/vt/releases/tag/1.1.0)
+* Stable release: [1.0.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.2)
 * Stable release: [1.0.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.1)
 * Stable release: [1.0.0](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0)
 * Latest pre-release version: [1.0.0-beta.10.4](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.10.4)
