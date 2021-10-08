@@ -9,8 +9,8 @@ Configuration:
 ## test_ping_pong
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_past_runs.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_past_runs.png)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_Bytes_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_Bytes_time.png)
+[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)
 *** 
 
 # Heaptrack result
