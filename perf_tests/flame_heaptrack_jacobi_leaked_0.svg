@@ -1,6 +1,6 @@
 <?xml version="1.0" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg version="1.1" width="1920" height="182" onload="init(evt)" viewBox="0 0 1920 182" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg version="1.1" width="1920" height="550" onload="init(evt)" viewBox="0 0 1920 550" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <!-- Flame graph stack visualization. See https://github.com/brendangregg/FlameGraph for latest version, and http://www.brendangregg.com/flamegraphs.html for examples. -->
 <!-- NOTES:  -->
 <defs>
@@ -412,1849 +412,1213 @@
 	}
 ]]>
 </script>
-<rect x="0.0" y="0" width="1920.0" height="182.0" fill="url(#background)"  />
+<rect x="0.0" y="0" width="1920.0" height="550.0" fill="url(#background)"  />
 <text id="title" x="960.00" y="24" >jacobi2d_vt node:0 number of bytes leaked</text>
-<text id="details" x="10.00" y="165" > </text>
+<text id="details" x="10.00" y="533" > </text>
 <text id="unzoom" x="10.00" y="24" class="hide">Reset Zoom</text>
 <text id="search" x="1810.00" y="24" >Search</text>
 <text id="ignorecase" x="1894.00" y="24" >ic</text>
-<text id="matched" x="1810.00" y="165" > </text>
+<text id="matched" x="1810.00" y="533" > </text>
 <g id="frames">
 <g >
-<title>__cxx_global_var_init.97 (166 bytes, 0.16%)</title><rect x="1905.6" y="85" width="3.1" height="15.0" fill="rgb(0,223,167)" rx="2" ry="2" />
-<text  x="1908.59" y="95.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::objregistry::ObjectEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.01%)</title><rect x="42.0" y="421" width="0.2" height="15.0" fill="rgb(0,207,116)" rx="2" ry="2" />
+<text  x="45.03" y="431.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::objregistry::ObjectEntry&lt;&gt;&amp;&amp;) (80 bytes, 0.08%)</title><rect x="1531.5" y="53" width="1.5" height="15.0" fill="rgb(0,213,73)" rx="2" ry="2" />
-<text  x="1534.51" y="63.5" ></text>
+<title>MPIDI_PG_InitConnKVS (257 bytes, 0.01%)</title><rect x="57.3" y="373" width="0.1" height="15.0" fill="rgb(0,212,168)" rx="2" ry="2" />
+<text  x="60.25" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1874.9" y="53" width="0.6" height="15.0" fill="rgb(0,224,163)" rx="2" ry="2" />
-<text  x="1877.86" y="63.5" ></text>
+<title>vt::group::GroupManager::newGroupCollective(bool, std::function&lt;&gt;, bool) (1,466 bytes, 0.03%)</title><rect x="1892.6" y="373" width="0.6" height="15.0" fill="rgb(0,202,2)" rx="2" ry="2" />
+<text  x="1895.64" y="383.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (24 bytes, 0.02%)</title><rect x="1500.0" y="53" width="0.4" height="15.0" fill="rgb(0,217,43)" rx="2" ry="2" />
-<text  x="1503.00" y="63.5" ></text>
+<title>hwloc_x86_discover (847 bytes, 0.02%)</title><rect x="1742.7" y="373" width="0.4" height="15.0" fill="rgb(0,218,118)" rx="2" ry="2" />
+<text  x="1745.74" y="383.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (78 bytes, 0.08%)</title><rect x="1474.5" y="69" width="1.4" height="15.0" fill="rgb(0,195,19)" rx="2" ry="2" />
-<text  x="1477.50" y="79.5" ></text>
+<title>std::vector&lt;&gt;::_M_default_append(unsigned long) (8,704 bytes, 0.19%)</title><rect x="1885.0" y="325" width="3.6" height="15.0" fill="rgb(0,214,81)" rx="2" ry="2" />
+<text  x="1888.04" y="335.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.49 (188 bytes, 0.18%)</title><rect x="1582.2" y="85" width="3.5" height="15.0" fill="rgb(0,192,175)" rx="2" ry="2" />
-<text  x="1585.22" y="95.5" ></text>
+<title>non-virtual thunk to vt::messaging::ActiveMessenger::progress() (704 bytes, 0.02%)</title><rect x="1892.3" y="373" width="0.3" height="15.0" fill="rgb(0,229,114)" rx="2" ry="2" />
+<text  x="1895.26" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (10,288 bytes, 10.04%)</title><rect x="1628.6" y="53" width="190.7" height="15.0" fill="rgb(0,200,117)" rx="2" ry="2" />
-<text  x="1631.59" y="63.5" >vt::auto_registry::Regis..</text>
+<title>checkpoint::dispatch::vrt::serializer_registry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.01%)</title><rect x="44.1" y="437" width="0.1" height="15.0" fill="rgb(0,210,186)" rx="2" ry="2" />
+<text  x="47.07" y="447.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.96 (24 bytes, 0.02%)</title><rect x="1905.1" y="85" width="0.5" height="15.0" fill="rgb(0,229,30)" rx="2" ry="2" />
-<text  x="1908.14" y="95.5" ></text>
+<title>__cxx_global_var_init.78 (2,232 bytes, 0.05%)</title><rect x="51.6" y="453" width="0.9" height="15.0" fill="rgb(0,215,119)" rx="2" ry="2" />
+<text  x="54.59" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1896.6" y="53" width="0.6" height="15.0" fill="rgb(0,238,202)" rx="2" ry="2" />
-<text  x="1899.64" y="63.5" ></text>
+<title>vt::location::EntityLocationCoord&lt;&gt;::registerEntity(vt::vrt::collection::VrtElmProxy&lt;&gt; const&amp;, short const&amp;, std::function&lt;&gt;, bool const&amp;) (9,816 bytes, 0.21%)</title><rect x="1904.1" y="341" width="4.1" height="15.0" fill="rgb(0,223,18)" rx="2" ry="2" />
+<text  x="1907.14" y="351.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.98 (24 bytes, 0.02%)</title><rect x="1908.7" y="85" width="0.4" height="15.0" fill="rgb(0,227,169)" rx="2" ry="2" />
-<text  x="1911.67" y="95.5" ></text>
+<title>MPID_Init (4,072,569 bytes, 88.60%)</title><rect x="54.1" y="389" width="1683.4" height="15.0" fill="rgb(0,203,95)" rx="2" ry="2" />
+<text  x="57.07" y="399.5" >MPID_Init</text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (22 bytes, 0.02%)</title><rect x="1501.3" y="53" width="0.4" height="15.0" fill="rgb(0,233,67)" rx="2" ry="2" />
-<text  x="1504.34" y="63.5" ></text>
+<title>vt::objgroup::proxy::Proxy&lt;&gt; vt::objgroup::ObjGroupManager::makeCollectiveObj&lt;&gt;(vt::phase::PhaseManager*, std::unique_ptr&lt;&gt;) (528 bytes, 0.01%)</title><rect x="1819.6" y="325" width="0.3" height="15.0" fill="rgb(0,220,135)" rx="2" ry="2" />
+<text  x="1822.64" y="335.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (118 bytes, 0.12%)</title><rect x="1906.5" y="53" width="2.2" height="15.0" fill="rgb(0,202,209)" rx="2" ry="2" />
-<text  x="1909.48" y="63.5" ></text>
+<title>main (4,491,244 bytes, 97.71%)</title><rect x="53.5" y="485" width="1856.5" height="15.0" fill="rgb(0,192,8)" rx="2" ry="2" />
+<text  x="56.48" y="495.5" >main</text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1594.2" y="53" width="0.6" height="15.0" fill="rgb(0,222,135)" rx="2" ry="2" />
-<text  x="1597.23" y="63.5" ></text>
+<title>vt::vrt::collection::TypelessHolder::insertCollectionInfo(unsigned long, std::shared_ptr&lt;&gt;, std::function&lt;&gt;) (288 bytes, 0.01%)</title><rect x="1893.4" y="389" width="0.2" height="15.0" fill="rgb(0,227,28)" rx="2" ry="2" />
+<text  x="1896.44" y="399.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1556.1" y="53" width="0.6" height="15.0" fill="rgb(0,191,141)" rx="2" ry="2" />
-<text  x="1559.10" y="63.5" ></text>
+<title>__cxx_global_var_init.122 (1,640 bytes, 0.04%)</title><rect x="42.6" y="453" width="0.7" height="15.0" fill="rgb(0,236,122)" rx="2" ry="2" />
+<text  x="45.60" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1508.9" y="53" width="0.6" height="15.0" fill="rgb(0,233,202)" rx="2" ry="2" />
-<text  x="1511.86" y="63.5" ></text>
+<title>std::_Hashtable&lt;&gt;::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node&lt;&gt;*, unsigned long) (472 bytes, 0.01%)</title><rect x="1908.0" y="293" width="0.2" height="15.0" fill="rgb(0,199,201)" rx="2" ry="2" />
+<text  x="1911.01" y="303.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.47 (88 bytes, 0.09%)</title><rect x="1580.1" y="85" width="1.7" height="15.0" fill="rgb(0,219,158)" rx="2" ry="2" />
-<text  x="1583.14" y="95.5" ></text>
+<title>0x7f618499a464 (244 bytes, 0.01%)</title><rect x="55.5" y="229" width="0.1" height="15.0" fill="rgb(0,196,147)" rx="2" ry="2" />
+<text  x="58.50" y="239.5" ></text>
 </g>
 <g >
-<title>all (102,517 bytes, 100%)</title><rect x="10.0" y="133" width="1900.0" height="15.0" fill="rgb(0,203,94)" rx="2" ry="2" />
-<text  x="13.00" y="143.5" ></text>
+<title>propagate_nodeset (1,760 bytes, 0.04%)</title><rect x="1743.1" y="357" width="0.7" height="15.0" fill="rgb(0,208,196)" rx="2" ry="2" />
+<text  x="1746.09" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1512.7" y="53" width="0.6" height="15.0" fill="rgb(0,234,12)" rx="2" ry="2" />
-<text  x="1515.72" y="63.5" ></text>
+<title>vt::elm::ElementStats::sendToEntity(vt::elm::ElementIDStruct, vt::elm::ElementIDStruct, double) (760 bytes, 0.02%)</title><rect x="1817.6" y="69" width="0.3" height="15.0" fill="rgb(0,205,190)" rx="2" ry="2" />
+<text  x="1820.62" y="79.5" ></text>
 </g>
 <g >
-<title>_GLOBAL__sub_I_args.cc (275 bytes, 0.27%)</title><rect x="1357.5" y="85" width="5.1" height="15.0" fill="rgb(0,190,32)" rx="2" ry="2" />
-<text  x="1360.46" y="95.5" ></text>
+<title>0x7f61850f2d36 (1,282 bytes, 0.03%)</title><rect x="54.8" y="101" width="0.6" height="15.0" fill="rgb(0,208,115)" rx="2" ry="2" />
+<text  x="57.85" y="111.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (73 bytes, 0.07%)</title><rect x="1587.2" y="69" width="1.3" height="15.0" fill="rgb(0,219,149)" rx="2" ry="2" />
-<text  x="1590.18" y="79.5" ></text>
+<title>vt::collective::barrier::Barrier::waitBarrier(std::function&lt;&gt;, unsigned long const&amp;, bool) (648 bytes, 0.01%)</title><rect x="1891.6" y="373" width="0.3" height="15.0" fill="rgb(0,222,116)" rx="2" ry="2" />
+<text  x="1894.63" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.43 (48 bytes, 0.05%)</title><rect x="1572.0" y="85" width="0.9" height="15.0" fill="rgb(0,193,183)" rx="2" ry="2" />
-<text  x="1574.97" y="95.5" ></text>
+<title>std::_MakeUniq&lt;&gt;::__single_object std::make_unique&lt;&gt;(vt::group::InfoCollectiveConsType&amp;, int&amp;, std::function&lt;&gt;&amp;, unsigned long const&amp;, bool const&amp;, bool&amp;) (352 bytes, 0.01%)</title><rect x="1892.6" y="325" width="0.2" height="15.0" fill="rgb(0,194,154)" rx="2" ry="2" />
+<text  x="1895.64" y="335.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (56 bytes, 0.05%)</title><rect x="1831.4" y="53" width="1.1" height="15.0" fill="rgb(0,200,58)" rx="2" ry="2" />
-<text  x="1834.42" y="63.5" ></text>
+<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (725 bytes, 0.02%)</title><rect x="41.7" y="437" width="0.3" height="15.0" fill="rgb(0,236,166)" rx="2" ry="2" />
+<text  x="44.72" y="447.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (455 bytes, 0.44%)</title><rect x="1544.3" y="53" width="8.4" height="15.0" fill="rgb(0,217,175)" rx="2" ry="2" />
-<text  x="1547.26" y="63.5" ></text>
+<title>hwloc_look_linuxfs_io (2,663 bytes, 0.06%)</title><rect x="1741.6" y="373" width="1.1" height="15.0" fill="rgb(0,197,1)" rx="2" ry="2" />
+<text  x="1744.55" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1892.5" y="53" width="0.9" height="15.0" fill="rgb(0,230,47)" rx="2" ry="2" />
-<text  x="1895.47" y="63.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::messaging::ActiveMessenger**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (1,616 bytes, 0.04%)</title><rect x="1818.5" y="373" width="0.7" height="15.0" fill="rgb(0,222,123)" rx="2" ry="2" />
+<text  x="1821.55" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1509.5" y="69" width="0.4" height="15.0" fill="rgb(0,238,60)" rx="2" ry="2" />
-<text  x="1512.45" y="79.5" ></text>
+<title>propagate_nodeset (1,760 bytes, 0.04%)</title><rect x="1743.1" y="373" width="0.7" height="15.0" fill="rgb(0,200,51)" rx="2" ry="2" />
+<text  x="1746.09" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (120 bytes, 0.12%)</title><rect x="1533.0" y="69" width="2.2" height="15.0" fill="rgb(0,223,122)" rx="2" ry="2" />
-<text  x="1535.99" y="79.5" ></text>
+<title>vt::objgroup::ObjGroupManager::makeCollectiveImpl(std::unique_ptr&lt;&gt;, unsigned short, void*) (376 bytes, 0.01%)</title><rect x="1819.7" y="309" width="0.2" height="15.0" fill="rgb(0,212,105)" rx="2" ry="2" />
+<text  x="1822.70" y="319.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.28 (72 bytes, 0.07%)</title><rect x="1535.2" y="85" width="1.3" height="15.0" fill="rgb(0,232,13)" rx="2" ry="2" />
-<text  x="1538.22" y="95.5" ></text>
+<title>std::_Function_handler&lt;&gt;::_M_invoke(std::_Any_data const&amp;, vt::messaging::MsgSharedPtr&lt;&gt;&amp;&amp;) (420 bytes, 0.01%)</title><rect x="1892.1" y="341" width="0.2" height="15.0" fill="rgb(0,210,18)" rx="2" ry="2" />
+<text  x="1895.09" y="351.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.100 (344 bytes, 0.34%)</title><rect x="1414.4" y="85" width="6.4" height="15.0" fill="rgb(0,230,134)" rx="2" ry="2" />
-<text  x="1417.41" y="95.5" ></text>
+<title>MPIR_T_cat_create (3,657 bytes, 0.08%)</title><rect x="1811.4" y="357" width="1.5" height="15.0" fill="rgb(0,239,42)" rx="2" ry="2" />
+<text  x="1814.36" y="367.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (119 bytes, 0.12%)</title><rect x="1883.6" y="53" width="2.2" height="15.0" fill="rgb(0,210,154)" rx="2" ry="2" />
-<text  x="1886.57" y="63.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, std::tuple&lt;&gt;&amp;&amp;) (2,048 bytes, 0.04%)</title><rect x="51.7" y="421" width="0.8" height="15.0" fill="rgb(0,233,21)" rx="2" ry="2" />
+<text  x="54.67" y="431.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.31 (80 bytes, 0.08%)</title><rect x="1538.6" y="85" width="1.5" height="15.0" fill="rgb(0,210,200)" rx="2" ry="2" />
-<text  x="1541.63" y="95.5" ></text>
+<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (569 bytes, 0.01%)</title><rect x="43.5" y="437" width="0.2" height="15.0" fill="rgb(0,197,100)" rx="2" ry="2" />
+<text  x="46.51" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1908.8" y="53" width="0.3" height="15.0" fill="rgb(0,191,113)" rx="2" ry="2" />
-<text  x="1911.81" y="63.5" ></text>
+<title>__cxx_global_var_init.73 (392 bytes, 0.01%)</title><rect x="51.3" y="453" width="0.2" height="15.0" fill="rgb(0,230,114)" rx="2" ry="2" />
+<text  x="54.29" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1512.4" y="69" width="0.9" height="15.0" fill="rgb(0,190,59)" rx="2" ry="2" />
-<text  x="1515.42" y="79.5" ></text>
+<title>vt::messaging::PendingSend::sendMsg() (352 bytes, 0.01%)</title><rect x="1891.7" y="245" width="0.1" height="15.0" fill="rgb(0,203,71)" rx="2" ry="2" />
+<text  x="1894.68" y="255.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1581.8" y="69" width="0.4" height="15.0" fill="rgb(0,239,137)" rx="2" ry="2" />
-<text  x="1584.77" y="79.5" ></text>
+<title>hwloc_alloc_setup_object (3,168 bytes, 0.07%)</title><rect x="1739.5" y="357" width="1.3" height="15.0" fill="rgb(0,192,137)" rx="2" ry="2" />
+<text  x="1742.49" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarFunctor&lt;&gt;::RegistrarFunctor() (56 bytes, 0.05%)</title><rect x="1819.3" y="69" width="1.0" height="15.0" fill="rgb(0,190,2)" rx="2" ry="2" />
-<text  x="1822.26" y="79.5" ></text>
+<title>MPIDI_RMA_init (4,063,232 bytes, 88.40%)</title><rect x="57.4" y="373" width="1679.6" height="15.0" fill="rgb(0,193,68)" rx="2" ry="2" />
+<text  x="60.36" y="383.5" >MPIDI_RMA_init</text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1581.3" y="69" width="0.5" height="15.0" fill="rgb(0,202,5)" rx="2" ry="2" />
-<text  x="1584.33" y="79.5" ></text>
+<title>vt::elm::ElementStats::stopTime() (280 bytes, 0.01%)</title><rect x="1817.5" y="277" width="0.1" height="15.0" fill="rgb(0,202,49)" rx="2" ry="2" />
+<text  x="1820.46" y="287.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1456.6" y="69" width="0.4" height="15.0" fill="rgb(0,220,133)" rx="2" ry="2" />
-<text  x="1459.56" y="79.5" ></text>
+<title>vt::messaging::PendingSend::sendMsg() (864 bytes, 0.02%)</title><rect x="1817.6" y="149" width="0.3" height="15.0" fill="rgb(0,202,123)" rx="2" ry="2" />
+<text  x="1820.58" y="159.5" ></text>
 </g>
 <g >
-<title>vt::CLI::Validator::Validator(std::__cxx11::basic_string&lt;&gt;) (32 bytes, 0.03%)</title><rect x="1357.5" y="53" width="0.6" height="15.0" fill="rgb(0,235,27)" rx="2" ry="2" />
-<text  x="1360.46" y="63.5" ></text>
+<title>vt::rdma::Manager::construct() (808 bytes, 0.02%)</title><rect x="1888.6" y="357" width="0.4" height="15.0" fill="rgb(0,207,48)" rx="2" ry="2" />
+<text  x="1891.63" y="367.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.79 (48 bytes, 0.05%)</title><rect x="1873.7" y="85" width="0.9" height="15.0" fill="rgb(0,218,10)" rx="2" ry="2" />
-<text  x="1876.67" y="95.5" ></text>
+<title>vt::runSchedulerThrough(vt::epoch::EpochType) (1,124 bytes, 0.02%)</title><rect x="1892.1" y="453" width="0.5" height="15.0" fill="rgb(0,234,81)" rx="2" ry="2" />
+<text  x="1895.09" y="463.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.124 (102 bytes, 0.10%)</title><rect x="1474.5" y="85" width="1.9" height="15.0" fill="rgb(0,223,166)" rx="2" ry="2" />
-<text  x="1477.50" y="95.5" ></text>
+<title>fixup_sets (968 bytes, 0.02%)</title><rect x="1738.3" y="373" width="0.4" height="15.0" fill="rgb(0,223,69)" rx="2" ry="2" />
+<text  x="1741.34" y="383.5" ></text>
 </g>
 <g >
-<title>std::_Hashtable&lt;&gt;::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node&lt;&gt;*, unsigned long) (472 bytes, 0.46%)</title><rect x="1483.8" y="53" width="8.8" height="15.0" fill="rgb(0,232,204)" rx="2" ry="2" />
-<text  x="1486.82" y="63.5" ></text>
+<title>MPIR_T_cvar_init (168,139 bytes, 3.66%)</title><rect x="1743.9" y="389" width="69.5" height="15.0" fill="rgb(0,211,126)" rx="2" ry="2" />
+<text  x="1746.87" y="399.5" >MPIR_T_..</text>
 </g>
 <g >
-<title>__cxx_global_var_init.101 (24 bytes, 0.02%)</title><rect x="1420.8" y="85" width="0.4" height="15.0" fill="rgb(0,206,36)" rx="2" ry="2" />
-<text  x="1423.79" y="95.5" ></text>
+<title>propagate_nodeset (1,056 bytes, 0.02%)</title><rect x="1743.4" y="309" width="0.4" height="15.0" fill="rgb(0,190,17)" rx="2" ry="2" />
+<text  x="1746.38" y="319.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1591.8" y="69" width="0.4" height="15.0" fill="rgb(0,214,203)" rx="2" ry="2" />
-<text  x="1594.80" y="79.5" ></text>
+<title>vt::group::GroupManagerT&lt;&gt;::triggerContinuationT(unsigned long, vt::messaging::MsgSharedPtr&lt;&gt;) (420 bytes, 0.01%)</title><rect x="1892.1" y="357" width="0.2" height="15.0" fill="rgb(0,206,9)" rx="2" ry="2" />
+<text  x="1895.09" y="367.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.25 (236 bytes, 0.23%)</title><rect x="1526.2" y="85" width="4.4" height="15.0" fill="rgb(0,227,119)" rx="2" ry="2" />
-<text  x="1529.25" y="95.5" ></text>
+<title>propagate_nodeset (1,584 bytes, 0.03%)</title><rect x="1743.2" y="341" width="0.6" height="15.0" fill="rgb(0,227,154)" rx="2" ry="2" />
+<text  x="1746.16" y="351.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (74 bytes, 0.07%)</title><rect x="1461.7" y="69" width="1.4" height="15.0" fill="rgb(0,197,37)" rx="2" ry="2" />
-<text  x="1464.73" y="79.5" ></text>
+<title>vt::runtime::component::registry::Registrar&lt;&gt;::Registrar() (1,040 bytes, 0.02%)</title><rect x="46.3" y="437" width="0.4" height="15.0" fill="rgb(0,196,162)" rx="2" ry="2" />
+<text  x="49.26" y="447.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::vrt::objregistry::Registrar&lt;&gt;::Registrar() (80 bytes, 0.08%)</title><rect x="1531.5" y="69" width="1.5" height="15.0" fill="rgb(0,239,60)" rx="2" ry="2" />
-<text  x="1534.51" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::phase::PhaseManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (1,048 bytes, 0.02%)</title><rect x="1819.4" y="373" width="0.5" height="15.0" fill="rgb(0,225,172)" rx="2" ry="2" />
+<text  x="1822.42" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1898.8" y="53" width="0.3" height="15.0" fill="rgb(0,206,96)" rx="2" ry="2" />
-<text  x="1901.84" y="63.5" ></text>
+<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (279 bytes, 0.01%)</title><rect x="45.5" y="437" width="0.1" height="15.0" fill="rgb(0,211,207)" rx="2" ry="2" />
+<text  x="48.48" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1623.7" y="69" width="1.3" height="15.0" fill="rgb(0,237,27)" rx="2" ry="2" />
-<text  x="1626.69" y="79.5" ></text>
+<title>void vt::vrt::collection::CollectionManager::makeCollectionElement&lt;&gt;(unsigned long, LinearPb2DJacobi::IndexType, short, std::function&lt;&gt;&amp;, bool) (38,288 bytes, 0.83%)</title><rect x="1893.6" y="373" width="15.8" height="15.0" fill="rgb(0,227,83)" rx="2" ry="2" />
+<text  x="1896.56" y="383.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, vt::auto_registry::AutoRegInfo&lt;&gt;&amp;&amp;) (40 bytes, 0.04%)</title><rect x="1819.6" y="53" width="0.7" height="15.0" fill="rgb(0,205,7)" rx="2" ry="2" />
-<text  x="1822.56" y="63.5" ></text>
+<title>vt::messaging::PendingSend::~PendingSend() (352 bytes, 0.01%)</title><rect x="1891.7" y="277" width="0.1" height="15.0" fill="rgb(0,231,110)" rx="2" ry="2" />
+<text  x="1894.68" y="287.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, vt::auto_registry::AutoRegInfo&lt;&gt;&amp;&amp;) (40 bytes, 0.04%)</title><rect x="1529.6" y="53" width="0.7" height="15.0" fill="rgb(0,213,192)" rx="2" ry="2" />
-<text  x="1532.58" y="63.5" ></text>
+<title>long vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::vrt::collection::CollectionManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;) (288 bytes, 0.01%)</title><rect x="1816.0" y="389" width="0.1" height="15.0" fill="rgb(0,213,140)" rx="2" ry="2" />
+<text  x="1818.99" y="399.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (65 bytes, 0.06%)</title><rect x="1453.6" y="69" width="1.2" height="15.0" fill="rgb(0,217,94)" rx="2" ry="2" />
-<text  x="1456.61" y="79.5" ></text>
+<title>MPID_nem_tcp_get_business_card (2,992 bytes, 0.07%)</title><rect x="54.4" y="325" width="1.2" height="15.0" fill="rgb(0,221,170)" rx="2" ry="2" />
+<text  x="57.38" y="335.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (109 bytes, 0.11%)</title><rect x="1495.5" y="53" width="2.1" height="15.0" fill="rgb(0,204,175)" rx="2" ry="2" />
-<text  x="1498.54" y="63.5" ></text>
+<title>hwloc_obj_add_info (693 bytes, 0.02%)</title><rect x="1741.3" y="357" width="0.3" height="15.0" fill="rgb(0,228,110)" rx="2" ry="2" />
+<text  x="1744.27" y="367.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.121 (245 bytes, 0.24%)</title><rect x="1466.4" y="85" width="4.6" height="15.0" fill="rgb(0,208,101)" rx="2" ry="2" />
-<text  x="1469.44" y="95.5" ></text>
+<title>hwloc_bitmap_alloc (352 bytes, 0.01%)</title><rect x="1739.3" y="341" width="0.2" height="15.0" fill="rgb(0,231,165)" rx="2" ry="2" />
+<text  x="1742.35" y="351.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1492.7" y="53" width="0.3" height="15.0" fill="rgb(0,201,95)" rx="2" ry="2" />
-<text  x="1495.72" y="63.5" ></text>
+<title>__cxx_global_var_init.24 (376 bytes, 0.01%)</title><rect x="44.6" y="453" width="0.2" height="15.0" fill="rgb(0,231,139)" rx="2" ry="2" />
+<text  x="47.64" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1555.8" y="69" width="0.9" height="15.0" fill="rgb(0,238,150)" rx="2" ry="2" />
-<text  x="1558.81" y="79.5" ></text>
+<title>vt::runnable::RunnableNew::run() (420 bytes, 0.01%)</title><rect x="1892.1" y="389" width="0.2" height="15.0" fill="rgb(0,237,169)" rx="2" ry="2" />
+<text  x="1895.09" y="399.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1834.8" y="53" width="0.9" height="15.0" fill="rgb(0,227,6)" rx="2" ry="2" />
-<text  x="1837.83" y="63.5" ></text>
+<title>MPIR_Dataloop_alloc (288 bytes, 0.01%)</title><rect x="1737.4" y="277" width="0.1" height="15.0" fill="rgb(0,210,50)" rx="2" ry="2" />
+<text  x="1740.41" y="287.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1600.6" y="69" width="0.9" height="15.0" fill="rgb(0,203,24)" rx="2" ry="2" />
-<text  x="1603.56" y="79.5" ></text>
+<title>vt::term::TerminationDetector::makeEpochCollective(std::__cxx11::basic_string&lt;&gt; const&amp;, vt::term::ParentEpochCapture) (351 bytes, 0.01%)</title><rect x="1909.8" y="421" width="0.1" height="15.0" fill="rgb(0,207,37)" rx="2" ry="2" />
+<text  x="1912.76" y="431.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1537.3" y="69" width="1.3" height="15.0" fill="rgb(0,211,151)" rx="2" ry="2" />
-<text  x="1540.29" y="79.5" ></text>
+<title>MPID_nem_tcp_init (5,616 bytes, 0.12%)</title><rect x="54.4" y="341" width="2.3" height="15.0" fill="rgb(0,229,116)" rx="2" ry="2" />
+<text  x="57.38" y="351.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (17 bytes, 0.02%)</title><rect x="1894.2" y="53" width="0.4" height="15.0" fill="rgb(0,194,95)" rx="2" ry="2" />
-<text  x="1897.25" y="63.5" ></text>
+<title>hwloc__topology_init (1,357 bytes, 0.03%)</title><rect x="1737.5" y="389" width="0.6" height="15.0" fill="rgb(0,232,191)" rx="2" ry="2" />
+<text  x="1740.53" y="399.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.40 (48 bytes, 0.05%)</title><rect x="1554.9" y="85" width="0.9" height="15.0" fill="rgb(0,211,140)" rx="2" ry="2" />
-<text  x="1557.92" y="95.5" ></text>
+<title>__libc_start_main (32,470 bytes, 0.71%)</title><rect x="40.1" y="485" width="13.4" height="15.0" fill="rgb(0,215,128)" rx="2" ry="2" />
+<text  x="43.05" y="495.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1476.1" y="53" width="0.3" height="15.0" fill="rgb(0,209,39)" rx="2" ry="2" />
-<text  x="1479.09" y="63.5" ></text>
+<title>vt::collective::reduce::ReduceManager::ReduceManager() (266 bytes, 0.01%)</title><rect x="1816.8" y="341" width="0.1" height="15.0" fill="rgb(0,211,38)" rx="2" ry="2" />
+<text  x="1819.81" y="351.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (78 bytes, 0.08%)</title><rect x="1463.1" y="69" width="1.4" height="15.0" fill="rgb(0,228,99)" rx="2" ry="2" />
-<text  x="1466.10" y="79.5" ></text>
+<title>std::pair&lt;&gt; std::_Hashtable&lt;&gt;::_M_emplace&lt;&gt;(std::integral_constant&lt;&gt;, std::piecewise_construct_t const&amp;, std::tuple&lt;&gt;&amp;&amp;, std::tuple&lt;&gt;&amp;&amp;) (3,272 bytes, 0.07%)</title><rect x="1906.8" y="309" width="1.4" height="15.0" fill="rgb(0,220,83)" rx="2" ry="2" />
+<text  x="1909.85" y="319.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1474.2" y="53" width="0.3" height="15.0" fill="rgb(0,206,51)" rx="2" ry="2" />
-<text  x="1477.20" y="63.5" ></text>
+<title>vt::runtime::Runtime::setup() (704 bytes, 0.02%)</title><rect x="1891.6" y="405" width="0.3" height="15.0" fill="rgb(0,233,96)" rx="2" ry="2" />
+<text  x="1894.63" y="415.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1420.3" y="69" width="0.5" height="15.0" fill="rgb(0,195,64)" rx="2" ry="2" />
-<text  x="1423.34" y="79.5" ></text>
+<title>_GLOBAL__sub_I_args.cc (275 bytes, 0.01%)</title><rect x="40.1" y="453" width="0.1" height="15.0" fill="rgb(0,201,176)" rx="2" ry="2" />
+<text  x="43.05" y="463.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.102 (24 bytes, 0.02%)</title><rect x="1421.2" y="85" width="0.5" height="15.0" fill="rgb(0,233,179)" rx="2" ry="2" />
-<text  x="1424.23" y="95.5" ></text>
+<title>std::__detail::_Map_base&lt;&gt;::operator[](vt::elm::CommKey const&amp;) (384 bytes, 0.01%)</title><rect x="1817.8" y="37" width="0.1" height="15.0" fill="rgb(0,203,48)" rx="2" ry="2" />
+<text  x="1820.75" y="47.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (108 bytes, 0.11%)</title><rect x="1527.1" y="53" width="2.0" height="15.0" fill="rgb(0,224,57)" rx="2" ry="2" />
-<text  x="1530.13" y="63.5" ></text>
+<title>vt::vrt::collection::Holder&lt;&gt;::insert(vt::index::DenseIndexArray&lt;&gt; const&amp;, vt::vrt::collection::ElementHolder&lt;&gt;&amp;&amp;) (2,872 bytes, 0.06%)</title><rect x="1908.2" y="341" width="1.2" height="15.0" fill="rgb(0,235,190)" rx="2" ry="2" />
+<text  x="1911.20" y="351.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::objregistry::ObjectEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.31%)</title><rect x="1445.3" y="53" width="6.0" height="15.0" fill="rgb(0,209,143)" rx="2" ry="2" />
-<text  x="1448.33" y="63.5" ></text>
+<title>vt::objgroup::proxy::Proxy&lt;&gt; vt::objgroup::ObjGroupManager::makeCollective&lt;&gt;(vt::phase::PhaseManager*) (816 bytes, 0.02%)</title><rect x="1819.5" y="341" width="0.4" height="15.0" fill="rgb(0,212,204)" rx="2" ry="2" />
+<text  x="1822.52" y="351.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1889.3" y="69" width="1.4" height="15.0" fill="rgb(0,237,45)" rx="2" ry="2" />
-<text  x="1892.34" y="79.5" ></text>
+<title>vt::group::InfoColl::collectiveFn(vt::messaging::MsgSharedPtr&lt;&gt;) (420 bytes, 0.01%)</title><rect x="1892.1" y="325" width="0.2" height="15.0" fill="rgb(0,238,9)" rx="2" ry="2" />
+<text  x="1895.09" y="335.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1477.6" y="69" width="0.5" height="15.0" fill="rgb(0,231,34)" rx="2" ry="2" />
-<text  x="1480.61" y="79.5" ></text>
+<title>hwloc_bitmap_alloc (1,056 bytes, 0.02%)</title><rect x="1740.8" y="357" width="0.4" height="15.0" fill="rgb(0,234,56)" rx="2" ry="2" />
+<text  x="1743.80" y="367.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.120 (78 bytes, 0.08%)</title><rect x="1465.0" y="85" width="1.4" height="15.0" fill="rgb(0,230,3)" rx="2" ry="2" />
-<text  x="1467.99" y="95.5" ></text>
+<title>MPIR_Type_create_pairtype (392 bytes, 0.01%)</title><rect x="1737.4" y="357" width="0.1" height="15.0" fill="rgb(0,203,99)" rx="2" ry="2" />
+<text  x="1740.37" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1509.6" y="53" width="0.3" height="15.0" fill="rgb(0,205,54)" rx="2" ry="2" />
-<text  x="1512.60" y="63.5" ></text>
+<title>hwloc_linux_component_instantiate (520 bytes, 0.01%)</title><rect x="1738.8" y="341" width="0.2" height="15.0" fill="rgb(0,207,175)" rx="2" ry="2" />
+<text  x="1741.81" y="351.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.31%)</title><rect x="1422.6" y="53" width="5.9" height="15.0" fill="rgb(0,218,123)" rx="2" ry="2" />
-<text  x="1425.57" y="63.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::event::AsyncEvent**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (272 bytes, 0.01%)</title><rect x="1817.1" y="373" width="0.1" height="15.0" fill="rgb(0,224,33)" rx="2" ry="2" />
+<text  x="1820.10" y="383.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (25 bytes, 0.02%)</title><rect x="1891.6" y="53" width="0.4" height="15.0" fill="rgb(0,195,75)" rx="2" ry="2" />
-<text  x="1894.56" y="63.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::sched::Scheduler**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (1,104 bytes, 0.02%)</title><rect x="1889.2" y="373" width="0.5" height="15.0" fill="rgb(0,197,122)" rx="2" ry="2" />
+<text  x="1892.21" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1829.6" y="69" width="0.5" height="15.0" fill="rgb(0,229,77)" rx="2" ry="2" />
-<text  x="1832.64" y="79.5" ></text>
+<title>vt::runtime::Runtime::initializeComponents() (189,088 bytes, 4.11%)</title><rect x="1813.4" y="405" width="78.2" height="15.0" fill="rgb(0,213,137)" rx="2" ry="2" />
+<text  x="1816.43" y="415.5" >vt::runti..</text>
 </g>
 <g >
-<title>__cxx_global_var_init.48 (24 bytes, 0.02%)</title><rect x="1581.8" y="85" width="0.4" height="15.0" fill="rgb(0,196,182)" rx="2" ry="2" />
-<text  x="1584.77" y="95.5" ></text>
+<title>0x7f61849b9860 (1,530 bytes, 0.03%)</title><rect x="54.8" y="149" width="0.7" height="15.0" fill="rgb(0,202,64)" rx="2" ry="2" />
+<text  x="57.85" y="159.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.54 (56 bytes, 0.05%)</title><rect x="1589.9" y="85" width="1.0" height="15.0" fill="rgb(0,217,147)" rx="2" ry="2" />
-<text  x="1592.87" y="95.5" ></text>
+<title>vt::sched::BaseUnit::execute() (420 bytes, 0.01%)</title><rect x="1892.1" y="405" width="0.2" height="15.0" fill="rgb(0,231,101)" rx="2" ry="2" />
+<text  x="1895.09" y="415.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.52 (97 bytes, 0.09%)</title><rect x="1587.2" y="85" width="1.8" height="15.0" fill="rgb(0,221,51)" rx="2" ry="2" />
-<text  x="1590.18" y="95.5" ></text>
+<title>propagate_nodeset (1,408 bytes, 0.03%)</title><rect x="1743.2" y="325" width="0.6" height="15.0" fill="rgb(0,234,145)" rx="2" ry="2" />
+<text  x="1746.23" y="335.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (65 bytes, 0.06%)</title><rect x="1893.4" y="69" width="1.2" height="15.0" fill="rgb(0,228,86)" rx="2" ry="2" />
-<text  x="1896.36" y="79.5" ></text>
+<title>summarize (767 bytes, 0.02%)</title><rect x="1742.7" y="341" width="0.4" height="15.0" fill="rgb(0,223,35)" rx="2" ry="2" />
+<text  x="1745.74" y="351.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.58 (139 bytes, 0.14%)</title><rect x="1592.2" y="85" width="2.6" height="15.0" fill="rgb(0,200,123)" rx="2" ry="2" />
-<text  x="1595.24" y="95.5" ></text>
+<title>vt::sched::Scheduler::registerTrigger(vt::sched::SchedulerEvent const&amp;, std::function&lt;&gt;) (288 bytes, 0.01%)</title><rect x="1889.5" y="341" width="0.2" height="15.0" fill="rgb(0,191,133)" rx="2" ry="2" />
+<text  x="1892.55" y="351.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.68 (104 bytes, 0.10%)</title><rect x="1819.3" y="85" width="1.9" height="15.0" fill="rgb(0,219,74)" rx="2" ry="2" />
-<text  x="1822.26" y="95.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, std::function&lt;&gt; const&amp;) (256 bytes, 0.01%)</title><rect x="1893.1" y="261" width="0.1" height="15.0" fill="rgb(0,228,167)" rx="2" ry="2" />
+<text  x="1896.14" y="271.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.103 (24 bytes, 0.02%)</title><rect x="1421.7" y="85" width="0.4" height="15.0" fill="rgb(0,238,60)" rx="2" ry="2" />
-<text  x="1424.68" y="95.5" ></text>
+<title>__cxx_global_var_init.67 (10,320 bytes, 0.22%)</title><rect x="46.9" y="453" width="4.2" height="15.0" fill="rgb(0,227,20)" rx="2" ry="2" />
+<text  x="49.88" y="463.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.77 (56 bytes, 0.05%)</title><rect x="1833.3" y="85" width="1.1" height="15.0" fill="rgb(0,213,30)" rx="2" ry="2" />
-<text  x="1836.35" y="95.5" ></text>
+<title>vt::messaging::PendingSend::release() (864 bytes, 0.02%)</title><rect x="1817.6" y="165" width="0.3" height="15.0" fill="rgb(0,231,131)" rx="2" ry="2" />
+<text  x="1820.58" y="175.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1422.3" y="53" width="0.3" height="15.0" fill="rgb(0,236,119)" rx="2" ry="2" />
-<text  x="1425.27" y="63.5" ></text>
+<title>checkpoint::dispatch::vrt::serializer_registry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.01%)</title><rect x="41.3" y="437" width="0.2" height="15.0" fill="rgb(0,199,47)" rx="2" ry="2" />
+<text  x="44.32" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1541.0" y="69" width="0.4" height="15.0" fill="rgb(0,229,202)" rx="2" ry="2" />
-<text  x="1544.00" y="79.5" ></text>
+<title>propagate_nodeset (704 bytes, 0.02%)</title><rect x="1743.5" y="293" width="0.3" height="15.0" fill="rgb(0,201,17)" rx="2" ry="2" />
+<text  x="1746.52" y="303.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (111 bytes, 0.11%)</title><rect x="1429.4" y="53" width="2.0" height="15.0" fill="rgb(0,210,55)" rx="2" ry="2" />
-<text  x="1432.39" y="63.5" ></text>
+<title>__cxx_global_var_init.111 (344 bytes, 0.01%)</title><rect x="42.0" y="453" width="0.2" height="15.0" fill="rgb(0,229,189)" rx="2" ry="2" />
+<text  x="45.03" y="463.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (69 bytes, 0.07%)</title><rect x="1458.8" y="69" width="1.2" height="15.0" fill="rgb(0,211,135)" rx="2" ry="2" />
-<text  x="1461.76" y="79.5" ></text>
+<title>MPIDI_PG_Create (1,240 bytes, 0.03%)</title><rect x="56.7" y="373" width="0.6" height="15.0" fill="rgb(0,235,65)" rx="2" ry="2" />
+<text  x="59.74" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1904.8" y="53" width="0.3" height="15.0" fill="rgb(0,208,146)" rx="2" ry="2" />
-<text  x="1907.85" y="63.5" ></text>
+<title>hwloc_alloc_setup_object (288 bytes, 0.01%)</title><rect x="1742.5" y="341" width="0.2" height="15.0" fill="rgb(0,223,149)" rx="2" ry="2" />
+<text  x="1745.53" y="351.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1834.4" y="69" width="1.3" height="15.0" fill="rgb(0,207,51)" rx="2" ry="2" />
-<text  x="1837.38" y="79.5" ></text>
+<title>hwloc_alloc_setup_object (2,016 bytes, 0.04%)</title><rect x="1741.6" y="357" width="0.8" height="15.0" fill="rgb(0,195,76)" rx="2" ry="2" />
+<text  x="1744.55" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1821.3" y="53" width="0.3" height="15.0" fill="rgb(0,213,17)" rx="2" ry="2" />
-<text  x="1824.34" y="63.5" ></text>
+<title>fixup_sets (352 bytes, 0.01%)</title><rect x="1738.3" y="309" width="0.2" height="15.0" fill="rgb(0,216,202)" rx="2" ry="2" />
+<text  x="1741.34" y="319.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (21 bytes, 0.02%)</title><rect x="1459.7" y="53" width="0.3" height="15.0" fill="rgb(0,232,66)" rx="2" ry="2" />
-<text  x="1462.65" y="63.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::objgroup::ObjGroupManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (416 bytes, 0.01%)</title><rect x="1819.2" y="373" width="0.2" height="15.0" fill="rgb(0,215,62)" rx="2" ry="2" />
+<text  x="1822.22" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.34 (8 bytes, 0.01%)</title><rect x="1541.4" y="85" width="0.2" height="15.0" fill="rgb(0,199,30)" rx="2" ry="2" />
-<text  x="1544.44" y="95.5" ></text>
+<title>std::__detail::_Hash_node&lt;&gt;* std::__detail::_Hashtable_alloc&lt;&gt;::_M_allocate_node&lt;&gt;(std::pair&lt;&gt; const&amp;) (840 bytes, 0.02%)</title><rect x="40.2" y="421" width="0.4" height="15.0" fill="rgb(0,230,10)" rx="2" ry="2" />
+<text  x="43.24" y="431.5" ></text>
 </g>
 <g >
-<title>_GLOBAL__sub_I_vt_git_revision.cc (1,128 bytes, 1.10%)</title><rect x="1393.5" y="85" width="20.9" height="15.0" fill="rgb(0,219,113)" rx="2" ry="2" />
-<text  x="1396.51" y="95.5" ></text>
+<title>vt::sched::BaseUnit::execute() (352 bytes, 0.01%)</title><rect x="1891.7" y="325" width="0.1" height="15.0" fill="rgb(0,215,82)" rx="2" ry="2" />
+<text  x="1894.68" y="335.5" ></text>
 </g>
 <g >
-<title>0x7fe8cbebadc1 (1,040 bytes, 1.01%)</title><rect x="1395.1" y="53" width="19.3" height="15.0" fill="rgb(0,226,144)" rx="2" ry="2" />
-<text  x="1398.14" y="63.5" ></text>
+<title>bool vt::vrt::collection::CollectionManager::insertCollectionElement&lt;&gt;(vt::vrt::collection::Holder&lt;&gt;::VirtualPtrType, unsigned long, vt::index::DenseIndexArray&lt;&gt; const&amp;, short, bool, short) (12,688 bytes, 0.28%)</title><rect x="1904.1" y="357" width="5.3" height="15.0" fill="rgb(0,237,138)" rx="2" ry="2" />
+<text  x="1907.14" y="367.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (149 bytes, 0.15%)</title><rect x="1468.2" y="53" width="2.8" height="15.0" fill="rgb(0,190,114)" rx="2" ry="2" />
-<text  x="1471.22" y="63.5" ></text>
+<title>MPIR_Comm_register_hint (904 bytes, 0.02%)</title><rect x="1737.0" y="373" width="0.4" height="15.0" fill="rgb(0,228,132)" rx="2" ry="2" />
+<text  x="1740.00" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1444.9" y="69" width="0.4" height="15.0" fill="rgb(0,217,57)" rx="2" ry="2" />
-<text  x="1447.88" y="79.5" ></text>
+<title>_dl_catch_exception (1,530 bytes, 0.03%)</title><rect x="54.8" y="117" width="0.7" height="15.0" fill="rgb(0,238,81)" rx="2" ry="2" />
+<text  x="57.85" y="127.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, std::tuple&lt;&gt;&amp;&amp;) (2,048 bytes, 2.00%)</title><rect x="1835.7" y="53" width="38.0" height="15.0" fill="rgb(0,238,7)" rx="2" ry="2" />
-<text  x="1838.72" y="63.5" >voi..</text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::seq::SequencerVirtual**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (264 bytes, 0.01%)</title><rect x="1889.8" y="373" width="0.1" height="15.0" fill="rgb(0,206,5)" rx="2" ry="2" />
+<text  x="1892.75" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.110 (24 bytes, 0.02%)</title><rect x="1444.9" y="85" width="0.4" height="15.0" fill="rgb(0,209,57)" rx="2" ry="2" />
-<text  x="1447.88" y="95.5" ></text>
+<title>vt::objgroup::proxy::Proxy&lt;&gt; vt::objgroup::ObjGroupManager::makeCollective&lt;&gt;(vt::rdma::Manager*) (400 bytes, 0.01%)</title><rect x="1888.8" y="341" width="0.1" height="15.0" fill="rgb(0,195,133)" rx="2" ry="2" />
+<text  x="1891.77" y="351.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (166 bytes, 0.16%)</title><rect x="1905.6" y="69" width="3.1" height="15.0" fill="rgb(0,220,73)" rx="2" ry="2" />
-<text  x="1908.59" y="79.5" ></text>
+<title>hwloc_look_linuxfs (5,740 bytes, 0.12%)</title><rect x="1739.2" y="373" width="2.4" height="15.0" fill="rgb(0,213,185)" rx="2" ry="2" />
+<text  x="1742.18" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1422.1" y="69" width="0.5" height="15.0" fill="rgb(0,218,46)" rx="2" ry="2" />
-<text  x="1425.12" y="79.5" ></text>
+<title>vt::elm::ElementStats::addTime(double const&amp;) (280 bytes, 0.01%)</title><rect x="1817.5" y="261" width="0.1" height="15.0" fill="rgb(0,237,6)" rx="2" ry="2" />
+<text  x="1820.46" y="271.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.41 (48 bytes, 0.05%)</title><rect x="1555.8" y="85" width="0.9" height="15.0" fill="rgb(0,230,0)" rx="2" ry="2" />
-<text  x="1558.81" y="95.5" ></text>
+<title>std::_Hashtable&lt;&gt;::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node&lt;&gt;*, unsigned long) (472 bytes, 0.01%)</title><rect x="43.6" y="421" width="0.1" height="15.0" fill="rgb(0,216,8)" rx="2" ry="2" />
+<text  x="46.55" y="431.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.104 (24 bytes, 0.02%)</title><rect x="1422.1" y="85" width="0.5" height="15.0" fill="rgb(0,227,140)" rx="2" ry="2" />
-<text  x="1425.12" y="95.5" ></text>
+<title>vt::runtime::Runtime::initialize(bool) (189,888 bytes, 4.13%)</title><rect x="1813.4" y="421" width="78.5" height="15.0" fill="rgb(0,237,97)" rx="2" ry="2" />
+<text  x="1816.43" y="431.5" >vt::runti..</text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (112 bytes, 0.11%)</title><rect x="1621.6" y="69" width="2.1" height="15.0" fill="rgb(0,235,69)" rx="2" ry="2" />
-<text  x="1624.62" y="79.5" ></text>
+<title>std::_Deque_base&lt;&gt;::_M_initialize_map(unsigned long) (576 bytes, 0.01%)</title><rect x="1819.0" y="341" width="0.2" height="15.0" fill="rgb(0,236,9)" rx="2" ry="2" />
+<text  x="1821.98" y="351.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.115 (95 bytes, 0.09%)</title><rect x="1457.0" y="85" width="1.8" height="15.0" fill="rgb(0,215,189)" rx="2" ry="2" />
-<text  x="1460.00" y="95.5" ></text>
+<title>MPIR_Dataloop_create_pairtype (392 bytes, 0.01%)</title><rect x="1737.4" y="341" width="0.1" height="15.0" fill="rgb(0,192,87)" rx="2" ry="2" />
+<text  x="1740.37" y="351.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1896.3" y="69" width="0.9" height="15.0" fill="rgb(0,215,137)" rx="2" ry="2" />
-<text  x="1899.34" y="79.5" ></text>
+<title>__cxx_global_var_init.37 (350 bytes, 0.01%)</title><rect x="45.2" y="453" width="0.2" height="15.0" fill="rgb(0,219,131)" rx="2" ry="2" />
+<text  x="48.22" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1555.2" y="53" width="0.6" height="15.0" fill="rgb(0,198,129)" rx="2" ry="2" />
-<text  x="1558.21" y="63.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, vt::auto_registry::AutoRegInfo&lt;&gt;&amp;&amp;) (10,240 bytes, 0.22%)</title><rect x="46.9" y="405" width="4.2" height="15.0" fill="rgb(0,215,24)" rx="2" ry="2" />
+<text  x="49.91" y="415.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.37 (599 bytes, 0.58%)</title><rect x="1541.6" y="85" width="11.1" height="15.0" fill="rgb(0,213,56)" rx="2" ry="2" />
-<text  x="1544.59" y="95.5" ></text>
+<title>vt::messaging::ActiveMessenger::sendMsgBytesWithPut(short const&amp;, vt::messaging::MsgSharedPtr&lt;&gt; const&amp;, int const&amp;) (864 bytes, 0.02%)</title><rect x="1817.6" y="117" width="0.3" height="15.0" fill="rgb(0,229,127)" rx="2" ry="2" />
+<text  x="1820.58" y="127.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.62 (1,088 bytes, 1.06%)</title><rect x="1600.6" y="85" width="20.1" height="15.0" fill="rgb(0,191,180)" rx="2" ry="2" />
-<text  x="1603.56" y="95.5" ></text>
+<title>__libc_dlopen_mode (1,530 bytes, 0.03%)</title><rect x="54.8" y="197" width="0.7" height="15.0" fill="rgb(0,216,131)" rx="2" ry="2" />
+<text  x="57.85" y="207.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1830.4" y="53" width="0.6" height="15.0" fill="rgb(0,213,54)" rx="2" ry="2" />
-<text  x="1833.38" y="63.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::rdma::Manager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (808 bytes, 0.02%)</title><rect x="1888.6" y="373" width="0.4" height="15.0" fill="rgb(0,199,175)" rx="2" ry="2" />
+<text  x="1891.63" y="383.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.31%)</title><rect x="1501.7" y="53" width="6.0" height="15.0" fill="rgb(0,232,119)" rx="2" ry="2" />
-<text  x="1504.74" y="63.5" ></text>
+<title>__cxx_global_var_init.100 (344 bytes, 0.01%)</title><rect x="41.3" y="453" width="0.2" height="15.0" fill="rgb(0,209,208)" rx="2" ry="2" />
+<text  x="44.32" y="463.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.67 (10,312 bytes, 10.06%)</title><rect x="1628.1" y="85" width="191.2" height="15.0" fill="rgb(0,204,138)" rx="2" ry="2" />
-<text  x="1631.14" y="95.5" >__cxx_global_var_init.67</text>
+<title>vt::term::TerminationDetector::initializeCollectiveEpoch(vt::epoch::EpochType, std::__cxx11::basic_string&lt;&gt; const&amp;, vt::term::ParentEpochCapture) (351 bytes, 0.01%)</title><rect x="1909.8" y="405" width="0.1" height="15.0" fill="rgb(0,227,187)" rx="2" ry="2" />
+<text  x="1912.76" y="415.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1518.4" y="53" width="0.9" height="15.0" fill="rgb(0,197,125)" rx="2" ry="2" />
-<text  x="1521.39" y="63.5" ></text>
+<title>vt::index::DenseIndexArray&lt;&gt;::foreach(std::function&lt;&gt;) const (38,288 bytes, 0.83%)</title><rect x="1893.6" y="405" width="15.8" height="15.0" fill="rgb(0,195,55)" rx="2" ry="2" />
+<text  x="1896.56" y="415.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.31%)</title><rect x="1414.4" y="53" width="5.9" height="15.0" fill="rgb(0,239,101)" rx="2" ry="2" />
-<text  x="1417.41" y="63.5" ></text>
+<title>vt::sched::Scheduler::Scheduler() (624 bytes, 0.01%)</title><rect x="1889.4" y="357" width="0.3" height="15.0" fill="rgb(0,218,111)" rx="2" ry="2" />
+<text  x="1892.41" y="367.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (70 bytes, 0.07%)</title><rect x="1472.8" y="69" width="1.3" height="15.0" fill="rgb(0,239,24)" rx="2" ry="2" />
-<text  x="1475.76" y="79.5" ></text>
+<title>vt::vrt::collection::balance::NodeStats::initialize() (280 bytes, 0.01%)</title><rect x="1891.4" y="357" width="0.1" height="15.0" fill="rgb(0,192,137)" rx="2" ry="2" />
+<text  x="1894.36" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1517.3" y="53" width="0.6" height="15.0" fill="rgb(0,234,195)" rx="2" ry="2" />
-<text  x="1520.35" y="63.5" ></text>
+<title>0x7f61850f25f9 (1,530 bytes, 0.03%)</title><rect x="54.8" y="133" width="0.7" height="15.0" fill="rgb(0,211,191)" rx="2" ry="2" />
+<text  x="57.85" y="143.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.117 (67 bytes, 0.07%)</title><rect x="1460.5" y="85" width="1.2" height="15.0" fill="rgb(0,214,123)" rx="2" ry="2" />
-<text  x="1463.49" y="95.5" ></text>
+<title>vt::messaging::ActiveMessenger::tryProcessIncomingActiveMsg() (704 bytes, 0.02%)</title><rect x="1892.3" y="357" width="0.3" height="15.0" fill="rgb(0,206,198)" rx="2" ry="2" />
+<text  x="1895.26" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1453.2" y="69" width="0.4" height="15.0" fill="rgb(0,228,104)" rx="2" ry="2" />
-<text  x="1456.17" y="79.5" ></text>
+<title>vt::messaging::ActiveMessenger::doMessageSend(vt::messaging::MsgSharedPtr&lt;&gt;&amp;) (352 bytes, 0.01%)</title><rect x="1891.7" y="229" width="0.1" height="15.0" fill="rgb(0,201,12)" rx="2" ry="2" />
+<text  x="1894.68" y="239.5" ></text>
 </g>
 <g >
-<title>vt::CLI::Validator::Validator(std::__cxx11::basic_string&lt;&gt;) (32 bytes, 0.03%)</title><rect x="1359.2" y="53" width="0.6" height="15.0" fill="rgb(0,206,92)" rx="2" ry="2" />
-<text  x="1362.24" y="63.5" ></text>
+<title>void vt::vrt::collection::CollectionManager::makeCollectionImpl&lt;&gt;(vt::vrt::collection::param::ConstructParams&lt;&gt;&amp;) (41,498 bytes, 0.90%)</title><rect x="1892.6" y="421" width="17.1" height="15.0" fill="rgb(0,191,203)" rx="2" ry="2" />
+<text  x="1895.56" y="431.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.83 (122 bytes, 0.12%)</title><rect x="1876.8" y="85" width="2.2" height="15.0" fill="rgb(0,202,151)" rx="2" ry="2" />
-<text  x="1879.79" y="95.5" ></text>
+<title>vt::pool::Pool::Pool() (166,016 bytes, 3.61%)</title><rect x="1820.0" y="357" width="68.6" height="15.0" fill="rgb(0,196,157)" rx="2" ry="2" />
+<text  x="1823.01" y="367.5" >vt::poo..</text>
 </g>
 <g >
-<title>checkpoint::dispatch::vrt::objregistry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.31%)</title><rect x="1445.3" y="69" width="6.0" height="15.0" fill="rgb(0,217,67)" rx="2" ry="2" />
-<text  x="1448.33" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::vrt::VirtualContextManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (336 bytes, 0.01%)</title><rect x="1890.4" y="373" width="0.2" height="15.0" fill="rgb(0,211,190)" rx="2" ry="2" />
+<text  x="1893.42" y="383.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (70 bytes, 0.07%)</title><rect x="1455.3" y="69" width="1.3" height="15.0" fill="rgb(0,216,173)" rx="2" ry="2" />
-<text  x="1458.26" y="79.5" ></text>
+<title>strdup (743 bytes, 0.02%)</title><rect x="1812.9" y="357" width="0.3" height="15.0" fill="rgb(0,193,42)" rx="2" ry="2" />
+<text  x="1815.88" y="367.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.76 (48 bytes, 0.05%)</title><rect x="1832.5" y="85" width="0.8" height="15.0" fill="rgb(0,193,97)" rx="2" ry="2" />
-<text  x="1835.46" y="95.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.01%)</title><rect x="41.5" y="421" width="0.2" height="15.0" fill="rgb(0,192,52)" rx="2" ry="2" />
+<text  x="44.52" y="431.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.122 (96 bytes, 0.09%)</title><rect x="1471.0" y="85" width="1.8" height="15.0" fill="rgb(0,228,190)" rx="2" ry="2" />
-<text  x="1473.98" y="95.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::location::LocationManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (1,488 bytes, 0.03%)</title><rect x="1817.9" y="373" width="0.6" height="15.0" fill="rgb(0,196,175)" rx="2" ry="2" />
+<text  x="1820.93" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1894.6" y="69" width="0.9" height="15.0" fill="rgb(0,197,80)" rx="2" ry="2" />
-<text  x="1897.56" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::vrt::collection::balance::LBManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (776 bytes, 0.02%)</title><rect x="1890.8" y="373" width="0.3" height="15.0" fill="rgb(0,197,176)" rx="2" ry="2" />
+<text  x="1893.76" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.126 (102 bytes, 0.10%)</title><rect x="1478.1" y="85" width="1.8" height="15.0" fill="rgb(0,197,67)" rx="2" ry="2" />
-<text  x="1481.06" y="95.5" ></text>
+<title>vt::runtime::Runtime::initialize(bool) (189,888 bytes, 4.13%)</title><rect x="1813.4" y="437" width="78.5" height="15.0" fill="rgb(0,215,89)" rx="2" ry="2" />
+<text  x="1816.43" y="447.5" >vt::runti..</text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (10,312 bytes, 10.06%)</title><rect x="1628.1" y="69" width="191.2" height="15.0" fill="rgb(0,236,199)" rx="2" ry="2" />
-<text  x="1631.14" y="79.5" >vt::auto_registry::Regis..</text>
+<title>vt::messaging::ActiveMessenger::prepareActiveMsgToRun(vt::messaging::MsgSharedPtr&lt;&gt; const&amp;, short const&amp;, bool, std::function&lt;&gt;) (640 bytes, 0.01%)</title><rect x="1892.3" y="309" width="0.3" height="15.0" fill="rgb(0,211,199)" rx="2" ry="2" />
+<text  x="1895.29" y="319.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.75 (80 bytes, 0.08%)</title><rect x="1831.0" y="85" width="1.5" height="15.0" fill="rgb(0,192,112)" rx="2" ry="2" />
-<text  x="1833.97" y="95.5" ></text>
+<title>__cxx_global_var_init.121 (245 bytes, 0.01%)</title><rect x="42.5" y="453" width="0.1" height="15.0" fill="rgb(0,230,187)" rx="2" ry="2" />
+<text  x="45.50" y="463.5" ></text>
 </g>
 <g >
-<title>0x7fe8cc6f8139 (72,704 bytes, 70.92%)</title><rect x="10.0" y="117" width="1347.5" height="15.0" fill="rgb(0,204,18)" rx="2" ry="2" />
-<text  x="13.00" y="127.5" >0x7fe8cc6f8139</text>
+<title>vt::sched::BaseUnit::execute() (1,144 bytes, 0.02%)</title><rect x="1817.5" y="309" width="0.4" height="15.0" fill="rgb(0,191,144)" rx="2" ry="2" />
+<text  x="1820.46" y="319.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (273 bytes, 0.27%)</title><rect x="1574.6" y="53" width="5.1" height="15.0" fill="rgb(0,219,98)" rx="2" ry="2" />
-<text  x="1577.64" y="63.5" ></text>
+<title>hwloc_pcidisc_tree_attach (288 bytes, 0.01%)</title><rect x="1742.5" y="357" width="0.2" height="15.0" fill="rgb(0,208,66)" rx="2" ry="2" />
+<text  x="1745.53" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1821.6" y="69" width="0.9" height="15.0" fill="rgb(0,193,40)" rx="2" ry="2" />
-<text  x="1824.63" y="79.5" ></text>
+<title>MPID_nem_tcp_sm_init (2,304 bytes, 0.05%)</title><rect x="55.7" y="325" width="1.0" height="15.0" fill="rgb(0,236,109)" rx="2" ry="2" />
+<text  x="58.75" y="335.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::vrt::serializer_registry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.31%)</title><rect x="1501.7" y="69" width="6.0" height="15.0" fill="rgb(0,239,171)" rx="2" ry="2" />
-<text  x="1504.74" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::progress() (704 bytes, 0.02%)</title><rect x="1892.3" y="389" width="0.3" height="15.0" fill="rgb(0,191,53)" rx="2" ry="2" />
+<text  x="1895.26" y="399.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1882.1" y="53" width="0.6" height="15.0" fill="rgb(0,193,198)" rx="2" ry="2" />
-<text  x="1885.09" y="63.5" ></text>
+<title>void vt::vrt::collection::CollectionManager::insertMetaCollection&lt;&gt;(unsigned long const&amp;, long const&amp;, bool const&amp;, unsigned long const&amp;, bool const&amp;, vt::index::DenseIndexArray&lt;&gt; const&amp;) (768 bytes, 0.02%)</title><rect x="1893.2" y="405" width="0.4" height="15.0" fill="rgb(0,213,133)" rx="2" ry="2" />
+<text  x="1896.24" y="415.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1627.3" y="53" width="0.8" height="15.0" fill="rgb(0,216,126)" rx="2" ry="2" />
-<text  x="1630.25" y="63.5" ></text>
+<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (336 bytes, 0.01%)</title><rect x="51.3" y="437" width="0.1" height="15.0" fill="rgb(0,191,55)" rx="2" ry="2" />
+<text  x="54.29" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1420.8" y="69" width="0.4" height="15.0" fill="rgb(0,196,9)" rx="2" ry="2" />
-<text  x="1423.79" y="79.5" ></text>
+<title>vt::sched::Scheduler::runProgress(bool) (704 bytes, 0.02%)</title><rect x="1892.3" y="405" width="0.3" height="15.0" fill="rgb(0,238,90)" rx="2" ry="2" />
+<text  x="1895.26" y="415.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1572.9" y="69" width="0.8" height="15.0" fill="rgb(0,199,63)" rx="2" ry="2" />
-<text  x="1575.86" y="79.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.01%)</title><rect x="44.1" y="421" width="0.1" height="15.0" fill="rgb(0,194,82)" rx="2" ry="2" />
+<text  x="47.07" y="431.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.24 (376 bytes, 0.37%)</title><rect x="1519.3" y="85" width="6.9" height="15.0" fill="rgb(0,221,151)" rx="2" ry="2" />
-<text  x="1522.28" y="95.5" ></text>
+<title>void vt::location::LocationManager::insertCollectionLM&lt;&gt;(unsigned long const&amp;) (648 bytes, 0.01%)</title><rect x="1909.4" y="389" width="0.3" height="15.0" fill="rgb(0,191,74)" rx="2" ry="2" />
+<text  x="1912.39" y="399.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (22 bytes, 0.02%)</title><rect x="1456.2" y="53" width="0.4" height="15.0" fill="rgb(0,198,155)" rx="2" ry="2" />
-<text  x="1459.15" y="63.5" ></text>
+<title>vt::group::Info::setup() (986 bytes, 0.02%)</title><rect x="1892.8" y="325" width="0.4" height="15.0" fill="rgb(0,235,194)" rx="2" ry="2" />
+<text  x="1895.84" y="335.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (67 bytes, 0.07%)</title><rect x="1460.5" y="69" width="1.2" height="15.0" fill="rgb(0,224,62)" rx="2" ry="2" />
-<text  x="1463.49" y="79.5" ></text>
+<title>MPIR_T_cat_add_cvar (1,728 bytes, 0.04%)</title><rect x="1810.6" y="373" width="0.8" height="15.0" fill="rgb(0,205,88)" rx="2" ry="2" />
+<text  x="1813.65" y="383.5" ></text>
 </g>
 <g >
-<title>vt::runtime::component::registry::Registrar&lt;&gt;::Registrar() (1,040 bytes, 1.01%)</title><rect x="1601.5" y="69" width="19.2" height="15.0" fill="rgb(0,203,100)" rx="2" ry="2" />
-<text  x="1604.45" y="79.5" ></text>
+<title>vt::group::global::DefaultGroup::newPhaseSendChildren(short const&amp;) (864 bytes, 0.02%)</title><rect x="1817.6" y="245" width="0.3" height="15.0" fill="rgb(0,228,105)" rx="2" ry="2" />
+<text  x="1820.58" y="255.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1510.5" y="53" width="0.9" height="15.0" fill="rgb(0,191,155)" rx="2" ry="2" />
-<text  x="1513.49" y="63.5" ></text>
+<title>hwloc_obj_add_info (700 bytes, 0.02%)</title><rect x="1742.7" y="325" width="0.3" height="15.0" fill="rgb(0,191,40)" rx="2" ry="2" />
+<text  x="1745.74" y="335.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (70 bytes, 0.07%)</title><rect x="1901.5" y="69" width="1.3" height="15.0" fill="rgb(0,192,65)" rx="2" ry="2" />
-<text  x="1904.47" y="79.5" ></text>
+<title>0x7f618499d156 (848 bytes, 0.02%)</title><rect x="54.5" y="213" width="0.3" height="15.0" fill="rgb(0,237,34)" rx="2" ry="2" />
+<text  x="57.49" y="223.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (157 bytes, 0.15%)</title><rect x="1494.6" y="69" width="3.0" height="15.0" fill="rgb(0,233,148)" rx="2" ry="2" />
-<text  x="1497.65" y="79.5" ></text>
+<title>vt::group::GroupManager::initializeLocalGroupCollective(unsigned long, bool, std::function&lt;&gt;, bool, bool) (1,466 bytes, 0.03%)</title><rect x="1892.6" y="341" width="0.6" height="15.0" fill="rgb(0,210,91)" rx="2" ry="2" />
+<text  x="1895.64" y="351.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (156 bytes, 0.15%)</title><rect x="1526.2" y="69" width="2.9" height="15.0" fill="rgb(0,199,145)" rx="2" ry="2" />
-<text  x="1529.25" y="79.5" ></text>
+<title>0x7f618499d62b (1,530 bytes, 0.03%)</title><rect x="54.8" y="213" width="0.7" height="15.0" fill="rgb(0,231,124)" rx="2" ry="2" />
+<text  x="57.85" y="223.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::vrt::serializer_registry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.31%)</title><rect x="1414.4" y="69" width="5.9" height="15.0" fill="rgb(0,207,17)" rx="2" ry="2" />
-<text  x="1417.41" y="79.5" ></text>
+<title>vt::location::LocLookup&lt;&gt;::insert(vt::vrt::collection::VrtElmProxy&lt;&gt; const&amp;, short, vt::location::LocRecord&lt;&gt; const&amp;) (3,272 bytes, 0.07%)</title><rect x="1906.8" y="325" width="1.4" height="15.0" fill="rgb(0,221,8)" rx="2" ry="2" />
+<text  x="1909.85" y="335.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1876.5" y="53" width="0.3" height="15.0" fill="rgb(0,199,81)" rx="2" ry="2" />
-<text  x="1879.49" y="63.5" ></text>
+<title>vt::messaging::ActiveMessenger::doMessageSend(vt::messaging::MsgSharedPtr&lt;&gt;&amp;) (864 bytes, 0.02%)</title><rect x="1817.6" y="133" width="0.3" height="15.0" fill="rgb(0,221,184)" rx="2" ry="2" />
+<text  x="1820.58" y="143.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (17 bytes, 0.02%)</title><rect x="1454.5" y="53" width="0.3" height="15.0" fill="rgb(0,236,80)" rx="2" ry="2" />
-<text  x="1457.50" y="63.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::rdma::RDMAManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (376 bytes, 0.01%)</title><rect x="1889.0" y="373" width="0.1" height="15.0" fill="rgb(0,234,10)" rx="2" ry="2" />
+<text  x="1891.97" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1481.7" y="53" width="0.3" height="15.0" fill="rgb(0,198,90)" rx="2" ry="2" />
-<text  x="1484.73" y="63.5" ></text>
+<title>0x7f61850ea273 (1,202 bytes, 0.03%)</title><rect x="54.8" y="53" width="0.5" height="15.0" fill="rgb(0,215,182)" rx="2" ry="2" />
+<text  x="57.85" y="63.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (56 bytes, 0.05%)</title><rect x="1516.9" y="69" width="1.0" height="15.0" fill="rgb(0,216,106)" rx="2" ry="2" />
-<text  x="1519.90" y="79.5" ></text>
+<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (350 bytes, 0.01%)</title><rect x="45.2" y="437" width="0.2" height="15.0" fill="rgb(0,195,202)" rx="2" ry="2" />
+<text  x="48.22" y="447.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (22 bytes, 0.02%)</title><rect x="1902.4" y="53" width="0.4" height="15.0" fill="rgb(0,223,116)" rx="2" ry="2" />
-<text  x="1905.36" y="63.5" ></text>
+<title>std::_Function_handler&lt;&gt;::_M_invoke(std::_Any_data const&amp;, short&amp;&amp;) (864 bytes, 0.02%)</title><rect x="1817.6" y="213" width="0.3" height="15.0" fill="rgb(0,234,73)" rx="2" ry="2" />
+<text  x="1820.58" y="223.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1889.8" y="53" width="0.9" height="15.0" fill="rgb(0,195,75)" rx="2" ry="2" />
-<text  x="1892.78" y="63.5" ></text>
+<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (245 bytes, 0.01%)</title><rect x="42.5" y="437" width="0.1" height="15.0" fill="rgb(0,198,77)" rx="2" ry="2" />
+<text  x="45.50" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1909.7" y="53" width="0.3" height="15.0" fill="rgb(0,191,66)" rx="2" ry="2" />
-<text  x="1912.70" y="63.5" ></text>
+<title>long vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::rdma::Manager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;) (256 bytes, 0.01%)</title><rect x="1815.0" y="389" width="0.1" height="15.0" fill="rgb(0,209,56)" rx="2" ry="2" />
+<text  x="1817.98" y="399.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1458.3" y="69" width="0.5" height="15.0" fill="rgb(0,233,39)" rx="2" ry="2" />
-<text  x="1461.32" y="79.5" ></text>
+<title>vt::runnable::RunnableNew::send(vt::elm::ElementIDStruct, long) (760 bytes, 0.02%)</title><rect x="1817.6" y="85" width="0.3" height="15.0" fill="rgb(0,214,137)" rx="2" ry="2" />
+<text  x="1820.62" y="95.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1591.4" y="69" width="0.4" height="15.0" fill="rgb(0,212,29)" rx="2" ry="2" />
-<text  x="1594.35" y="79.5" ></text>
+<title>long vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::seq::Sequencer**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;) (464 bytes, 0.01%)</title><rect x="1815.3" y="389" width="0.2" height="15.0" fill="rgb(0,217,106)" rx="2" ry="2" />
+<text  x="1818.34" y="399.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, vt::auto_registry::AutoRegInfo&lt;&gt;&amp;&amp;) (10,240 bytes, 9.99%)</title><rect x="1629.5" y="37" width="189.8" height="15.0" fill="rgb(0,200,111)" rx="2" ry="2" />
-<text  x="1632.48" y="47.5" >void std::vector&lt;&gt;::_M_r..</text>
+<title>std::pair&lt;&gt; std::_Hashtable&lt;&gt;::_M_emplace&lt;&gt;(std::integral_constant&lt;&gt;, std::piecewise_construct_t const&amp;, std::tuple&lt;&gt;&amp;&amp;, std::tuple&lt;&gt;&amp;&amp;) (320 bytes, 0.01%)</title><rect x="1909.8" y="357" width="0.1" height="15.0" fill="rgb(0,194,138)" rx="2" ry="2" />
+<text  x="1912.76" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1472.5" y="53" width="0.3" height="15.0" fill="rgb(0,208,111)" rx="2" ry="2" />
-<text  x="1475.46" y="63.5" ></text>
+<title>vt::term::TerminationDetector::findOrCreateState(vt::epoch::EpochType const&amp;, bool) (320 bytes, 0.01%)</title><rect x="1909.8" y="373" width="0.1" height="15.0" fill="rgb(0,212,125)" rx="2" ry="2" />
+<text  x="1912.76" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1600.9" y="53" width="0.6" height="15.0" fill="rgb(0,194,127)" rx="2" ry="2" />
-<text  x="1603.86" y="63.5" ></text>
+<title>vt::collective::CollectiveAlg::CollectiveAlg() (268 bytes, 0.01%)</title><rect x="1816.8" y="357" width="0.1" height="15.0" fill="rgb(0,212,68)" rx="2" ry="2" />
+<text  x="1819.81" y="367.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (24 bytes, 0.02%)</title><rect x="1471.9" y="53" width="0.4" height="15.0" fill="rgb(0,215,134)" rx="2" ry="2" />
-<text  x="1474.87" y="63.5" ></text>
+<title>std::_Hashtable&lt;&gt;::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node&lt;&gt;*, unsigned long) (472 bytes, 0.01%)</title><rect x="1909.2" y="309" width="0.2" height="15.0" fill="rgb(0,226,122)" rx="2" ry="2" />
+<text  x="1912.19" y="319.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.39 (48 bytes, 0.05%)</title><rect x="1554.0" y="85" width="0.9" height="15.0" fill="rgb(0,239,81)" rx="2" ry="2" />
-<text  x="1557.03" y="95.5" ></text>
+<title>void vt::group::global::DefaultGroup::sendPhaseMsg&lt;&gt;(short const&amp;, short const&amp;) (864 bytes, 0.02%)</title><rect x="1817.6" y="197" width="0.3" height="15.0" fill="rgb(0,219,77)" rx="2" ry="2" />
+<text  x="1820.58" y="207.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.17 (80 bytes, 0.08%)</title><rect x="1509.9" y="85" width="1.5" height="15.0" fill="rgb(0,203,160)" rx="2" ry="2" />
-<text  x="1512.90" y="95.5" ></text>
+<title>vt::term::TerminationDetector::produceConsume(vt::epoch::EpochType, long, bool, short) (320 bytes, 0.01%)</title><rect x="1909.8" y="389" width="0.1" height="15.0" fill="rgb(0,190,185)" rx="2" ry="2" />
+<text  x="1912.76" y="399.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1832.5" y="69" width="0.8" height="15.0" fill="rgb(0,199,115)" rx="2" ry="2" />
-<text  x="1835.46" y="79.5" ></text>
+<title>checkpoint::dispatch::vrt::serializer_registry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.01%)</title><rect x="44.6" y="437" width="0.2" height="15.0" fill="rgb(0,235,207)" rx="2" ry="2" />
+<text  x="47.64" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1421.2" y="69" width="0.5" height="15.0" fill="rgb(0,210,131)" rx="2" ry="2" />
-<text  x="1424.23" y="79.5" ></text>
+<title>std::pair&lt;&gt; std::_Hashtable&lt;&gt;::_M_emplace&lt;&gt;(std::integral_constant&lt;&gt;, std::piecewise_construct_t const&amp;, std::tuple&lt;&gt;&amp;&amp;, std::tuple&lt;&gt;&amp;&amp;) (4,472 bytes, 0.10%)</title><rect x="1905.0" y="325" width="1.8" height="15.0" fill="rgb(0,212,15)" rx="2" ry="2" />
+<text  x="1908.00" y="335.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (48 bytes, 0.05%)</title><rect x="1895.5" y="69" width="0.8" height="15.0" fill="rgb(0,200,33)" rx="2" ry="2" />
-<text  x="1898.45" y="79.5" ></text>
+<title>hwloc_obj_add_info (351 bytes, 0.01%)</title><rect x="1742.4" y="357" width="0.1" height="15.0" fill="rgb(0,220,26)" rx="2" ry="2" />
+<text  x="1745.39" y="367.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.71 (48 bytes, 0.05%)</title><rect x="1822.5" y="85" width="0.9" height="15.0" fill="rgb(0,235,145)" rx="2" ry="2" />
-<text  x="1825.52" y="95.5" ></text>
+<title>hwloc_topology_setup_defaults (296 bytes, 0.01%)</title><rect x="1738.0" y="373" width="0.1" height="15.0" fill="rgb(0,197,134)" rx="2" ry="2" />
+<text  x="1740.97" y="383.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (78 bytes, 0.08%)</title><rect x="1465.0" y="69" width="1.4" height="15.0" fill="rgb(0,229,135)" rx="2" ry="2" />
-<text  x="1467.99" y="79.5" ></text>
+<title>std::_Hashtable&lt;&gt;::_Hashtable&lt;&gt;(std::pair&lt;&gt; const*, std::pair&lt;&gt; const*, unsigned long, std::hash&lt;&gt; const&amp;, std::__detail::_Mod_range_hashing const&amp;, std::__detail::_Default_ranged_hash const&amp;, std::equal_to&lt;&gt; const&amp;, std::__detail::_Select1st const&amp;, std::allocator&lt;&gt; const&amp;) (592 bytes, 0.01%)</title><rect x="40.6" y="437" width="0.2" height="15.0" fill="rgb(0,193,155)" rx="2" ry="2" />
+<text  x="43.59" y="447.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (64 bytes, 0.06%)</title><rect x="1622.5" y="53" width="1.2" height="15.0" fill="rgb(0,196,14)" rx="2" ry="2" />
-<text  x="1625.51" y="63.5" ></text>
+<title>__nss_database_lookup2 (1,122 bytes, 0.02%)</title><rect x="54.4" y="229" width="0.4" height="15.0" fill="rgb(0,208,100)" rx="2" ry="2" />
+<text  x="57.38" y="239.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1581.9" y="53" width="0.3" height="15.0" fill="rgb(0,206,18)" rx="2" ry="2" />
-<text  x="1584.92" y="63.5" ></text>
+<title>0x7a4b90 (25,600 bytes, 0.56%)</title><rect x="1893.6" y="357" width="10.5" height="15.0" fill="rgb(0,237,146)" rx="2" ry="2" />
+<text  x="1896.56" y="367.5" ></text>
 </g>
 <g >
-<title>0x7fe8cc708b89 (72,704 bytes, 70.92%)</title><rect x="10.0" y="85" width="1347.5" height="15.0" fill="rgb(0,204,133)" rx="2" ry="2" />
-<text  x="13.00" y="95.5" >0x7fe8cc708b89</text>
+<title>std::__detail::_Insert_base&lt;&gt;::insert(vt::vrt::collection::VrtElmProxy&lt;&gt; const&amp;) (2,072 bytes, 0.05%)</title><rect x="1904.1" y="325" width="0.9" height="15.0" fill="rgb(0,226,68)" rx="2" ry="2" />
+<text  x="1907.14" y="335.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1595.1" y="53" width="0.6" height="15.0" fill="rgb(0,193,202)" rx="2" ry="2" />
-<text  x="1598.12" y="63.5" ></text>
+<title>fixup_sets (528 bytes, 0.01%)</title><rect x="1738.3" y="325" width="0.3" height="15.0" fill="rgb(0,194,158)" rx="2" ry="2" />
+<text  x="1741.34" y="335.5" ></text>
 </g>
 <g >
-<title>_GLOBAL__sub_I_runtime_get.cc (62 bytes, 0.06%)</title><rect x="1392.4" y="85" width="1.1" height="15.0" fill="rgb(0,192,150)" rx="2" ry="2" />
-<text  x="1395.36" y="95.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::group::GroupManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (1,738 bytes, 0.04%)</title><rect x="1817.2" y="373" width="0.7" height="15.0" fill="rgb(0,208,48)" rx="2" ry="2" />
+<text  x="1820.21" y="383.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (116 bytes, 0.11%)</title><rect x="1583.1" y="53" width="2.2" height="15.0" fill="rgb(0,239,168)" rx="2" ry="2" />
-<text  x="1586.11" y="63.5" ></text>
+<title>MPIR_T_env_init (168,235 bytes, 3.66%)</title><rect x="1743.8" y="405" width="69.6" height="15.0" fill="rgb(0,234,192)" rx="2" ry="2" />
+<text  x="1746.83" y="415.5" >MPIR_T_..</text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (336 bytes, 0.33%)</title><rect x="1823.4" y="69" width="6.2" height="15.0" fill="rgb(0,223,131)" rx="2" ry="2" />
-<text  x="1826.41" y="79.5" ></text>
+<title>0x7f61850de139 (72,704 bytes, 1.58%)</title><rect x="10.0" y="485" width="30.1" height="15.0" fill="rgb(0,200,169)" rx="2" ry="2" />
+<text  x="13.00" y="495.5" >0x..</text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1553.1" y="53" width="0.9" height="15.0" fill="rgb(0,191,195)" rx="2" ry="2" />
-<text  x="1556.14" y="63.5" ></text>
+<title>vt::objgroup::proxy::Proxy&lt;&gt; vt::objgroup::ObjGroupManager::makeCollective&lt;&gt;(std::unique_ptr&lt;&gt;) (400 bytes, 0.01%)</title><rect x="1891.9" y="469" width="0.2" height="15.0" fill="rgb(0,219,42)" rx="2" ry="2" />
+<text  x="1894.93" y="479.5" ></text>
 </g>
 <g >
-<title>__libc_csu_init (29,813 bytes, 29.08%)</title><rect x="1357.5" y="101" width="552.5" height="15.0" fill="rgb(0,198,143)" rx="2" ry="2" />
-<text  x="1360.46" y="111.5" >__libc_csu_init</text>
+<title>vt::messaging::ActiveMessenger::ActiveMessenger() (576 bytes, 0.01%)</title><rect x="1819.0" y="357" width="0.2" height="15.0" fill="rgb(0,232,96)" rx="2" ry="2" />
+<text  x="1821.98" y="367.5" ></text>
 </g>
 <g >
-<title>vt::CLI::detail::NonNegativeNumber::NonNegativeNumber() (32 bytes, 0.03%)</title><rect x="1359.8" y="69" width="0.6" height="15.0" fill="rgb(0,226,187)" rx="2" ry="2" />
-<text  x="1362.83" y="79.5" ></text>
+<title>0x7f61850eeb89 (72,704 bytes, 1.58%)</title><rect x="10.0" y="453" width="30.1" height="15.0" fill="rgb(0,220,176)" rx="2" ry="2" />
+<text  x="13.00" y="463.5" >0x..</text>
 </g>
 <g >
-<title>__cxx_global_var_init.92 (103 bytes, 0.10%)</title><rect x="1897.2" y="85" width="1.9" height="15.0" fill="rgb(0,239,100)" rx="2" ry="2" />
-<text  x="1900.23" y="95.5" ></text>
+<title>vt::messaging::PendingSend::release() (352 bytes, 0.01%)</title><rect x="1891.7" y="261" width="0.1" height="15.0" fill="rgb(0,190,10)" rx="2" ry="2" />
+<text  x="1894.68" y="271.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1454.8" y="69" width="0.5" height="15.0" fill="rgb(0,192,188)" rx="2" ry="2" />
-<text  x="1457.82" y="79.5" ></text>
+<title>vt::group::GroupManager::newCollectiveGroup(bool, bool, std::function&lt;&gt;, bool) (1,466 bytes, 0.03%)</title><rect x="1892.6" y="357" width="0.6" height="15.0" fill="rgb(0,214,160)" rx="2" ry="2" />
+<text  x="1895.64" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1599.2" y="69" width="1.4" height="15.0" fill="rgb(0,212,49)" rx="2" ry="2" />
-<text  x="1602.23" y="79.5" ></text>
+<title>std::pair&lt;&gt; std::_Hashtable&lt;&gt;::_M_emplace&lt;&gt;(std::integral_constant&lt;&gt;, std::piecewise_construct_t const&amp;, std::tuple&lt;&gt;&amp;&amp;, std::tuple&lt;&gt;&amp;&amp;) (256 bytes, 0.01%)</title><rect x="1814.7" y="373" width="0.1" height="15.0" fill="rgb(0,192,60)" rx="2" ry="2" />
+<text  x="1817.72" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1590.3" y="53" width="0.6" height="15.0" fill="rgb(0,234,160)" rx="2" ry="2" />
-<text  x="1593.32" y="63.5" ></text>
+<title>__libc_csu_init (32,470 bytes, 0.71%)</title><rect x="40.1" y="469" width="13.4" height="15.0" fill="rgb(0,233,72)" rx="2" ry="2" />
+<text  x="43.05" y="479.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1595.7" y="69" width="0.5" height="15.0" fill="rgb(0,202,22)" rx="2" ry="2" />
-<text  x="1598.71" y="79.5" ></text>
+<title>MPL_get_sockaddr (2,992 bytes, 0.07%)</title><rect x="54.4" y="309" width="1.2" height="15.0" fill="rgb(0,197,207)" rx="2" ry="2" />
+<text  x="57.38" y="319.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (240 bytes, 0.23%)</title><rect x="1825.2" y="53" width="4.4" height="15.0" fill="rgb(0,215,87)" rx="2" ry="2" />
-<text  x="1828.19" y="63.5" ></text>
+<title>vt::group::GroupManager::GroupManager() (1,370 bytes, 0.03%)</title><rect x="1817.4" y="357" width="0.5" height="15.0" fill="rgb(0,220,153)" rx="2" ry="2" />
+<text  x="1820.37" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (40 bytes, 0.04%)</title><rect x="1536.5" y="69" width="0.8" height="15.0" fill="rgb(0,225,58)" rx="2" ry="2" />
-<text  x="1539.55" y="79.5" ></text>
+<title>vt::messaging::ActiveMessenger::finishPendingActiveMsgAsyncRecv(vt::messaging::InProgressIRecv*) (640 bytes, 0.01%)</title><rect x="1892.3" y="341" width="0.3" height="15.0" fill="rgb(0,211,152)" rx="2" ry="2" />
+<text  x="1895.29" y="351.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.29 (40 bytes, 0.04%)</title><rect x="1536.5" y="85" width="0.8" height="15.0" fill="rgb(0,191,90)" rx="2" ry="2" />
-<text  x="1539.55" y="95.5" ></text>
+<title>vt::sched::Scheduler::runSchedulerWhile(std::function&lt;&gt;) (544 bytes, 0.01%)</title><rect x="1891.7" y="357" width="0.2" height="15.0" fill="rgb(0,198,196)" rx="2" ry="2" />
+<text  x="1894.68" y="367.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.32 (48 bytes, 0.05%)</title><rect x="1540.1" y="85" width="0.9" height="15.0" fill="rgb(0,204,11)" rx="2" ry="2" />
-<text  x="1543.11" y="95.5" ></text>
+<title>all (4,596,418 bytes, 100%)</title><rect x="10.0" y="501" width="1900.0" height="15.0" fill="rgb(0,195,5)" rx="2" ry="2" />
+<text  x="13.00" y="511.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1832.8" y="53" width="0.5" height="15.0" fill="rgb(0,193,191)" rx="2" ry="2" />
-<text  x="1835.75" y="63.5" ></text>
+<title>__nss_lookup (1,594 bytes, 0.03%)</title><rect x="54.8" y="245" width="0.7" height="15.0" fill="rgb(0,215,129)" rx="2" ry="2" />
+<text  x="57.84" y="255.5" ></text>
 </g>
 <g >
-<title>__libc_start_main (29,813 bytes, 29.08%)</title><rect x="1357.5" y="117" width="552.5" height="15.0" fill="rgb(0,211,58)" rx="2" ry="2" />
-<text  x="1360.46" y="127.5" >__libc_start_main</text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::term::TerminationDetector**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (874 bytes, 0.02%)</title><rect x="1889.9" y="373" width="0.3" height="15.0" fill="rgb(0,203,127)" rx="2" ry="2" />
+<text  x="1892.86" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.87 (48 bytes, 0.05%)</title><rect x="1888.4" y="85" width="0.9" height="15.0" fill="rgb(0,198,146)" rx="2" ry="2" />
-<text  x="1891.45" y="95.5" ></text>
+<title>hwloc_topology_load (13,804 bytes, 0.30%)</title><rect x="1738.1" y="389" width="5.7" height="15.0" fill="rgb(0,236,66)" rx="2" ry="2" />
+<text  x="1741.13" y="399.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (88 bytes, 0.09%)</title><rect x="1493.0" y="69" width="1.6" height="15.0" fill="rgb(0,224,114)" rx="2" ry="2" />
-<text  x="1496.01" y="79.5" ></text>
+<title>MPIR_T_CVAR_REGISTER_impl (161,541 bytes, 3.51%)</title><rect x="1743.9" y="373" width="66.7" height="15.0" fill="rgb(0,216,44)" rx="2" ry="2" />
+<text  x="1746.87" y="383.5" >MPIR_T_..</text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (30 bytes, 0.03%)</title><rect x="1465.9" y="53" width="0.5" height="15.0" fill="rgb(0,193,28)" rx="2" ry="2" />
-<text  x="1468.88" y="63.5" ></text>
+<title>vt::location::LocationManager::LocationManager() (1,080 bytes, 0.02%)</title><rect x="1818.1" y="357" width="0.4" height="15.0" fill="rgb(0,197,163)" rx="2" ry="2" />
+<text  x="1821.10" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1552.7" y="69" width="1.3" height="15.0" fill="rgb(0,201,76)" rx="2" ry="2" />
-<text  x="1555.69" y="79.5" ></text>
+<title>vt::sched::Scheduler::runSchedulerOnceImpl(bool) (1,124 bytes, 0.02%)</title><rect x="1892.1" y="421" width="0.5" height="15.0" fill="rgb(0,228,174)" rx="2" ry="2" />
+<text  x="1895.09" y="431.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1590.9" y="69" width="0.5" height="15.0" fill="rgb(0,199,199)" rx="2" ry="2" />
-<text  x="1593.91" y="79.5" ></text>
+<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (677 bytes, 0.01%)</title><rect x="41.7" y="421" width="0.3" height="15.0" fill="rgb(0,203,25)" rx="2" ry="2" />
+<text  x="44.74" y="431.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (64 bytes, 0.06%)</title><rect x="1625.6" y="53" width="1.2" height="15.0" fill="rgb(0,221,51)" rx="2" ry="2" />
-<text  x="1628.62" y="63.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::util::memory::MemoryUsage**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (272 bytes, 0.01%)</title><rect x="1890.3" y="373" width="0.1" height="15.0" fill="rgb(0,221,183)" rx="2" ry="2" />
+<text  x="1893.31" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1530.9" y="53" width="0.6" height="15.0" fill="rgb(0,202,120)" rx="2" ry="2" />
-<text  x="1533.92" y="63.5" ></text>
+<title>vt::elm::ElementStats::sendComm(vt::elm::CommKey, double) (760 bytes, 0.02%)</title><rect x="1817.6" y="53" width="0.3" height="15.0" fill="rgb(0,224,68)" rx="2" ry="2" />
+<text  x="1820.62" y="63.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (100 bytes, 0.10%)</title><rect x="1879.9" y="53" width="1.9" height="15.0" fill="rgb(0,231,11)" rx="2" ry="2" />
-<text  x="1882.94" y="63.5" ></text>
+<title>vt::group::GroupManagerT&lt;&gt;::pushCleanupAction() (256 bytes, 0.01%)</title><rect x="1893.1" y="277" width="0.1" height="15.0" fill="rgb(0,239,11)" rx="2" ry="2" />
+<text  x="1896.14" y="287.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1591.1" y="53" width="0.3" height="15.0" fill="rgb(0,235,203)" rx="2" ry="2" />
-<text  x="1594.06" y="63.5" ></text>
+<title>vt::sched::Scheduler::runSchedulerWhile(std::function&lt;&gt;) (1,124 bytes, 0.02%)</title><rect x="1892.1" y="437" width="0.5" height="15.0" fill="rgb(0,222,65)" rx="2" ry="2" />
+<text  x="1895.09" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1525.7" y="53" width="0.5" height="15.0" fill="rgb(0,208,187)" rx="2" ry="2" />
-<text  x="1528.65" y="63.5" ></text>
+<title>MPIR_Datatype_init (392 bytes, 0.01%)</title><rect x="1737.4" y="373" width="0.1" height="15.0" fill="rgb(0,222,97)" rx="2" ry="2" />
+<text  x="1740.37" y="383.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (79 bytes, 0.08%)</title><rect x="1897.2" y="69" width="1.5" height="15.0" fill="rgb(0,226,96)" rx="2" ry="2" />
-<text  x="1900.23" y="79.5" ></text>
+<title>vt::group::global::DefaultGroup::syncHandler(vt::group::global::GroupSyncMsg*) (864 bytes, 0.02%)</title><rect x="1817.6" y="277" width="0.3" height="15.0" fill="rgb(0,229,10)" rx="2" ry="2" />
+<text  x="1820.58" y="287.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (56 bytes, 0.05%)</title><rect x="1539.1" y="53" width="1.0" height="15.0" fill="rgb(0,224,134)" rx="2" ry="2" />
-<text  x="1542.07" y="63.5" ></text>
+<title>__cxx_global_var_init.13 (368 bytes, 0.01%)</title><rect x="44.1" y="453" width="0.1" height="15.0" fill="rgb(0,228,102)" rx="2" ry="2" />
+<text  x="47.07" y="463.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.20 (194 bytes, 0.19%)</title><rect x="1513.3" y="85" width="3.6" height="15.0" fill="rgb(0,233,47)" rx="2" ry="2" />
-<text  x="1516.31" y="95.5" ></text>
+<title>__cxx_global_var_init.62 (1,112 bytes, 0.02%)</title><rect x="46.2" y="453" width="0.5" height="15.0" fill="rgb(0,236,170)" rx="2" ry="2" />
+<text  x="49.23" y="463.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (159 bytes, 0.16%)</title><rect x="1428.5" y="69" width="2.9" height="15.0" fill="rgb(0,193,175)" rx="2" ry="2" />
-<text  x="1431.50" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::pool::Pool**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (166,160 bytes, 3.61%)</title><rect x="1819.9" y="373" width="68.7" height="15.0" fill="rgb(0,202,68)" rx="2" ry="2" />
+<text  x="1822.95" y="383.5" >vt::run..</text>
 </g>
 <g >
-<title>__cxx_global_var_init.10 (725 bytes, 0.71%)</title><rect x="1431.4" y="85" width="13.5" height="15.0" fill="rgb(0,239,132)" rx="2" ry="2" />
-<text  x="1434.45" y="95.5" ></text>
+<title>std::tuple&lt;&gt; vt::vrt::collection::CollectionManager::makeCollection&lt;&gt;(vt::vrt::collection::param::ConstructParams&lt;&gt;&amp;) (41,977 bytes, 0.91%)</title><rect x="1892.6" y="437" width="17.3" height="15.0" fill="rgb(0,225,175)" rx="2" ry="2" />
+<text  x="1895.56" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1572.3" y="53" width="0.6" height="15.0" fill="rgb(0,206,140)" rx="2" ry="2" />
-<text  x="1575.26" y="63.5" ></text>
+<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (254 bytes, 0.01%)</title><rect x="45.3" y="421" width="0.1" height="15.0" fill="rgb(0,228,170)" rx="2" ry="2" />
+<text  x="48.26" y="431.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.45 (321 bytes, 0.31%)</title><rect x="1573.7" y="85" width="6.0" height="15.0" fill="rgb(0,235,108)" rx="2" ry="2" />
-<text  x="1576.75" y="95.5" ></text>
+<title>_GLOBAL__sub_I_vt_git_revision.cc (1,128 bytes, 0.02%)</title><rect x="40.9" y="453" width="0.4" height="15.0" fill="rgb(0,239,84)" rx="2" ry="2" />
+<text  x="43.86" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1451.4" y="53" width="0.3" height="15.0" fill="rgb(0,232,77)" rx="2" ry="2" />
-<text  x="1454.41" y="63.5" ></text>
+<title>vt::group::InfoColl::upTree() (396 bytes, 0.01%)</title><rect x="1892.1" y="309" width="0.2" height="15.0" fill="rgb(0,235,185)" rx="2" ry="2" />
+<text  x="1895.10" y="319.5" ></text>
 </g>
 <g >
-<title>vt::CLI::detail::ExistingPathValidator::ExistingPathValidator() (32 bytes, 0.03%)</title><rect x="1358.6" y="69" width="0.6" height="15.0" fill="rgb(0,208,203)" rx="2" ry="2" />
-<text  x="1361.65" y="79.5" ></text>
+<title>MPID_nem_tcp_send_init (320 bytes, 0.01%)</title><rect x="55.6" y="325" width="0.1" height="15.0" fill="rgb(0,205,73)" rx="2" ry="2" />
+<text  x="58.61" y="335.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1588.5" y="69" width="0.5" height="15.0" fill="rgb(0,202,20)" rx="2" ry="2" />
-<text  x="1591.54" y="79.5" ></text>
+<title>vt::collective::barrier::Barrier::barrierUp(bool const&amp;, bool const&amp;, unsigned long const&amp;, bool const&amp;) (352 bytes, 0.01%)</title><rect x="1891.7" y="293" width="0.1" height="15.0" fill="rgb(0,221,102)" rx="2" ry="2" />
+<text  x="1894.68" y="303.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.27 (200 bytes, 0.20%)</title><rect x="1531.5" y="85" width="3.7" height="15.0" fill="rgb(0,224,149)" rx="2" ry="2" />
-<text  x="1534.51" y="95.5" ></text>
+<title>getaddrinfo (2,992 bytes, 0.07%)</title><rect x="54.4" y="293" width="1.2" height="15.0" fill="rgb(0,228,155)" rx="2" ry="2" />
+<text  x="57.38" y="303.5" ></text>
 </g>
 <g >
-<title>0x7fe8cc147a99 (72,704 bytes, 70.92%)</title><rect x="10.0" y="69" width="1347.5" height="15.0" fill="rgb(0,198,178)" rx="2" ry="2" />
-<text  x="13.00" y="79.5" >0x7fe8cc147a99</text>
+<title>MPIR_Dataloop_create_struct (392 bytes, 0.01%)</title><rect x="1737.4" y="325" width="0.1" height="15.0" fill="rgb(0,226,167)" rx="2" ry="2" />
+<text  x="1740.37" y="335.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (80 bytes, 0.08%)</title><rect x="1831.0" y="69" width="1.5" height="15.0" fill="rgb(0,229,161)" rx="2" ry="2" />
-<text  x="1833.97" y="79.5" ></text>
+<title>hwloc_disc_components_enable_others (888 bytes, 0.02%)</title><rect x="1738.8" y="373" width="0.4" height="15.0" fill="rgb(0,226,102)" rx="2" ry="2" />
+<text  x="1741.81" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.74 (48 bytes, 0.05%)</title><rect x="1830.1" y="85" width="0.9" height="15.0" fill="rgb(0,204,133)" rx="2" ry="2" />
-<text  x="1833.08" y="95.5" ></text>
+<title>checkpoint::dispatch::vrt::serializer_registry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.01%)</title><rect x="41.5" y="437" width="0.2" height="15.0" fill="rgb(0,219,106)" rx="2" ry="2" />
+<text  x="44.52" y="447.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (166 bytes, 0.16%)</title><rect x="1596.2" y="69" width="3.0" height="15.0" fill="rgb(0,190,60)" rx="2" ry="2" />
-<text  x="1599.15" y="79.5" ></text>
+<title>fixup_sets (880 bytes, 0.02%)</title><rect x="1738.3" y="357" width="0.4" height="15.0" fill="rgb(0,214,66)" rx="2" ry="2" />
+<text  x="1741.34" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1420.5" y="53" width="0.3" height="15.0" fill="rgb(0,217,65)" rx="2" ry="2" />
-<text  x="1423.49" y="63.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::vrt::collection::balance::NodeStats**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (968 bytes, 0.02%)</title><rect x="1891.1" y="373" width="0.4" height="15.0" fill="rgb(0,202,120)" rx="2" ry="2" />
+<text  x="1894.08" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1477.8" y="53" width="0.3" height="15.0" fill="rgb(0,233,76)" rx="2" ry="2" />
-<text  x="1480.76" y="63.5" ></text>
+<title>0x7f61850e761a (1,242 bytes, 0.03%)</title><rect x="54.8" y="85" width="0.6" height="15.0" fill="rgb(0,229,8)" rx="2" ry="2" />
+<text  x="57.85" y="95.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (56 bytes, 0.05%)</title><rect x="1586.1" y="69" width="1.1" height="15.0" fill="rgb(0,239,115)" rx="2" ry="2" />
-<text  x="1589.15" y="79.5" ></text>
+<title>0x7f618495e91e (2,992 bytes, 0.07%)</title><rect x="54.4" y="277" width="1.2" height="15.0" fill="rgb(0,204,122)" rx="2" ry="2" />
+<text  x="57.38" y="287.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (80 bytes, 0.08%)</title><rect x="1529.1" y="69" width="1.5" height="15.0" fill="rgb(0,190,180)" rx="2" ry="2" />
-<text  x="1532.14" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::vrt::collection::CollectionManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (480 bytes, 0.01%)</title><rect x="1890.6" y="373" width="0.2" height="15.0" fill="rgb(0,206,143)" rx="2" ry="2" />
+<text  x="1893.56" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.26 (48 bytes, 0.05%)</title><rect x="1530.6" y="85" width="0.9" height="15.0" fill="rgb(0,204,80)" rx="2" ry="2" />
-<text  x="1533.62" y="95.5" ></text>
+<title>MPIR_Dataloop_create_indexed (392 bytes, 0.01%)</title><rect x="1737.4" y="309" width="0.1" height="15.0" fill="rgb(0,234,187)" rx="2" ry="2" />
+<text  x="1740.37" y="319.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1594.8" y="69" width="0.9" height="15.0" fill="rgb(0,229,106)" rx="2" ry="2" />
-<text  x="1597.82" y="79.5" ></text>
+<title>__resolv_context_get (276 bytes, 0.01%)</title><rect x="55.5" y="245" width="0.1" height="15.0" fill="rgb(0,232,43)" rx="2" ry="2" />
+<text  x="58.50" y="255.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (599 bytes, 0.58%)</title><rect x="1541.6" y="69" width="11.1" height="15.0" fill="rgb(0,234,89)" rx="2" ry="2" />
-<text  x="1544.59" y="79.5" ></text>
+<title>__nss_hosts_lookup2 (1,122 bytes, 0.02%)</title><rect x="54.4" y="245" width="0.4" height="15.0" fill="rgb(0,213,172)" rx="2" ry="2" />
+<text  x="57.38" y="255.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (56 bytes, 0.05%)</title><rect x="1589.9" y="69" width="1.0" height="15.0" fill="rgb(0,209,202)" rx="2" ry="2" />
-<text  x="1592.87" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::construct() (181,736 bytes, 3.95%)</title><rect x="1816.5" y="389" width="75.1" height="15.0" fill="rgb(0,231,68)" rx="2" ry="2" />
+<text  x="1819.47" y="399.5" >vt::runt..</text>
 </g>
 <g >
-<title>__cxx_global_var_init.127 (112 bytes, 0.11%)</title><rect x="1479.9" y="85" width="2.1" height="15.0" fill="rgb(0,235,81)" rx="2" ry="2" />
-<text  x="1482.95" y="95.5" ></text>
+<title>hwloc_look_x86 (767 bytes, 0.02%)</title><rect x="1742.7" y="357" width="0.4" height="15.0" fill="rgb(0,230,55)" rx="2" ry="2" />
+<text  x="1745.74" y="367.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (31 bytes, 0.03%)</title><rect x="1898.1" y="53" width="0.6" height="15.0" fill="rgb(0,215,67)" rx="2" ry="2" />
-<text  x="1901.12" y="63.5" ></text>
+<title>MPIDI_CH3_Init (6,126 bytes, 0.13%)</title><rect x="54.2" y="373" width="2.5" height="15.0" fill="rgb(0,231,186)" rx="2" ry="2" />
+<text  x="57.21" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.90 (113 bytes, 0.11%)</title><rect x="1893.4" y="85" width="2.1" height="15.0" fill="rgb(0,206,116)" rx="2" ry="2" />
-<text  x="1896.36" y="95.5" ></text>
+<title>PMPI_Init (4,256,053 bytes, 92.59%)</title><rect x="54.1" y="421" width="1759.3" height="15.0" fill="rgb(0,196,44)" rx="2" ry="2" />
+<text  x="57.07" y="431.5" >PMPI_Init</text>
 </g>
 <g >
-<title>vt::CLI::Validator::Validator(std::__cxx11::basic_string&lt;&gt;) (51 bytes, 0.05%)</title><rect x="1360.4" y="53" width="1.0" height="15.0" fill="rgb(0,206,197)" rx="2" ry="2" />
-<text  x="1363.43" y="63.5" ></text>
+<title>__cxx_global_var_init.108 (320 bytes, 0.01%)</title><rect x="41.5" y="453" width="0.2" height="15.0" fill="rgb(0,224,33)" rx="2" ry="2" />
+<text  x="44.52" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (824 bytes, 0.80%)</title><rect x="1556.7" y="69" width="15.3" height="15.0" fill="rgb(0,210,155)" rx="2" ry="2" />
-<text  x="1559.70" y="79.5" ></text>
+<title>vt::group::GroupManagerT&lt;&gt;::registerContinuationT(unsigned long, std::function&lt;&gt;) (704 bytes, 0.02%)</title><rect x="1893.0" y="293" width="0.2" height="15.0" fill="rgb(0,219,157)" rx="2" ry="2" />
+<text  x="1895.95" y="303.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.130 (84 bytes, 0.08%)</title><rect x="1497.6" y="85" width="1.5" height="15.0" fill="rgb(0,215,107)" rx="2" ry="2" />
-<text  x="1500.56" y="95.5" ></text>
+<title>std::pair&lt;&gt; std::_Hashtable&lt;&gt;::_M_emplace&lt;&gt;(std::integral_constant&lt;&gt;, std::piecewise_construct_t const&amp;, std::tuple&lt;&gt;&amp;&amp;, std::tuple&lt;&gt;&amp;&amp;) (2,872 bytes, 0.06%)</title><rect x="1908.2" y="325" width="1.2" height="15.0" fill="rgb(0,206,120)" rx="2" ry="2" />
+<text  x="1911.20" y="335.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (56 bytes, 0.05%)</title><rect x="1525.2" y="69" width="1.0" height="15.0" fill="rgb(0,191,155)" rx="2" ry="2" />
-<text  x="1528.21" y="79.5" ></text>
+<title>__cxx_global_var_init.128 (617 bytes, 0.01%)</title><rect x="43.5" y="453" width="0.3" height="15.0" fill="rgb(0,219,71)" rx="2" ry="2" />
+<text  x="46.51" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1474.1" y="69" width="0.4" height="15.0" fill="rgb(0,191,148)" rx="2" ry="2" />
-<text  x="1477.05" y="79.5" ></text>
+<title>__cxx_global_var_init.61 (262 bytes, 0.01%)</title><rect x="46.1" y="453" width="0.1" height="15.0" fill="rgb(0,200,125)" rx="2" ry="2" />
+<text  x="49.12" y="463.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.132 (70 bytes, 0.07%)</title><rect x="1500.4" y="85" width="1.3" height="15.0" fill="rgb(0,223,123)" rx="2" ry="2" />
-<text  x="1503.45" y="95.5" ></text>
+<title>vt::vrt::collection::balance::LBManager::construct() (776 bytes, 0.02%)</title><rect x="1890.8" y="357" width="0.3" height="15.0" fill="rgb(0,190,51)" rx="2" ry="2" />
+<text  x="1893.76" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1821.2" y="69" width="0.4" height="15.0" fill="rgb(0,229,29)" rx="2" ry="2" />
-<text  x="1824.19" y="79.5" ></text>
+<title>long vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::pipe::PipeManager**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;) (720 bytes, 0.02%)</title><rect x="1814.6" y="389" width="0.3" height="15.0" fill="rgb(0,216,51)" rx="2" ry="2" />
+<text  x="1817.60" y="399.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.114 (94 bytes, 0.09%)</title><rect x="1455.3" y="85" width="1.7" height="15.0" fill="rgb(0,208,135)" rx="2" ry="2" />
-<text  x="1458.26" y="95.5" ></text>
+<title>fixup_sets (704 bytes, 0.02%)</title><rect x="1738.3" y="341" width="0.3" height="15.0" fill="rgb(0,239,15)" rx="2" ry="2" />
+<text  x="1741.34" y="351.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (167 bytes, 0.16%)</title><rect x="1882.7" y="69" width="3.1" height="15.0" fill="rgb(0,196,132)" rx="2" ry="2" />
-<text  x="1885.68" y="79.5" ></text>
+<title>__cxa_atexit (1,040 bytes, 0.02%)</title><rect x="40.9" y="437" width="0.4" height="15.0" fill="rgb(0,226,87)" rx="2" ry="2" />
+<text  x="43.89" y="447.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (72 bytes, 0.07%)</title><rect x="1471.0" y="69" width="1.3" height="15.0" fill="rgb(0,225,89)" rx="2" ry="2" />
-<text  x="1473.98" y="79.5" ></text>
+<title>vt::initialize(int&amp;, char**&amp;, int*) (4,447,459 bytes, 96.76%)</title><rect x="53.5" y="469" width="1838.4" height="15.0" fill="rgb(0,233,159)" rx="2" ry="2" />
+<text  x="56.50" y="479.5" >vt::initialize(int&amp;, char**&amp;, int*)</text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (25 bytes, 0.02%)</title><rect x="1588.1" y="53" width="0.4" height="15.0" fill="rgb(0,238,63)" rx="2" ry="2" />
-<text  x="1591.07" y="63.5" ></text>
+<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (10,320 bytes, 0.22%)</title><rect x="46.9" y="437" width="4.2" height="15.0" fill="rgb(0,222,165)" rx="2" ry="2" />
+<text  x="49.88" y="447.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (56 bytes, 0.05%)</title><rect x="1903.7" y="53" width="1.0" height="15.0" fill="rgb(0,203,108)" rx="2" ry="2" />
-<text  x="1906.66" y="63.5" ></text>
+<title>_dl_catch_error (1,530 bytes, 0.03%)</title><rect x="54.8" y="181" width="0.7" height="15.0" fill="rgb(0,209,137)" rx="2" ry="2" />
+<text  x="57.85" y="191.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.15 (48 bytes, 0.05%)</title><rect x="1508.6" y="85" width="0.9" height="15.0" fill="rgb(0,223,206)" rx="2" ry="2" />
-<text  x="1511.56" y="95.5" ></text>
+<title>vt::objgroup::proxy::Proxy&lt;&gt; vt::objgroup::ObjGroupManager::makeCollective&lt;&gt;(vt::vrt::collection::balance::LBManager*) (400 bytes, 0.01%)</title><rect x="1890.9" y="341" width="0.2" height="15.0" fill="rgb(0,218,40)" rx="2" ry="2" />
+<text  x="1893.91" y="351.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (148 bytes, 0.14%)</title><rect x="1879.0" y="69" width="2.8" height="15.0" fill="rgb(0,202,161)" rx="2" ry="2" />
-<text  x="1882.05" y="79.5" ></text>
+<title>vt::runtime::component::registry::Registrar&lt;&gt;::Registrar() (2,048 bytes, 0.04%)</title><rect x="51.7" y="437" width="0.8" height="15.0" fill="rgb(0,209,78)" rx="2" ry="2" />
+<text  x="54.67" y="447.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (164 bytes, 0.16%)</title><rect x="1582.2" y="69" width="3.1" height="15.0" fill="rgb(0,195,149)" rx="2" ry="2" />
-<text  x="1585.22" y="79.5" ></text>
+<title>__cxx_global_var_init.43 (327 bytes, 0.01%)</title><rect x="45.5" y="453" width="0.1" height="15.0" fill="rgb(0,236,2)" rx="2" ry="2" />
+<text  x="48.48" y="463.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.38 (72 bytes, 0.07%)</title><rect x="1552.7" y="85" width="1.3" height="15.0" fill="rgb(0,206,167)" rx="2" ry="2" />
-<text  x="1555.69" y="95.5" ></text>
+<title>vt::phase::PhaseManager::construct() (1,048 bytes, 0.02%)</title><rect x="1819.4" y="357" width="0.5" height="15.0" fill="rgb(0,190,87)" rx="2" ry="2" />
+<text  x="1822.42" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1591.5" y="53" width="0.3" height="15.0" fill="rgb(0,213,108)" rx="2" ry="2" />
-<text  x="1594.50" y="63.5" ></text>
+<title>std::_Function_handler&lt;&gt;::_M_invoke(std::_Any_data const&amp;, vt::index::DenseIndexArray&lt;&gt;&amp;&amp;) (38,288 bytes, 0.83%)</title><rect x="1893.6" y="389" width="15.8" height="15.0" fill="rgb(0,238,171)" rx="2" ry="2" />
+<text  x="1896.56" y="399.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (30 bytes, 0.03%)</title><rect x="1464.0" y="53" width="0.5" height="15.0" fill="rgb(0,226,190)" rx="2" ry="2" />
-<text  x="1466.99" y="63.5" ></text>
+<title>hwloc_disc_component_try_enable (888 bytes, 0.02%)</title><rect x="1738.8" y="357" width="0.4" height="15.0" fill="rgb(0,208,104)" rx="2" ry="2" />
+<text  x="1741.81" y="367.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (40 bytes, 0.04%)</title><rect x="1493.9" y="53" width="0.7" height="15.0" fill="rgb(0,215,187)" rx="2" ry="2" />
-<text  x="1496.90" y="63.5" ></text>
+<title>vt::sched::Scheduler::runSchedulerOnceImpl(bool) (1,144 bytes, 0.02%)</title><rect x="1817.5" y="325" width="0.4" height="15.0" fill="rgb(0,225,20)" rx="2" ry="2" />
+<text  x="1820.46" y="335.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1875.5" y="69" width="0.8" height="15.0" fill="rgb(0,215,34)" rx="2" ry="2" />
-<text  x="1878.45" y="79.5" ></text>
+<title>0x7f61850eec90 (72,704 bytes, 1.58%)</title><rect x="10.0" y="469" width="30.1" height="15.0" fill="rgb(0,218,32)" rx="2" ry="2" />
+<text  x="13.00" y="479.5" >0x..</text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (79 bytes, 0.08%)</title><rect x="1451.7" y="69" width="1.5" height="15.0" fill="rgb(0,230,50)" rx="2" ry="2" />
-<text  x="1454.70" y="79.5" ></text>
+<title>vt::CollectiveAnyOps&lt;&gt;::initialize(int&amp;, char**&amp;, short, bool, int*) (4,447,459 bytes, 96.76%)</title><rect x="53.5" y="453" width="1838.4" height="15.0" fill="rgb(0,213,77)" rx="2" ry="2" />
+<text  x="56.50" y="463.5" >vt::CollectiveAnyOps&lt;&gt;::initialize(int&amp;, char**&amp;, short, bool, int*)</text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1451.3" y="69" width="0.4" height="15.0" fill="rgb(0,236,45)" rx="2" ry="2" />
-<text  x="1454.26" y="79.5" ></text>
+<title>__nss_lookup_function (1,594 bytes, 0.03%)</title><rect x="54.8" y="229" width="0.7" height="15.0" fill="rgb(0,220,122)" rx="2" ry="2" />
+<text  x="57.84" y="239.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.93 (126 bytes, 0.12%)</title><rect x="1899.1" y="85" width="2.4" height="15.0" fill="rgb(0,190,80)" rx="2" ry="2" />
-<text  x="1902.14" y="95.5" ></text>
+<title>vt::runnable::RunnableMaker&lt;&gt; vt::runnable::makeRunnable&lt;&gt;(vt::messaging::MsgSharedPtr&lt;&gt; const&amp;, bool, long, short, vt::auto_registry::RegistryTypeEnum) (304 bytes, 0.01%)</title><rect x="1892.4" y="293" width="0.2" height="15.0" fill="rgb(0,210,10)" rx="2" ry="2" />
+<text  x="1895.43" y="303.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1874.6" y="69" width="0.9" height="15.0" fill="rgb(0,234,205)" rx="2" ry="2" />
-<text  x="1877.56" y="79.5" ></text>
+<title>hwloc_alloc_root_sets (352 bytes, 0.01%)</title><rect x="1739.3" y="357" width="0.2" height="15.0" fill="rgb(0,223,193)" rx="2" ry="2" />
+<text  x="1742.35" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1479.5" y="69" width="0.4" height="15.0" fill="rgb(0,206,99)" rx="2" ry="2" />
-<text  x="1482.50" y="79.5" ></text>
+<title>vt::group::global::DefaultGroup::sendUpTree(short const&amp;) (864 bytes, 0.02%)</title><rect x="1817.6" y="261" width="0.3" height="15.0" fill="rgb(0,206,126)" rx="2" ry="2" />
+<text  x="1820.58" y="271.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.51 (56 bytes, 0.05%)</title><rect x="1586.1" y="85" width="1.1" height="15.0" fill="rgb(0,212,16)" rx="2" ry="2" />
-<text  x="1589.15" y="95.5" ></text>
+<title>0x7f61848a0dc1 (1,040 bytes, 0.02%)</title><rect x="46.3" y="405" width="0.4" height="15.0" fill="rgb(0,233,192)" rx="2" ry="2" />
+<text  x="49.26" y="415.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (26 bytes, 0.03%)</title><rect x="1462.6" y="53" width="0.5" height="15.0" fill="rgb(0,198,2)" rx="2" ry="2" />
-<text  x="1465.62" y="63.5" ></text>
+<title>MPIR_Dataloop_create_contiguous (288 bytes, 0.01%)</title><rect x="1737.4" y="293" width="0.1" height="15.0" fill="rgb(0,204,56)" rx="2" ry="2" />
+<text  x="1740.41" y="303.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1909.3" y="53" width="0.3" height="15.0" fill="rgb(0,223,125)" rx="2" ry="2" />
-<text  x="1912.26" y="63.5" ></text>
+<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (1,568 bytes, 0.03%)</title><rect x="42.6" y="437" width="0.7" height="15.0" fill="rgb(0,199,31)" rx="2" ry="2" />
+<text  x="45.63" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1821.9" y="53" width="0.6" height="15.0" fill="rgb(0,235,39)" rx="2" ry="2" />
-<text  x="1824.93" y="63.5" ></text>
+<title>MPIR_Init_thread (4,087,818 bytes, 88.93%)</title><rect x="54.1" y="405" width="1689.7" height="15.0" fill="rgb(0,214,1)" rx="2" ry="2" />
+<text  x="57.07" y="415.5" >MPIR_Init_thread</text>
 </g>
 <g >
-<title>std::__detail::_Hash_node&lt;&gt;* std::__detail::_Hashtable_alloc&lt;&gt;::_M_allocate_node&lt;&gt;(std::pair&lt;&gt; const&amp;) (504 bytes, 0.49%)</title><rect x="1383.0" y="53" width="9.4" height="15.0" fill="rgb(0,222,89)" rx="2" ry="2" />
-<text  x="1386.02" y="63.5" ></text>
+<title>vt::runtime::Runtime::Runtime(int&amp;, char**&amp;, short, bool, int, vt::runtime::eRuntimeInstance) (4,257,299 bytes, 92.62%)</title><rect x="53.6" y="437" width="1759.8" height="15.0" fill="rgb(0,226,29)" rx="2" ry="2" />
+<text  x="56.61" y="447.5" >vt::runtime::Runtime::Runtime(int&amp;, char**&amp;, short, bool, int, vt::runtime::eRuntimeInstance)</text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1900.6" y="69" width="0.9" height="15.0" fill="rgb(0,214,39)" rx="2" ry="2" />
-<text  x="1903.58" y="79.5" ></text>
+<title>vt::objgroup::proxy::Proxy&lt;&gt; vt::objgroup::ObjGroupManager::makeCollective&lt;&gt;(vt::vrt::collection::balance::NodeStats*) (400 bytes, 0.01%)</title><rect x="1891.2" y="341" width="0.2" height="15.0" fill="rgb(0,224,82)" rx="2" ry="2" />
+<text  x="1894.20" y="351.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1909.1" y="69" width="0.5" height="15.0" fill="rgb(0,208,127)" rx="2" ry="2" />
-<text  x="1912.11" y="79.5" ></text>
+<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (10,288 bytes, 0.22%)</title><rect x="46.9" y="421" width="4.2" height="15.0" fill="rgb(0,202,205)" rx="2" ry="2" />
+<text  x="49.89" y="431.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1453.3" y="53" width="0.3" height="15.0" fill="rgb(0,215,79)" rx="2" ry="2" />
-<text  x="1456.32" y="63.5" ></text>
+<title>vt::vrt::collection::param::ConstructParams&lt;&gt;::wait() (43,325 bytes, 0.94%)</title><rect x="1892.1" y="469" width="17.9" height="15.0" fill="rgb(0,202,109)" rx="2" ry="2" />
+<text  x="1895.09" y="479.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.88 (72 bytes, 0.07%)</title><rect x="1889.3" y="85" width="1.4" height="15.0" fill="rgb(0,229,74)" rx="2" ry="2" />
-<text  x="1892.34" y="95.5" ></text>
+<title>std::vector&lt;&gt;::_M_default_append(unsigned long) (336 bytes, 0.01%)</title><rect x="1889.4" y="341" width="0.1" height="15.0" fill="rgb(0,195,131)" rx="2" ry="2" />
+<text  x="1892.41" y="351.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1898.7" y="69" width="0.4" height="15.0" fill="rgb(0,198,64)" rx="2" ry="2" />
-<text  x="1901.69" y="79.5" ></text>
+<title>vt::collective::barrier::Barrier::barrier(std::function&lt;&gt;, unsigned long const&amp;) (648 bytes, 0.01%)</title><rect x="1891.6" y="389" width="0.3" height="15.0" fill="rgb(0,236,115)" rx="2" ry="2" />
+<text  x="1894.63" y="399.5" ></text>
 </g>
 <g >
-<title>std::_Hashtable&lt;&gt;::_Hashtable&lt;&gt;(std::pair&lt;&gt; const*, std::pair&lt;&gt; const*, unsigned long, std::hash&lt;&gt; const&amp;, std::__detail::_Mod_range_hashing const&amp;, std::__detail::_Default_ranged_hash const&amp;, std::equal_to&lt;&gt; const&amp;, std::__detail::_Select1st const&amp;, std::allocator&lt;&gt; const&amp;) (592 bytes, 0.58%)</title><rect x="1381.4" y="69" width="11.0" height="15.0" fill="rgb(0,217,34)" rx="2" ry="2" />
-<text  x="1384.39" y="79.5" ></text>
+<title>_dl_catch_exception (1,530 bytes, 0.03%)</title><rect x="54.8" y="165" width="0.7" height="15.0" fill="rgb(0,215,79)" rx="2" ry="2" />
+<text  x="57.85" y="175.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1464.7" y="53" width="0.3" height="15.0" fill="rgb(0,221,191)" rx="2" ry="2" />
-<text  x="1467.70" y="63.5" ></text>
+<title>vt::runnable::RunnableNew::run() (1,144 bytes, 0.02%)</title><rect x="1817.5" y="293" width="0.4" height="15.0" fill="rgb(0,215,70)" rx="2" ry="2" />
+<text  x="1820.46" y="303.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1585.8" y="53" width="0.3" height="15.0" fill="rgb(0,208,100)" rx="2" ry="2" />
-<text  x="1588.85" y="63.5" ></text>
+<title>0x7f61848a0dc1 (1,040 bytes, 0.02%)</title><rect x="40.9" y="421" width="0.4" height="15.0" fill="rgb(0,211,194)" rx="2" ry="2" />
+<text  x="43.89" y="431.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.18 (48 bytes, 0.05%)</title><rect x="1511.4" y="85" width="0.9" height="15.0" fill="rgb(0,223,43)" rx="2" ry="2" />
-<text  x="1514.38" y="95.5" ></text>
+<title>vt::messaging::ActiveMessenger::processActiveMsg(vt::messaging::MsgSharedPtr&lt;&gt; const&amp;, short const&amp;, bool, std::function&lt;&gt;) (640 bytes, 0.01%)</title><rect x="1892.3" y="325" width="0.3" height="15.0" fill="rgb(0,228,30)" rx="2" ry="2" />
+<text  x="1895.29" y="335.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (72 bytes, 0.07%)</title><rect x="1499.1" y="69" width="1.3" height="15.0" fill="rgb(0,213,111)" rx="2" ry="2" />
-<text  x="1502.11" y="79.5" ></text>
+<title>vt::location::EntityLocationCoord&lt;&gt;* vt::location::LocationManager::getCollectionLM&lt;&gt;(unsigned long const&amp;) (648 bytes, 0.01%)</title><rect x="1909.4" y="405" width="0.3" height="15.0" fill="rgb(0,203,1)" rx="2" ry="2" />
+<text  x="1912.39" y="415.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (321 bytes, 0.31%)</title><rect x="1573.7" y="69" width="6.0" height="15.0" fill="rgb(0,203,25)" rx="2" ry="2" />
-<text  x="1576.75" y="79.5" ></text>
+<title>strdup (693 bytes, 0.02%)</title><rect x="1741.3" y="341" width="0.3" height="15.0" fill="rgb(0,228,43)" rx="2" ry="2" />
+<text  x="1744.27" y="351.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1456.7" y="53" width="0.3" height="15.0" fill="rgb(0,215,127)" rx="2" ry="2" />
-<text  x="1459.71" y="63.5" ></text>
+<title>vt::group::global::DefaultGroup::setupDefaultTree() (1,178 bytes, 0.03%)</title><rect x="1817.4" y="341" width="0.5" height="15.0" fill="rgb(0,205,115)" rx="2" ry="2" />
+<text  x="1820.45" y="351.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.125 (90 bytes, 0.09%)</title><rect x="1476.4" y="85" width="1.7" height="15.0" fill="rgb(0,234,8)" rx="2" ry="2" />
-<text  x="1479.39" y="95.5" ></text>
+<title>vt::group::InfoColl::finalize() (370 bytes, 0.01%)</title><rect x="1892.1" y="293" width="0.2" height="15.0" fill="rgb(0,231,135)" rx="2" ry="2" />
+<text  x="1895.11" y="303.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1885.8" y="69" width="0.9" height="15.0" fill="rgb(0,236,138)" rx="2" ry="2" />
-<text  x="1888.78" y="79.5" ></text>
+<title>vt::pool::MemoryPoolEqual&lt;&gt;::MemoryPoolEqual(long) (165,888 bytes, 3.61%)</title><rect x="1820.1" y="341" width="68.5" height="15.0" fill="rgb(0,220,19)" rx="2" ry="2" />
+<text  x="1823.06" y="351.5" >vt::poo..</text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, vt::auto_registry::AutoRegInfo&lt;&gt;&amp;&amp;) (768 bytes, 0.75%)</title><rect x="1557.1" y="53" width="14.3" height="15.0" fill="rgb(0,230,126)" rx="2" ry="2" />
-<text  x="1560.14" y="63.5" ></text>
+<title>0x7f61850e3e96 (1,242 bytes, 0.03%)</title><rect x="54.8" y="69" width="0.6" height="15.0" fill="rgb(0,232,181)" rx="2" ry="2" />
+<text  x="57.85" y="79.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1908.7" y="69" width="0.4" height="15.0" fill="rgb(0,204,106)" rx="2" ry="2" />
-<text  x="1911.67" y="79.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, vt::auto_registry::AutoRegInfo&lt;&gt;&amp;&amp;) (1,536 bytes, 0.03%)</title><rect x="42.6" y="421" width="0.7" height="15.0" fill="rgb(0,214,87)" rx="2" ry="2" />
+<text  x="45.63" y="431.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (96 bytes, 0.09%)</title><rect x="1625.0" y="69" width="1.8" height="15.0" fill="rgb(0,204,172)" rx="2" ry="2" />
-<text  x="1628.03" y="79.5" ></text>
+<title>vt::vrt::collection::balance::NodeStats::construct() (688 bytes, 0.01%)</title><rect x="1891.1" y="357" width="0.3" height="15.0" fill="rgb(0,191,156)" rx="2" ry="2" />
+<text  x="1894.08" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1820.6" y="53" width="0.6" height="15.0" fill="rgb(0,214,25)" rx="2" ry="2" />
-<text  x="1823.59" y="63.5" ></text>
+<title>strdup (59,453 bytes, 1.29%)</title><rect x="1786.1" y="357" width="24.5" height="15.0" fill="rgb(0,194,78)" rx="2" ry="2" />
+<text  x="1789.07" y="367.5" >s..</text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1886.1" y="53" width="0.6" height="15.0" fill="rgb(0,213,9)" rx="2" ry="2" />
-<text  x="1889.07" y="63.5" ></text>
+<title>checkpoint::dispatch::vrt::objregistry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.01%)</title><rect x="42.0" y="437" width="0.2" height="15.0" fill="rgb(0,232,107)" rx="2" ry="2" />
+<text  x="45.03" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1830.1" y="69" width="0.9" height="15.0" fill="rgb(0,214,140)" rx="2" ry="2" />
-<text  x="1833.08" y="79.5" ></text>
+<title>std::__detail::_Hash_node&lt;&gt;* std::__detail::_Hashtable_alloc&lt;&gt;::_M_allocate_node&lt;&gt;(std::pair&lt;&gt; const&amp;) (504 bytes, 0.01%)</title><rect x="40.6" y="421" width="0.2" height="15.0" fill="rgb(0,211,128)" rx="2" ry="2" />
+<text  x="43.62" y="431.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (118 bytes, 0.12%)</title><rect x="1597.0" y="53" width="2.2" height="15.0" fill="rgb(0,220,195)" rx="2" ry="2" />
-<text  x="1600.04" y="63.5" ></text>
+<title>unsigned long vt::vrt::collection::CollectionManager::createGroupCollection&lt;&gt;(unsigned long const&amp;, bool) (1,466 bytes, 0.03%)</title><rect x="1892.6" y="389" width="0.6" height="15.0" fill="rgb(0,193,68)" rx="2" ry="2" />
+<text  x="1895.64" y="399.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1579.7" y="69" width="0.4" height="15.0" fill="rgb(0,219,172)" rx="2" ry="2" />
-<text  x="1582.70" y="79.5" ></text>
+<title>_GLOBAL__sub_I_lb_type.cc (984 bytes, 0.02%)</title><rect x="40.2" y="453" width="0.4" height="15.0" fill="rgb(0,214,27)" rx="2" ry="2" />
+<text  x="43.18" y="463.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.123 (94 bytes, 0.09%)</title><rect x="1472.8" y="85" width="1.7" height="15.0" fill="rgb(0,217,204)" rx="2" ry="2" />
-<text  x="1475.76" y="95.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.01%)</title><rect x="41.3" y="421" width="0.2" height="15.0" fill="rgb(0,199,78)" rx="2" ry="2" />
+<text  x="44.32" y="431.5" ></text>
 </g>
 <g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.31%)</title><rect x="1519.3" y="53" width="5.9" height="15.0" fill="rgb(0,203,84)" rx="2" ry="2" />
-<text  x="1522.28" y="63.5" ></text>
+<title>vt::group::InfoColl::upHan(vt::group::GroupCollectiveInfoMsg&lt;&gt;*) (420 bytes, 0.01%)</title><rect x="1892.1" y="373" width="0.2" height="15.0" fill="rgb(0,207,59)" rx="2" ry="2" />
+<text  x="1895.09" y="383.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.116 (93 bytes, 0.09%)</title><rect x="1458.8" y="85" width="1.7" height="15.0" fill="rgb(0,222,29)" rx="2" ry="2" />
-<text  x="1461.76" y="95.5" ></text>
+<title>vt::sched::Scheduler::runSchedulerOnceImpl(bool) (544 bytes, 0.01%)</title><rect x="1891.7" y="341" width="0.2" height="15.0" fill="rgb(0,212,191)" rx="2" ry="2" />
+<text  x="1894.68" y="351.5" ></text>
 </g>
 <g >
-<title>std::__detail::_Hash_node&lt;&gt;* std::__detail::_Hashtable_alloc&lt;&gt;::_M_allocate_node&lt;&gt;(std::pair&lt;&gt; const&amp;) (840 bytes, 0.82%)</title><rect x="1365.8" y="53" width="15.6" height="15.0" fill="rgb(0,198,167)" rx="2" ry="2" />
-<text  x="1368.82" y="63.5" ></text>
+<title>vt::vrt::collection::param::ConstructParams&lt;&gt;::deferWithEpoch(std::function&lt;&gt;) (42,201 bytes, 0.92%)</title><rect x="1892.6" y="453" width="17.4" height="15.0" fill="rgb(0,212,48)" rx="2" ry="2" />
+<text  x="1895.56" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (64 bytes, 0.06%)</title><rect x="1887.3" y="53" width="1.1" height="15.0" fill="rgb(0,222,31)" rx="2" ry="2" />
-<text  x="1890.26" y="63.5" ></text>
+<title>void vt::vrt::collection::CollectionManager::constructGroup&lt;&gt;(unsigned long const&amp;) (1,466 bytes, 0.03%)</title><rect x="1892.6" y="405" width="0.6" height="15.0" fill="rgb(0,191,25)" rx="2" ry="2" />
+<text  x="1895.64" y="415.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1591.9" y="53" width="0.3" height="15.0" fill="rgb(0,227,189)" rx="2" ry="2" />
-<text  x="1594.95" y="63.5" ></text>
+<title>propagate_nodeset (352 bytes, 0.01%)</title><rect x="1743.7" y="277" width="0.1" height="15.0" fill="rgb(0,191,5)" rx="2" ry="2" />
+<text  x="1746.67" y="287.5" ></text>
 </g>
 <g >
-<title>vt::CLI::detail::PositiveNumber::PositiveNumber() (32 bytes, 0.03%)</title><rect x="1362.0" y="69" width="0.6" height="15.0" fill="rgb(0,232,4)" rx="2" ry="2" />
-<text  x="1364.96" y="79.5" ></text>
+<title>__cxa_atexit (1,040 bytes, 0.02%)</title><rect x="46.3" y="421" width="0.4" height="15.0" fill="rgb(0,235,116)" rx="2" ry="2" />
+<text  x="49.26" y="431.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1909.6" y="69" width="0.4" height="15.0" fill="rgb(0,205,10)" rx="2" ry="2" />
-<text  x="1912.56" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::collective::CollectiveAlg**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (772 bytes, 0.02%)</title><rect x="1816.6" y="373" width="0.3" height="15.0" fill="rgb(0,215,153)" rx="2" ry="2" />
+<text  x="1819.60" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1537.0" y="53" width="0.3" height="15.0" fill="rgb(0,235,129)" rx="2" ry="2" />
-<text  x="1539.99" y="63.5" ></text>
+<title>gethostbyname2_r (2,992 bytes, 0.07%)</title><rect x="54.4" y="261" width="1.2" height="15.0" fill="rgb(0,224,94)" rx="2" ry="2" />
+<text  x="57.38" y="271.5" ></text>
 </g>
 <g >
-<title>_GLOBAL__sub_I_memory_units.cc (592 bytes, 0.58%)</title><rect x="1381.4" y="85" width="11.0" height="15.0" fill="rgb(0,211,92)" rx="2" ry="2" />
-<text  x="1384.39" y="95.5" ></text>
+<title>vt::collective::reduce::detail::ReduceScopeHolder&lt;&gt;::make(vt::collective::reduce::detail::ReduceScopeHolder&lt;&gt;::GroupTag, unsigned long, std::function&lt;&gt;) (266 bytes, 0.01%)</title><rect x="1816.8" y="325" width="0.1" height="15.0" fill="rgb(0,235,108)" rx="2" ry="2" />
+<text  x="1819.81" y="335.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.33 (24 bytes, 0.02%)</title><rect x="1541.0" y="85" width="0.4" height="15.0" fill="rgb(0,216,24)" rx="2" ry="2" />
-<text  x="1544.00" y="95.5" ></text>
+<title>vt::group::InfoColl::setupCollective() (986 bytes, 0.02%)</title><rect x="1892.8" y="309" width="0.4" height="15.0" fill="rgb(0,202,158)" rx="2" ry="2" />
+<text  x="1895.84" y="319.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.89 (145 bytes, 0.14%)</title><rect x="1890.7" y="85" width="2.7" height="15.0" fill="rgb(0,220,25)" rx="2" ry="2" />
-<text  x="1893.67" y="95.5" ></text>
+<title>__cxx_global_var_init.10 (725 bytes, 0.02%)</title><rect x="41.7" y="453" width="0.3" height="15.0" fill="rgb(0,220,96)" rx="2" ry="2" />
+<text  x="44.72" y="463.5" ></text>
 </g>
 <g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (146 bytes, 0.14%)</title><rect x="1513.3" y="69" width="2.7" height="15.0" fill="rgb(0,238,62)" rx="2" ry="2" />
-<text  x="1516.31" y="79.5" ></text>
+<title>__cxx_global_var_init.84 (281 bytes, 0.01%)</title><rect x="52.7" y="453" width="0.1" height="15.0" fill="rgb(0,208,131)" rx="2" ry="2" />
+<text  x="55.69" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (96 bytes, 0.09%)</title><rect x="1886.7" y="69" width="1.7" height="15.0" fill="rgb(0,198,34)" rx="2" ry="2" />
-<text  x="1889.67" y="79.5" ></text>
+<title>vt::runtime::component::ComponentPack::registerComponent&lt;&gt;(vt::epoch::EpochManip**, vt::runtime::component::BaseComponent::DepsPack&lt;&gt;)::{lambda()#1}::operator()() (320 bytes, 0.01%)</title><rect x="1817.0" y="373" width="0.1" height="15.0" fill="rgb(0,239,96)" rx="2" ry="2" />
+<text  x="1819.97" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1554.3" y="53" width="0.6" height="15.0" fill="rgb(0,221,158)" rx="2" ry="2" />
-<text  x="1557.32" y="63.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry&lt;&gt;&amp;&amp;) (320 bytes, 0.01%)</title><rect x="44.6" y="421" width="0.2" height="15.0" fill="rgb(0,216,65)" rx="2" ry="2" />
+<text  x="47.64" y="431.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.13 (368 bytes, 0.36%)</title><rect x="1501.7" y="85" width="6.9" height="15.0" fill="rgb(0,191,1)" rx="2" ry="2" />
-<text  x="1504.74" y="95.5" ></text>
+<title>MPID_nem_init (6,030 bytes, 0.13%)</title><rect x="54.2" y="357" width="2.5" height="15.0" fill="rgb(0,219,144)" rx="2" ry="2" />
+<text  x="57.21" y="367.5" ></text>
 </g>
 <g >
-<title>__cxa_atexit (1,040 bytes, 1.01%)</title><rect x="1395.1" y="69" width="19.3" height="15.0" fill="rgb(0,204,90)" rx="2" ry="2" />
-<text  x="1398.14" y="79.5" ></text>
+<title>vt::runnable::RunnableNew::run() (352 bytes, 0.01%)</title><rect x="1891.7" y="309" width="0.1" height="15.0" fill="rgb(0,199,119)" rx="2" ry="2" />
+<text  x="1894.68" y="319.5" ></text>
 </g>
 <g >
-<title>vt::CLI::Validator::Validator(std::__cxx11::basic_string&lt;&gt;) (32 bytes, 0.03%)</title><rect x="1358.6" y="53" width="0.6" height="15.0" fill="rgb(0,225,130)" rx="2" ry="2" />
-<text  x="1361.65" y="63.5" ></text>
+<title>vt::messaging::ActiveMessenger::sendMsgBytes(short const&amp;, vt::messaging::MsgSharedPtr&lt;&gt; const&amp;, long const&amp;, int const&amp;) (864 bytes, 0.02%)</title><rect x="1817.6" y="101" width="0.3" height="15.0" fill="rgb(0,191,144)" rx="2" ry="2" />
+<text  x="1820.58" y="111.5" ></text>
 </g>
 <g >
-<title>__cxx_global_var_init.21 (56 bytes, 0.05%)</title><rect x="1516.9" y="85" width="1.0" height="15.0" fill="rgb(0,230,96)" rx="2" ry="2" />
-<text  x="1519.90" y="95.5" ></text>
+<title>MPIR_T_cat_add_desc (4,400 bytes, 0.10%)</title><rect x="1811.4" y="373" width="1.8" height="15.0" fill="rgb(0,222,50)" rx="2" ry="2" />
+<text  x="1814.36" y="383.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1585.7" y="69" width="0.4" height="15.0" fill="rgb(0,235,87)" rx="2" ry="2" />
-<text  x="1588.70" y="79.5" ></text>
+<title>vt::messaging::PendingSend::~PendingSend() (864 bytes, 0.02%)</title><rect x="1817.6" y="181" width="0.3" height="15.0" fill="rgb(0,232,128)" rx="2" ry="2" />
+<text  x="1820.58" y="191.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1573.2" y="53" width="0.5" height="15.0" fill="rgb(0,194,100)" rx="2" ry="2" />
-<text  x="1576.15" y="63.5" ></text>
+<title>std::_Hashtable&lt;&gt;::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node&lt;&gt;*, unsigned long) (472 bytes, 0.01%)</title><rect x="1906.7" y="309" width="0.1" height="15.0" fill="rgb(0,239,39)" rx="2" ry="2" />
+<text  x="1909.65" y="319.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1445.0" y="53" width="0.3" height="15.0" fill="rgb(0,216,171)" rx="2" ry="2" />
-<text  x="1448.03" y="63.5" ></text>
+<title>__cxx_global_var_init.64 (248 bytes, 0.01%)</title><rect x="46.7" y="453" width="0.1" height="15.0" fill="rgb(0,204,154)" rx="2" ry="2" />
+<text  x="49.71" y="463.5" ></text>
 </g>
 <g >
-<title>vt::CLI::Validator::Validator(std::__cxx11::basic_string&lt;&gt;) (32 bytes, 0.03%)</title><rect x="1358.1" y="53" width="0.5" height="15.0" fill="rgb(0,218,172)" rx="2" ry="2" />
-<text  x="1361.05" y="63.5" ></text>
+<title>std::_Hashtable&lt;&gt;::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node&lt;&gt;*, unsigned long) (472 bytes, 0.01%)</title><rect x="1904.8" y="309" width="0.2" height="15.0" fill="rgb(0,239,155)" rx="2" ry="2" />
+<text  x="1907.81" y="319.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1481.6" y="69" width="0.4" height="15.0" fill="rgb(0,202,24)" rx="2" ry="2" />
-<text  x="1484.58" y="79.5" ></text>
+<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, std::unique_ptr&lt;&gt;&amp;&amp;) (256 bytes, 0.01%)</title><rect x="1818.0" y="357" width="0.1" height="15.0" fill="rgb(0,198,198)" rx="2" ry="2" />
+<text  x="1821.00" y="367.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1421.4" y="53" width="0.3" height="15.0" fill="rgb(0,203,83)" rx="2" ry="2" />
-<text  x="1424.38" y="63.5" ></text>
+<title>_GLOBAL__sub_I_memory_units.cc (592 bytes, 0.01%)</title><rect x="40.6" y="453" width="0.2" height="15.0" fill="rgb(0,200,199)" rx="2" ry="2" />
+<text  x="43.59" y="463.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1540.4" y="53" width="0.6" height="15.0" fill="rgb(0,227,103)" rx="2" ry="2" />
-<text  x="1543.40" y="63.5" ></text>
+<title>strdup (470 bytes, 0.01%)</title><rect x="1813.2" y="373" width="0.2" height="15.0" fill="rgb(0,229,54)" rx="2" ry="2" />
+<text  x="1816.18" y="383.5" ></text>
 </g>
 <g >
-<title>__cxa_atexit (1,040 bytes, 1.01%)</title><rect x="1601.5" y="53" width="19.2" height="15.0" fill="rgb(0,196,203)" rx="2" ry="2" />
-<text  x="1604.45" y="63.5" ></text>
+<title>std::_Hashtable&lt;&gt;::_Hashtable&lt;&gt;(std::pair&lt;&gt; const*, std::pair&lt;&gt; const*, unsigned long, std::hash&lt;&gt; const&amp;, std::__detail::_Mod_range_hashing const&amp;, std::__detail::_Default_ranged_hash const&amp;, std::equal_to&lt;&gt; const&amp;, std::__detail::_Select1st const&amp;, std::allocator&lt;&gt; const&amp;) (984 bytes, 0.02%)</title><rect x="40.2" y="437" width="0.4" height="15.0" fill="rgb(0,200,105)" rx="2" ry="2" />
+<text  x="43.18" y="447.5" ></text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1472.3" y="69" width="0.5" height="15.0" fill="rgb(0,238,110)" rx="2" ry="2" />
-<text  x="1475.31" y="79.5" ></text>
+<title>0x7f6184b2da99 (72,704 bytes, 1.58%)</title><rect x="10.0" y="437" width="30.1" height="15.0" fill="rgb(0,216,102)" rx="2" ry="2" />
+<text  x="13.00" y="447.5" >0x..</text>
 </g>
 <g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1585.3" y="69" width="0.4" height="15.0" fill="rgb(0,190,164)" rx="2" ry="2" />
-<text  x="1588.26" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1624.1" y="53" width="0.9" height="15.0" fill="rgb(0,220,122)" rx="2" ry="2" />
-<text  x="1627.14" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1460.2" y="53" width="0.3" height="15.0" fill="rgb(0,222,204)" rx="2" ry="2" />
-<text  x="1463.19" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1905.3" y="53" width="0.3" height="15.0" fill="rgb(0,204,182)" rx="2" ry="2" />
-<text  x="1908.29" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.112 (103 bytes, 0.10%)</title><rect x="1451.7" y="85" width="1.9" height="15.0" fill="rgb(0,212,39)" rx="2" ry="2" />
-<text  x="1454.70" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.80 (48 bytes, 0.05%)</title><rect x="1874.6" y="85" width="0.9" height="15.0" fill="rgb(0,232,154)" rx="2" ry="2" />
-<text  x="1877.56" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (40 bytes, 0.04%)</title><rect x="1833.6" y="53" width="0.8" height="15.0" fill="rgb(0,210,148)" rx="2" ry="2" />
-<text  x="1836.64" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (71 bytes, 0.07%)</title><rect x="1457.0" y="69" width="1.3" height="15.0" fill="rgb(0,199,5)" rx="2" ry="2" />
-<text  x="1460.00" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (104 bytes, 0.10%)</title><rect x="1902.8" y="69" width="1.9" height="15.0" fill="rgb(0,223,66)" rx="2" ry="2" />
-<text  x="1905.77" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (122 bytes, 0.12%)</title><rect x="1876.8" y="69" width="2.2" height="15.0" fill="rgb(0,232,204)" rx="2" ry="2" />
-<text  x="1879.79" y="79.5" ></text>
-</g>
-<g >
-<title>vt::CLI::detail::NonexistentPathValidator::NonexistentPathValidator() (51 bytes, 0.05%)</title><rect x="1360.4" y="69" width="1.0" height="15.0" fill="rgb(0,197,95)" rx="2" ry="2" />
-<text  x="1363.43" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1460.0" y="69" width="0.5" height="15.0" fill="rgb(0,222,11)" rx="2" ry="2" />
-<text  x="1463.04" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1892.0" y="69" width="1.4" height="15.0" fill="rgb(0,232,42)" rx="2" ry="2" />
-<text  x="1895.02" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.57 (24 bytes, 0.02%)</title><rect x="1591.8" y="85" width="0.4" height="15.0" fill="rgb(0,208,45)" rx="2" ry="2" />
-<text  x="1594.80" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.85 (215 bytes, 0.21%)</title><rect x="1882.7" y="85" width="4.0" height="15.0" fill="rgb(0,204,208)" rx="2" ry="2" />
-<text  x="1885.68" y="95.5" ></text>
-</g>
-<g >
-<title>0x7fe8cc708c90 (72,704 bytes, 70.92%)</title><rect x="10.0" y="101" width="1347.5" height="15.0" fill="rgb(0,220,206)" rx="2" ry="2" />
-<text  x="13.00" y="111.5" >0x7fe8cc708c90</text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1905.1" y="69" width="0.5" height="15.0" fill="rgb(0,209,108)" rx="2" ry="2" />
-<text  x="1908.14" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (23 bytes, 0.02%)</title><rect x="1457.9" y="53" width="0.4" height="15.0" fill="rgb(0,210,89)" rx="2" ry="2" />
-<text  x="1460.89" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1829.8" y="53" width="0.3" height="15.0" fill="rgb(0,227,106)" rx="2" ry="2" />
-<text  x="1832.79" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1516.0" y="69" width="0.9" height="15.0" fill="rgb(0,232,205)" rx="2" ry="2" />
-<text  x="1519.01" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.9 (24 bytes, 0.02%)</title><rect x="1909.6" y="85" width="0.4" height="15.0" fill="rgb(0,192,90)" rx="2" ry="2" />
-<text  x="1912.56" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.119 (78 bytes, 0.08%)</title><rect x="1463.1" y="85" width="1.4" height="15.0" fill="rgb(0,214,44)" rx="2" ry="2" />
-<text  x="1466.10" y="95.5" ></text>
-</g>
-<g >
-<title>vt::CLI::detail::ExistingFileValidator::ExistingFileValidator() (32 bytes, 0.03%)</title><rect x="1358.1" y="69" width="0.5" height="15.0" fill="rgb(0,203,77)" rx="2" ry="2" />
-<text  x="1361.05" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1455.0" y="53" width="0.3" height="15.0" fill="rgb(0,221,170)" rx="2" ry="2" />
-<text  x="1457.97" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (245 bytes, 0.24%)</title><rect x="1466.4" y="69" width="4.6" height="15.0" fill="rgb(0,206,116)" rx="2" ry="2" />
-<text  x="1469.44" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1621.0" y="53" width="0.6" height="15.0" fill="rgb(0,212,153)" rx="2" ry="2" />
-<text  x="1624.03" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1517.9" y="69" width="1.4" height="15.0" fill="rgb(0,216,16)" rx="2" ry="2" />
-<text  x="1520.94" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1881.8" y="69" width="0.9" height="15.0" fill="rgb(0,218,150)" rx="2" ry="2" />
-<text  x="1884.79" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1585.4" y="53" width="0.3" height="15.0" fill="rgb(0,212,56)" rx="2" ry="2" />
-<text  x="1588.40" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1540.1" y="69" width="0.9" height="15.0" fill="rgb(0,197,65)" rx="2" ry="2" />
-<text  x="1543.11" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.82 (24 bytes, 0.02%)</title><rect x="1876.3" y="85" width="0.5" height="15.0" fill="rgb(0,191,70)" rx="2" ry="2" />
-<text  x="1879.34" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.113 (89 bytes, 0.09%)</title><rect x="1453.6" y="85" width="1.7" height="15.0" fill="rgb(0,227,122)" rx="2" ry="2" />
-<text  x="1456.61" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (8 bytes, 0.01%)</title><rect x="1541.4" y="69" width="0.2" height="15.0" fill="rgb(0,224,115)" rx="2" ry="2" />
-<text  x="1544.44" y="79.5" ></text>
-</g>
-<g >
-<title>vt::CLI::Validator::Validator(std::__cxx11::basic_string&lt;&gt;) (32 bytes, 0.03%)</title><rect x="1359.8" y="53" width="0.6" height="15.0" fill="rgb(0,236,58)" rx="2" ry="2" />
-<text  x="1362.83" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.91 (96 bytes, 0.09%)</title><rect x="1895.5" y="85" width="1.7" height="15.0" fill="rgb(0,201,198)" rx="2" ry="2" />
-<text  x="1898.45" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1904.7" y="69" width="0.4" height="15.0" fill="rgb(0,218,112)" rx="2" ry="2" />
-<text  x="1907.70" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (31 bytes, 0.03%)</title><rect x="1452.6" y="53" width="0.6" height="15.0" fill="rgb(0,193,7)" rx="2" ry="2" />
-<text  x="1455.59" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (30 bytes, 0.03%)</title><rect x="1478.9" y="53" width="0.6" height="15.0" fill="rgb(0,203,196)" rx="2" ry="2" />
-<text  x="1481.95" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1421.7" y="69" width="0.4" height="15.0" fill="rgb(0,233,199)" rx="2" ry="2" />
-<text  x="1424.68" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1475.9" y="69" width="0.5" height="15.0" fill="rgb(0,234,108)" rx="2" ry="2" />
-<text  x="1478.95" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.66 (72 bytes, 0.07%)</title><rect x="1626.8" y="85" width="1.3" height="15.0" fill="rgb(0,234,20)" rx="2" ry="2" />
-<text  x="1629.81" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1894.9" y="53" width="0.6" height="15.0" fill="rgb(0,206,59)" rx="2" ry="2" />
-<text  x="1897.86" y="63.5" ></text>
-</g>
-<g >
-<title>vt::CLI::Validator::Validator(std::__cxx11::basic_string&lt;&gt;) (32 bytes, 0.03%)</title><rect x="1361.4" y="53" width="0.6" height="15.0" fill="rgb(0,208,40)" rx="2" ry="2" />
-<text  x="1364.37" y="63.5" ></text>
-</g>
-<g >
-<title>vt::CLI::detail::ExistingDirectoryValidator::ExistingDirectoryValidator() (32 bytes, 0.03%)</title><rect x="1357.5" y="69" width="0.6" height="15.0" fill="rgb(0,202,77)" rx="2" ry="2" />
-<text  x="1360.46" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.128 (593 bytes, 0.58%)</title><rect x="1482.0" y="85" width="11.0" height="15.0" fill="rgb(0,228,50)" rx="2" ry="2" />
-<text  x="1485.02" y="95.5" ></text>
-</g>
-<g >
-<title>vt::CLI::Validator::Validator(std::__cxx11::basic_string&lt;&gt;) (32 bytes, 0.03%)</title><rect x="1362.0" y="53" width="0.6" height="15.0" fill="rgb(0,220,153)" rx="2" ry="2" />
-<text  x="1364.96" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.60 (24 bytes, 0.02%)</title><rect x="1595.7" y="85" width="0.5" height="15.0" fill="rgb(0,226,80)" rx="2" ry="2" />
-<text  x="1598.71" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.61 (238 bytes, 0.23%)</title><rect x="1596.2" y="85" width="4.4" height="15.0" fill="rgb(0,239,25)" rx="2" ry="2" />
-<text  x="1599.15" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1581.5" y="53" width="0.3" height="15.0" fill="rgb(0,205,81)" rx="2" ry="2" />
-<text  x="1584.47" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (66 bytes, 0.06%)</title><rect x="1476.4" y="69" width="1.2" height="15.0" fill="rgb(0,221,167)" rx="2" ry="2" />
-<text  x="1479.39" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1595.9" y="53" width="0.3" height="15.0" fill="rgb(0,193,52)" rx="2" ry="2" />
-<text  x="1598.86" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.81 (48 bytes, 0.05%)</title><rect x="1875.5" y="85" width="0.8" height="15.0" fill="rgb(0,234,63)" rx="2" ry="2" />
-<text  x="1878.45" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1620.7" y="69" width="0.9" height="15.0" fill="rgb(0,194,11)" rx="2" ry="2" />
-<text  x="1623.73" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (19 bytes, 0.02%)</title><rect x="1461.4" y="53" width="0.3" height="15.0" fill="rgb(0,207,179)" rx="2" ry="2" />
-<text  x="1464.38" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1900.9" y="53" width="0.6" height="15.0" fill="rgb(0,234,186)" rx="2" ry="2" />
-<text  x="1903.88" y="63.5" ></text>
-</g>
-<g >
-<title>vt::runtime::component::registry::Registrar&lt;&gt;::Registrar() (2,048 bytes, 2.00%)</title><rect x="1835.7" y="69" width="38.0" height="15.0" fill="rgb(0,216,170)" rx="2" ry="2" />
-<text  x="1838.72" y="79.5" >vt:..</text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1554.9" y="69" width="0.9" height="15.0" fill="rgb(0,227,158)" rx="2" ry="2" />
-<text  x="1557.92" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1535.7" y="53" width="0.8" height="15.0" fill="rgb(0,221,44)" rx="2" ry="2" />
-<text  x="1538.66" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (56 bytes, 0.05%)</title><rect x="1833.3" y="69" width="1.1" height="15.0" fill="rgb(0,223,163)" rx="2" ry="2" />
-<text  x="1836.35" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (88 bytes, 0.09%)</title><rect x="1479.9" y="69" width="1.7" height="15.0" fill="rgb(0,216,163)" rx="2" ry="2" />
-<text  x="1482.95" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1822.8" y="53" width="0.6" height="15.0" fill="rgb(0,212,70)" rx="2" ry="2" />
-<text  x="1825.82" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1820.3" y="69" width="0.9" height="15.0" fill="rgb(0,225,10)" rx="2" ry="2" />
-<text  x="1823.30" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (80 bytes, 0.08%)</title><rect x="1509.9" y="69" width="1.5" height="15.0" fill="rgb(0,226,177)" rx="2" ry="2" />
-<text  x="1512.90" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1572.0" y="69" width="0.9" height="15.0" fill="rgb(0,231,85)" rx="2" ry="2" />
-<text  x="1574.97" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.78 (2,120 bytes, 2.07%)</title><rect x="1834.4" y="85" width="39.3" height="15.0" fill="rgb(0,222,164)" rx="2" ry="2" />
-<text  x="1837.38" y="95.5" >__c..</text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1530.6" y="69" width="0.9" height="15.0" fill="rgb(0,223,32)" rx="2" ry="2" />
-<text  x="1533.62" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (725 bytes, 0.71%)</title><rect x="1431.4" y="69" width="13.5" height="15.0" fill="rgb(0,208,196)" rx="2" ry="2" />
-<text  x="1434.45" y="79.5" ></text>
-</g>
-<g >
-<title>_GLOBAL__sub_I_lb_type.cc (984 bytes, 0.96%)</title><rect x="1363.2" y="85" width="18.2" height="15.0" fill="rgb(0,223,32)" rx="2" ry="2" />
-<text  x="1366.15" y="95.5" ></text>
-</g>
-<g >
-<title>_GLOBAL__sub_I_group_default.cc (32 bytes, 0.03%)</title><rect x="1362.6" y="85" width="0.6" height="15.0" fill="rgb(0,208,146)" rx="2" ry="2" />
-<text  x="1365.56" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.84 (196 bytes, 0.19%)</title><rect x="1879.0" y="85" width="3.7" height="15.0" fill="rgb(0,212,92)" rx="2" ry="2" />
-<text  x="1882.05" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1511.4" y="69" width="0.9" height="15.0" fill="rgb(0,220,19)" rx="2" ry="2" />
-<text  x="1514.38" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1589.0" y="69" width="0.9" height="15.0" fill="rgb(0,235,59)" rx="2" ry="2" />
-<text  x="1591.98" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.64 (184 bytes, 0.18%)</title><rect x="1621.6" y="85" width="3.4" height="15.0" fill="rgb(0,239,104)" rx="2" ry="2" />
-<text  x="1624.62" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.129 (88 bytes, 0.09%)</title><rect x="1493.0" y="85" width="1.6" height="15.0" fill="rgb(0,227,190)" rx="2" ry="2" />
-<text  x="1496.01" y="95.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::vrt::serializer_registry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.31%)</title><rect x="1519.3" y="69" width="5.9" height="15.0" fill="rgb(0,219,208)" rx="2" ry="2" />
-<text  x="1522.28" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1516.3" y="53" width="0.6" height="15.0" fill="rgb(0,209,1)" rx="2" ry="2" />
-<text  x="1519.31" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.59 (48 bytes, 0.05%)</title><rect x="1594.8" y="85" width="0.9" height="15.0" fill="rgb(0,237,153)" rx="2" ry="2" />
-<text  x="1597.82" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (40 bytes, 0.04%)</title><rect x="1586.4" y="53" width="0.8" height="15.0" fill="rgb(0,202,99)" rx="2" ry="2" />
-<text  x="1589.44" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1458.5" y="53" width="0.3" height="15.0" fill="rgb(0,194,45)" rx="2" ry="2" />
-<text  x="1461.47" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1571.4" y="53" width="0.6" height="15.0" fill="rgb(0,227,108)" rx="2" ry="2" />
-<text  x="1574.37" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.11 (24 bytes, 0.02%)</title><rect x="1464.5" y="85" width="0.5" height="15.0" fill="rgb(0,235,9)" rx="2" ry="2" />
-<text  x="1467.55" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1579.8" y="53" width="0.3" height="15.0" fill="rgb(0,192,31)" rx="2" ry="2" />
-<text  x="1582.84" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1507.7" y="69" width="0.9" height="15.0" fill="rgb(0,209,124)" rx="2" ry="2" />
-<text  x="1510.67" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.118 (74 bytes, 0.07%)</title><rect x="1461.7" y="85" width="1.4" height="15.0" fill="rgb(0,195,78)" rx="2" ry="2" />
-<text  x="1464.73" y="95.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (84 bytes, 0.08%)</title><rect x="1497.6" y="69" width="1.5" height="15.0" fill="rgb(0,191,52)" rx="2" ry="2" />
-<text  x="1500.56" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1535.2" y="69" width="1.3" height="15.0" fill="rgb(0,226,175)" rx="2" ry="2" />
-<text  x="1538.22" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (43 bytes, 0.04%)</title><rect x="1593.1" y="53" width="0.8" height="15.0" fill="rgb(0,200,15)" rx="2" ry="2" />
-<text  x="1596.13" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1888.7" y="53" width="0.6" height="15.0" fill="rgb(0,195,100)" rx="2" ry="2" />
-<text  x="1891.74" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.109 (159 bytes, 0.16%)</title><rect x="1428.5" y="85" width="2.9" height="15.0" fill="rgb(0,230,77)" rx="2" ry="2" />
-<text  x="1431.50" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.44 (48 bytes, 0.05%)</title><rect x="1572.9" y="85" width="0.8" height="15.0" fill="rgb(0,208,136)" rx="2" ry="2" />
-<text  x="1575.86" y="95.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (18 bytes, 0.02%)</title><rect x="1477.3" y="53" width="0.3" height="15.0" fill="rgb(0,193,123)" rx="2" ry="2" />
-<text  x="1480.28" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1876.3" y="69" width="0.5" height="15.0" fill="rgb(0,198,177)" rx="2" ry="2" />
-<text  x="1879.34" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1530.3" y="53" width="0.3" height="15.0" fill="rgb(0,209,161)" rx="2" ry="2" />
-<text  x="1533.32" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.12 (157 bytes, 0.15%)</title><rect x="1494.6" y="85" width="3.0" height="15.0" fill="rgb(0,219,204)" rx="2" ry="2" />
-<text  x="1497.65" y="95.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (70 bytes, 0.07%)</title><rect x="1500.4" y="69" width="1.3" height="15.0" fill="rgb(0,195,131)" rx="2" ry="2" />
-<text  x="1503.45" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1873.7" y="69" width="0.9" height="15.0" fill="rgb(0,236,14)" rx="2" ry="2" />
-<text  x="1876.67" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (22 bytes, 0.02%)</title><rect x="1473.6" y="53" width="0.5" height="15.0" fill="rgb(0,231,13)" rx="2" ry="2" />
-<text  x="1476.65" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.69 (24 bytes, 0.02%)</title><rect x="1821.2" y="85" width="0.4" height="15.0" fill="rgb(0,226,58)" rx="2" ry="2" />
-<text  x="1824.19" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1875.8" y="53" width="0.5" height="15.0" fill="rgb(0,195,207)" rx="2" ry="2" />
-<text  x="1878.75" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.94 (70 bytes, 0.07%)</title><rect x="1901.5" y="85" width="1.3" height="15.0" fill="rgb(0,216,37)" rx="2" ry="2" />
-<text  x="1904.47" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.73 (360 bytes, 0.35%)</title><rect x="1823.4" y="85" width="6.7" height="15.0" fill="rgb(0,190,181)" rx="2" ry="2" />
-<text  x="1826.41" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1492.6" y="69" width="0.4" height="15.0" fill="rgb(0,232,200)" rx="2" ry="2" />
-<text  x="1495.57" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1822.5" y="69" width="0.9" height="15.0" fill="rgb(0,237,178)" rx="2" ry="2" />
-<text  x="1825.52" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.108 (320 bytes, 0.31%)</title><rect x="1422.6" y="85" width="5.9" height="15.0" fill="rgb(0,210,151)" rx="2" ry="2" />
-<text  x="1425.57" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1888.4" y="69" width="0.9" height="15.0" fill="rgb(0,211,50)" rx="2" ry="2" />
-<text  x="1891.45" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.131 (72 bytes, 0.07%)</title><rect x="1499.1" y="85" width="1.3" height="15.0" fill="rgb(0,219,76)" rx="2" ry="2" />
-<text  x="1502.11" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1534.3" y="53" width="0.9" height="15.0" fill="rgb(0,208,56)" rx="2" ry="2" />
-<text  x="1537.33" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.56 (24 bytes, 0.02%)</title><rect x="1591.4" y="85" width="0.4" height="15.0" fill="rgb(0,221,164)" rx="2" ry="2" />
-<text  x="1594.35" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.63 (48 bytes, 0.05%)</title><rect x="1620.7" y="85" width="0.9" height="15.0" fill="rgb(0,238,16)" rx="2" ry="2" />
-<text  x="1623.73" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1589.3" y="53" width="0.6" height="15.0" fill="rgb(0,195,82)" rx="2" ry="2" />
-<text  x="1592.28" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.42 (824 bytes, 0.80%)</title><rect x="1556.7" y="85" width="15.3" height="15.0" fill="rgb(0,209,94)" rx="2" ry="2" />
-<text  x="1559.70" y="95.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (40 bytes, 0.04%)</title><rect x="1480.8" y="53" width="0.8" height="15.0" fill="rgb(0,217,182)" rx="2" ry="2" />
-<text  x="1483.84" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1541.1" y="53" width="0.3" height="15.0" fill="rgb(0,192,119)" rx="2" ry="2" />
-<text  x="1544.15" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1593.9" y="69" width="0.9" height="15.0" fill="rgb(0,207,87)" rx="2" ry="2" />
-<text  x="1596.93" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1511.7" y="53" width="0.6" height="15.0" fill="rgb(0,199,22)" rx="2" ry="2" />
-<text  x="1514.68" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.65 (96 bytes, 0.09%)</title><rect x="1625.0" y="85" width="1.8" height="15.0" fill="rgb(0,209,2)" rx="2" ry="2" />
-<text  x="1628.03" y="95.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (30 bytes, 0.03%)</title><rect x="1475.4" y="53" width="0.5" height="15.0" fill="rgb(0,196,52)" rx="2" ry="2" />
-<text  x="1478.39" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1599.7" y="53" width="0.9" height="15.0" fill="rgb(0,190,182)" rx="2" ry="2" />
-<text  x="1602.67" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.55 (24 bytes, 0.02%)</title><rect x="1590.9" y="85" width="0.5" height="15.0" fill="rgb(0,227,33)" rx="2" ry="2" />
-<text  x="1593.91" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.86 (96 bytes, 0.09%)</title><rect x="1886.7" y="85" width="1.7" height="15.0" fill="rgb(0,233,151)" rx="2" ry="2" />
-<text  x="1889.67" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1420.9" y="53" width="0.3" height="15.0" fill="rgb(0,237,51)" rx="2" ry="2" />
-<text  x="1423.94" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (30 bytes, 0.03%)</title><rect x="1900.0" y="53" width="0.6" height="15.0" fill="rgb(0,199,47)" rx="2" ry="2" />
-<text  x="1903.03" y="63.5" ></text>
-</g>
-<g >
-<title>vt::CLI::detail::Number::Number() (32 bytes, 0.03%)</title><rect x="1361.4" y="69" width="0.6" height="15.0" fill="rgb(0,214,123)" rx="2" ry="2" />
-<text  x="1364.37" y="79.5" ></text>
-</g>
-<g >
-<title>0x7fe8cbebadc1 (1,040 bytes, 1.01%)</title><rect x="1601.5" y="37" width="19.2" height="15.0" fill="rgb(0,226,189)" rx="2" ry="2" />
-<text  x="1604.45" y="47.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (73 bytes, 0.07%)</title><rect x="1890.7" y="69" width="1.3" height="15.0" fill="rgb(0,223,141)" rx="2" ry="2" />
-<text  x="1893.67" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (72 bytes, 0.07%)</title><rect x="1626.8" y="69" width="1.3" height="15.0" fill="rgb(0,215,124)" rx="2" ry="2" />
-<text  x="1629.81" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::vrt::serializer_registry::Registrar&lt;&gt;::Registrar() (320 bytes, 0.31%)</title><rect x="1422.6" y="69" width="5.9" height="15.0" fill="rgb(0,199,61)" rx="2" ry="2" />
-<text  x="1425.57" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.95 (128 bytes, 0.12%)</title><rect x="1902.8" y="85" width="2.3" height="15.0" fill="rgb(0,233,97)" rx="2" ry="2" />
-<text  x="1905.77" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.16 (24 bytes, 0.02%)</title><rect x="1509.5" y="85" width="0.4" height="15.0" fill="rgb(0,211,79)" rx="2" ry="2" />
-<text  x="1512.45" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (24 bytes, 0.02%)</title><rect x="1464.5" y="69" width="0.5" height="15.0" fill="rgb(0,217,7)" rx="2" ry="2" />
-<text  x="1467.55" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1479.7" y="53" width="0.2" height="15.0" fill="rgb(0,224,171)" rx="2" ry="2" />
-<text  x="1482.65" y="63.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.111 (344 bytes, 0.34%)</title><rect x="1445.3" y="85" width="6.4" height="15.0" fill="rgb(0,211,125)" rx="2" ry="2" />
-<text  x="1448.33" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.30 (72 bytes, 0.07%)</title><rect x="1537.3" y="85" width="1.3" height="15.0" fill="rgb(0,207,122)" rx="2" ry="2" />
-<text  x="1540.29" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.50 (24 bytes, 0.02%)</title><rect x="1585.7" y="85" width="0.4" height="15.0" fill="rgb(0,237,56)" rx="2" ry="2" />
-<text  x="1588.70" y="95.5" ></text>
-</g>
-<g >
-<title>void std::vector&lt;&gt;::_M_realloc_insert&lt;&gt;(__gnu_cxx::__normal_iterator&lt;&gt;, vt::auto_registry::AutoRegInfo&lt;&gt;&amp;&amp;) (40 bytes, 0.04%)</title><rect x="1533.6" y="53" width="0.7" height="15.0" fill="rgb(0,222,149)" rx="2" ry="2" />
-<text  x="1536.58" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (74 bytes, 0.07%)</title><rect x="1877.7" y="53" width="1.3" height="15.0" fill="rgb(0,197,20)" rx="2" ry="2" />
-<text  x="1880.68" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1874.0" y="53" width="0.6" height="15.0" fill="rgb(0,221,136)" rx="2" ry="2" />
-<text  x="1876.97" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1588.7" y="53" width="0.3" height="15.0" fill="rgb(0,196,146)" rx="2" ry="2" />
-<text  x="1591.68" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (36 bytes, 0.04%)</title><rect x="1498.4" y="53" width="0.7" height="15.0" fill="rgb(0,192,27)" rx="2" ry="2" />
-<text  x="1501.44" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (16 bytes, 0.02%)</title><rect x="1421.8" y="53" width="0.3" height="15.0" fill="rgb(0,195,25)" rx="2" ry="2" />
-<text  x="1424.83" y="63.5" ></text>
-</g>
-<g >
-<title>std::_Hashtable&lt;&gt;::_Hashtable&lt;&gt;(std::pair&lt;&gt; const*, std::pair&lt;&gt; const*, unsigned long, std::hash&lt;&gt; const&amp;, std::__detail::_Mod_range_hashing const&amp;, std::__detail::_Default_ranged_hash const&amp;, std::equal_to&lt;&gt; const&amp;, std::__detail::_Select1st const&amp;, std::allocator&lt;&gt; const&amp;) (984 bytes, 0.96%)</title><rect x="1363.2" y="69" width="18.2" height="15.0" fill="rgb(0,191,116)" rx="2" ry="2" />
-<text  x="1366.15" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (32 bytes, 0.03%)</title><rect x="1508.0" y="53" width="0.6" height="15.0" fill="rgb(0,227,191)" rx="2" ry="2" />
-<text  x="1510.97" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (91 bytes, 0.09%)</title><rect x="1592.2" y="69" width="1.7" height="15.0" fill="rgb(0,230,52)" rx="2" ry="2" />
-<text  x="1595.24" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.53 (48 bytes, 0.05%)</title><rect x="1589.0" y="85" width="0.9" height="15.0" fill="rgb(0,229,109)" rx="2" ry="2" />
-<text  x="1591.98" y="95.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (49 bytes, 0.05%)</title><rect x="1482.9" y="53" width="0.9" height="15.0" fill="rgb(0,213,141)" rx="2" ry="2" />
-<text  x="1485.91" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (569 bytes, 0.56%)</title><rect x="1482.0" y="69" width="10.6" height="15.0" fill="rgb(0,197,201)" rx="2" ry="2" />
-<text  x="1485.02" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1554.0" y="69" width="0.9" height="15.0" fill="rgb(0,208,21)" rx="2" ry="2" />
-<text  x="1557.03" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.99 (24 bytes, 0.02%)</title><rect x="1909.1" y="85" width="0.5" height="15.0" fill="rgb(0,196,184)" rx="2" ry="2" />
-<text  x="1912.11" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.46 (24 bytes, 0.02%)</title><rect x="1579.7" y="85" width="0.4" height="15.0" fill="rgb(0,239,47)" rx="2" ry="2" />
-<text  x="1582.70" y="95.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (80 bytes, 0.08%)</title><rect x="1538.6" y="69" width="1.5" height="15.0" fill="rgb(0,209,176)" rx="2" ry="2" />
-<text  x="1541.63" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.23 (72 bytes, 0.07%)</title><rect x="1517.9" y="85" width="1.4" height="15.0" fill="rgb(0,193,90)" rx="2" ry="2" />
-<text  x="1520.94" y="95.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.70 (48 bytes, 0.05%)</title><rect x="1821.6" y="85" width="0.9" height="15.0" fill="rgb(0,211,69)" rx="2" ry="2" />
-<text  x="1824.63" y="95.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (78 bytes, 0.08%)</title><rect x="1899.1" y="69" width="1.5" height="15.0" fill="rgb(0,220,65)" rx="2" ry="2" />
-<text  x="1902.14" y="79.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarHelper&lt;&gt;::registerHandler(std::vector&lt;&gt;&amp;, vt::auto_registry::RegistrarGenInfo) (48 bytes, 0.05%)</title><rect x="1537.7" y="53" width="0.9" height="15.0" fill="rgb(0,212,137)" rx="2" ry="2" />
-<text  x="1540.74" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::Registrar&lt;&gt;::Registrar() (78 bytes, 0.08%)</title><rect x="1478.1" y="69" width="1.4" height="15.0" fill="rgb(0,204,11)" rx="2" ry="2" />
-<text  x="1481.06" y="79.5" ></text>
-</g>
-<g >
-<title>__cxx_global_var_init.19 (56 bytes, 0.05%)</title><rect x="1512.3" y="85" width="1.0" height="15.0" fill="rgb(0,215,134)" rx="2" ry="2" />
-<text  x="1515.27" y="95.5" ></text>
-</g>
-<g >
-<title>vt::CLI::detail::IPV4Validator::IPV4Validator() (32 bytes, 0.03%)</title><rect x="1359.2" y="69" width="0.6" height="15.0" fill="rgb(0,216,108)" rx="2" ry="2" />
-<text  x="1362.24" y="79.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (677 bytes, 0.66%)</title><rect x="1432.3" y="53" width="12.6" height="15.0" fill="rgb(0,217,113)" rx="2" ry="2" />
-<text  x="1435.34" y="63.5" ></text>
-</g>
-<g >
-<title>checkpoint::dispatch::typeregistry::demangle[abi:cxx11](char const*) (98 bytes, 0.10%)</title><rect x="1514.2" y="53" width="1.8" height="15.0" fill="rgb(0,230,87)" rx="2" ry="2" />
-<text  x="1517.20" y="63.5" ></text>
-</g>
-<g >
-<title>vt::auto_registry::RegistrarGen&lt;&gt;::RegistrarGen() (48 bytes, 0.05%)</title><rect x="1508.6" y="69" width="0.9" height="15.0" fill="rgb(0,213,19)" rx="2" ry="2" />
-<text  x="1511.56" y="79.5" ></text>
+<title>vt::collective::tree::Tree::foreachChild(std::function&lt;&gt;) const (864 bytes, 0.02%)</title><rect x="1817.6" y="229" width="0.3" height="15.0" fill="rgb(0,233,83)" rx="2" ry="2" />
+<text  x="1820.58" y="239.5" ></text>
 </g>
 </g>
 </svg>
