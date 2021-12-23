@@ -57,28 +57,10 @@ If you are a new developer, you should browse the "Developers" section to learn 
 
 # Releases
 
-* Latest stable release: [1.1.0](https://github.com/DARMA-tasking/vt/releases/tag/1.1.0)
-* Stable release: [1.0.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.2)
-* Stable release: [1.0.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.1)
-* Stable release: [1.0.0](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0)
-* Latest pre-release version: [1.0.0-beta.10.6](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.10.6)
-* Pre-release: [1.0.0-beta.10.5](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.10.5)
-* Pre-release: [1.0.0-beta.10.4](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.10.4)
-* Pre-release: [1.0.0-beta.10.3](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.10.3)
-* Pre-release: [1.0.0-beta.10.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.10.2)
-* Pre-release: [1.0.0-beta.10.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.10.1)
-* Pre-release: [1.0.0-beta.10](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.10)
-* Pre-release: [1.0.0-beta.9](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.9)
-* Pre-release: [1.0.0-beta.8](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.8)
-* Pre-release: [1.0.0-beta.7](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.7)
-* Pre-release: [1.0.0-beta.6](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.6)
-* Pre-release: [1.0.0-beta.5](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.5)
-* Pre-release: [1.0.0-beta.4](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.4)
-* Pre-release: [1.0.0-beta.3](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.3)
-* Pre-release: [1.0.0-beta.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.2)
-* Pre-release: [1.0.0-beta.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-beta.1)
-* Pre-release: [1.0.0-alpha.2](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.2)
-* Pre-release: [1.0.0-alpha.1](https://github.com/DARMA-tasking/vt/releases/tag/1.0.0-alpha.1)
+* [Latest stable release](https://github.com/DARMA-tasking/vt/releases/latest)
+
+See [releases list](https://github.com/DARMA-tasking/vt/releases) for the latest pre-release version.
+
 
 # DARMA Toolkit License (BSD 3-Clause)
 
