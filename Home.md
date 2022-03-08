@@ -54,6 +54,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 * Jakub Domagala
 * Jakub Strzeboński
 * Mikołaj Zuzek
+* Sean McGovern
 
 # Releases
 
