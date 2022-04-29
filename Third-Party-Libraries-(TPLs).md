@@ -14,7 +14,8 @@ After such a change is approved and merged, add the TPL to the following list in
 | :-: | :-: | :-: | --------------------------- | ----------- |
 | _CLI11_ | [CLI11 (GitHub)](https://github.com/CLIUtils/CLI11) | [**BSD**](https://github.com/CLIUtils/CLI11/blob/master/LICENSE) | [vt/lib/CLI](https://github.com/DARMA-tasking/vt/tree/develop/lib/CLI) | Provides command-line argument parsing |
 | _fmt_ | [fmt (GitHub)](https://github.com/fmtlib/fmt) | [**MIT**](https://github.com/fmtlib/fmt/blob/master/LICENSE.rst) | [vt/lib/fmt](https://github.com/DARMA-tasking/vt/tree/develop/lib/fmt) | Formatting strings for debug/informational prints|
-| (COMING SOON) _json_ | [json (GitHub)](https://github.com/nlohmann/json) | [**MIT**](https://github.com/nlohmann/json/blob/develop/LICENSE.MIT) | [vt/lib/json](https://github.com/DARMA-tasking/vt/tree/develop/lib/json) | Encoder/decoder for json |
+| _json_ | [json (GitHub)](https://github.com/nlohmann/json) | [**MIT**](https://github.com/nlohmann/json/blob/develop/LICENSE.MIT) | [vt/lib/json](https://github.com/DARMA-tasking/vt/tree/develop/lib/json) | Encoder/decoder for json |
+| _EngFormat-Cpp_ | [EngFormat-Cpp (GitHub)](https://github.com/martinmoene/EngFormat-Cpp) | [**MIT**](https://github.com/martinmoene/EngFormat-Cpp/blob/master/LICENSE.txt) | [vt/lib/EngFormat-Cpp](https://github.com/DARMA-tasking/vt/tree/develop/lib/EngFormat-Cpp) | Engineering notation formatter |
 
 ## Optional Libraries (always included, only built if enabled)
 
