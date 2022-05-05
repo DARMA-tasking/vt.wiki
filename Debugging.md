@@ -118,6 +118,25 @@ run <app-args>
 
 where `<app-args>` are the command-line arguments for your executable.
 
+## Non-interactive `lldb` in parallel
+
+If you need to print a backtrace for a thrown exception in a parallel unit test on a Mac laptop, here's how. First create a command file like the one below, where `<app-args>` can be something like `--gtest_filter="TestLoadBalancerNoWork.test_load_balancer_no_work"`.
+
+```
+break set -n __cxa_throw
+break command add
+bt
+DONE
+run <app-args>
+q
+```
+
+Then, run with a command-line like the one below:
+
+`mpirun <mpirun-args> lldb -s <lldb-command-file> <app-executable>`
+
+You will get output from all processes to your terminal simultaneously. You could probably employ a script like in the previous section to pipe the output from each process to a separate file.
+
 ## Valgrind
 
 ## address sanitizer
