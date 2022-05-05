@@ -1,6 +1,6 @@
 Debugging programs in parallel can pose a significant challenge. Here are some possible approaches when working with _vt_.
 
-## rr
+# rr
 [rr](https://rr-project.org/) is a lightweight tool for recording, replaying and debugging execution of applications, built on top of gdb. It records all processes forked by the initial process automatically (e.g. when `mpiexec` is used). Maintained by Mozilla, rr is a mature open source solution.
 
 Example:
@@ -63,12 +63,12 @@ hello_world (msg=0x55b5fd8d8868) at /home/cz4rs/nga/vt/examples/hello_world/hell
 ```
 See more at the [Usage](https://github.com/mozilla/rr/wiki/Usage) page.
 
-## `run_vt.pl` script
+# `run_vt.pl` script
 [The script](https://github.com/DARMA-tasking/vt/blob/develop/scripts/run_vt.pl) launches debugger instances in separate `xterm` windows and pauses execution of the program using `--vt_pause`.
 
-## `--vt_pause` argument
+# `--vt_pause` argument
 
-## Non-interactive `gdb` at scale
+# Non-interactive `gdb` at scale
 
 If your bug is only reproducible at scale on an HPC system, you might try running `gdb` non-interactively.  Your command-line would look something like:
 
@@ -118,7 +118,7 @@ run <app-args>
 
 where `<app-args>` are the command-line arguments for your executable.
 
-## Non-interactive `lldb` in parallel
+# Non-interactive `lldb` in parallel
 
 If you need to print a backtrace for a thrown exception in a parallel unit test on a Mac laptop, here's how. First create a command file like the one below, where `<app-args>` can be something like `--gtest_filter="TestLoadBalancerNoWork.test_load_balancer_no_work"`.
 
@@ -137,22 +137,22 @@ Then, run with a command-line like the one below:
 
 You will get output from all processes to your terminal simultaneously. You could probably employ a script like in the previous section to pipe the output from each process to a separate file.
 
-## Valgrind
+# Valgrind
 
 ## address sanitizer
 You can use `vt_asan_enabled` (CMake), `VT_ASAN_ENABLED` (build script) or `VT_ASAN` (Docker) configuration variables to enable building with address sanitizer.
 
-## TotalView
+# TotalView
 
-## Arm DDT (Allinea DDT)
+# Arm DDT (Allinea DDT)
 
-## heaptrack
+# heaptrack
 [heaptrack](https://github.com/KDE/heaptrack) is a simple heap memory profiler with low time and memory overhead.
 * see [checkpoint#180](https://github.com/DARMA-tasking/checkpoint/issues/180) for actual use (diagnosing bug in `checkpoint`) 
 * [comparison with Valgrind's massif](https://github.com/KDE/heaptrack#comparison-to-valgrinds-massif)
 
 ***
-## References
+# References
 1. [Open MPI FAQ](https://www.open-mpi.org/faq/?category=debugging)
 2. [Valgrind manual](https://www.valgrind.org/docs/manual/mc-manual.html#mc-manual.mpiwrap)
 3. [How do I debug an MPI program? @stackoverflow](https://stackoverflow.com/questions/329259/how-do-i-debug-an-mpi-program)
