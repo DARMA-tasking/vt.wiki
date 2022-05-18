@@ -8,18 +8,16 @@ Configuration:
 - Production Mode: **OFF**
 ## test_ping_pong
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_past_runs.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_past_runs.png)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_Bytes_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_Bytes_time.png)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_memory.png)
+[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_Bytes_time.png)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_Bytes_time.png)
+[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/test_ping_pong_times.csv)
 *** 
 
 # Heaptrack result
 Following flamegraphs were generated using[Heaptrack](https://github.com/KDE/heaptrack) and [Flamegraph](https://github.com/brendangregg/FlameGraph)
 ## jacobi2d_vt node: 0
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_count_0.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_count_0.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_size_0.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_size_0.svg)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_leaked_0.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_leaked_0.svg)
 ## jacobi2d_vt node: 1
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_count_1.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_count_1.svg)
-[![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_size_1.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_alloc_size_1.svg)
 [![](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_leaked_1.svg)](https://github.com/DARMA-tasking/vt/wiki/perf_tests/flame_heaptrack_jacobi_leaked_1.svg)
