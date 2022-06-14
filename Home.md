@@ -55,6 +55,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 * Jakub Strzeboński
 * Mikołaj Zuzek
 * Sean McGovern
+* Arkadiusz Szczepkowicz
 
 # Releases
 
