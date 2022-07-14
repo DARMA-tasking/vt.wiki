@@ -2,7 +2,7 @@ Sample IDE configuration files.
 
 ## Visual Studio Code ##
 * `~/.local/share/CMakeTools/cmake-tools-kits.json`
-```
+```json
 [
   {
     "name": "Clang (vt)",
@@ -42,4 +42,25 @@ Sample IDE configuration files.
     "keep": true
   }
 ]
+```
+
+* Or you can put your configuration locally in the project directory, `.../src/vt/.vscode/settings.json`:
+```json
+{
+...
+  "cmake.buildDirectory": "/home/user/code/vt-build-path/",
+  "cmake.configureSettings": {
+    "checkpoint_DIR": "/home/user/code/checkpoint-install-path",
+    "detector_DIR": "/home/user/code/detector-install-path",
+    "MPI_CXX_COMPILER": "mpicxx",
+    "MPI_C_COMPILER": "mpicc",
+    "vt_lb_enabled": "1",
+    "vt_trace_enabled": "1",
+    "vt_gold_linker_enabled": "0",
+    ...
+  },
+  "cmake.installPrefix": "/home/user/code/vt-install-path"
+...
+}
+
 ```
