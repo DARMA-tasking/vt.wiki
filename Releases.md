@@ -10,8 +10,8 @@ See [releases list](https://github.com/DARMA-tasking/vt/releases) for [the lates
   - decision to merge into `main` branch is taken during _DARMA weekly technical meeting_ (happens at Tuesday)
   - publish the beta release and create appropriate tag.
 - Once the release is considered stable (again at _DARMA weekly_), `vt`'s version is updated and a new stable tag is created:
-  - increase the version number in `VERSION` and top-level `CMakeLists.txt`
-  - remember to create PRs for both `develop` and `main` to keep the branches in sync
+  - increase the version number in `VERSION`
+    - bump the version for both `develop` and `main` to keep the branches in sync
   - create new release and tag on GitHub.
 
 Note: `checkpoint`'s version should be kept in sync with `vt`'s.
