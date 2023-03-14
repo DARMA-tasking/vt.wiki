@@ -1,6 +1,6 @@
 # Language #
 
-VT conforms to and requires C++14.
+VT conforms to and requires C++17.
 
 ## Library Dependencies ##
 
