@@ -15,8 +15,8 @@ A supported compiler is one which a mainline VT build _SHOULD_ be able to target
 
 These are chosen due to usage in research and HPC builds. It is recommended to use newer compiler versions whenever possible.
 
-* GNU compilers (gcc) >= 4.9.3
-* Clang/llvm (clang) >= 3.9
+* GNU compilers (gcc) >= 9
+* Clang/llvm (clang) >= 9
 * Intel compilers (icc) >= 18.03
 * NVidia cuda compiler (nvcc) (10.1, 11.0)
 * Portland Group (pgi) (??)
