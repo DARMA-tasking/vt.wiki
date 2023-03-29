@@ -17,7 +17,7 @@ These are chosen due to usage in research and HPC builds. It is recommended to u
 
 * GNU compilers (gcc) >= 8.2
 * Clang/llvm (clang) >= 8.0
-* Intel compilers (icc) >= 18.03
+* Intel compilers (icc) >= 19.0.5
 * NVidia cuda compiler (nvcc) (10.1, 11.0)
 * Portland Group (pgi) (??)
 * IBM compilers (xlc) (??)
