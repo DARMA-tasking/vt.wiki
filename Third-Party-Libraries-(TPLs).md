@@ -16,6 +16,7 @@ After such a change is approved and merged, add the TPL to the following list in
 | _fmt_ | [fmt (GitHub)](https://github.com/fmtlib/fmt) | [**MIT**](https://github.com/fmtlib/fmt/blob/master/LICENSE.rst) | [vt/lib/fmt](https://github.com/DARMA-tasking/vt/tree/develop/lib/fmt) | Formatting strings for debug/informational prints|
 | _json_ | [json (GitHub)](https://github.com/nlohmann/json) | [**MIT**](https://github.com/nlohmann/json/blob/develop/LICENSE.MIT) | [vt/lib/json](https://github.com/DARMA-tasking/vt/tree/develop/lib/json) | Encoder/decoder for json |
 | _EngFormat-Cpp_ | [EngFormat-Cpp (GitHub)](https://github.com/martinmoene/EngFormat-Cpp) | [**MIT**](https://github.com/martinmoene/EngFormat-Cpp/blob/master/LICENSE.txt) | [vt/lib/EngFormat-Cpp](https://github.com/DARMA-tasking/vt/tree/develop/lib/EngFormat-Cpp) | Engineering notation formatter |
+| _yaml-cpp_ | [YAML-cpp (GitHub)](https://github.com/jbeder/yaml-cpp) | [**MIT**](https://github.com/jbeder/yaml-cpp/blob/master/LICENSE) | | [vt/lib/EngFormat-Cpp](https://github.com/DARMA-tasking/vt/tree/develop/lib/yaml-cpp) YAML cpp parser/outputter |
 
 ## Optional Libraries (always included, only built if enabled)
 
