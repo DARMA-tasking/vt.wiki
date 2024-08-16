@@ -101,12 +101,6 @@ backtrace
 list
 continue
 end
-catch signal SIGTRAP
-commands
-backtrace
-list
-continue
-end
 catch signal SIGABRT
 commands
 backtrace
