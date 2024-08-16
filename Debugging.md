@@ -105,13 +105,11 @@ catch signal SIGABRT
 commands
 backtrace
 list
-continue
 end
 catch signal SIGSEGV
 commands
 backtrace
 list
-continue
 end
 run <app-args>
 ```
