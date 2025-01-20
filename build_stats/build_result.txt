@@ -1,263 +1,263 @@
 Analyzing build trace from 'vt-build'...
 **** Time summary:
 Compilation (474 times):
-  Parsing (frontend):         4267.9 s
-  Codegen & opts (backend):   7277.3 s
+  Parsing (frontend):         4265.4 s
+  Codegen & opts (backend):   7325.4 s
 
 **** Files that took longest to parse (compiler frontend):
- 40591 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_broadcast.extended.cc.o
- 39691 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_index_types.extended.cc.o
- 36407 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_send.extended.cc.o
- 33067 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_lb.extended.cc.o
- 31831 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_construct.cc.o
- 31627 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_mapping.cc.o
- 30479 ms: /github/workspace/build/vt/examples/CMakeFiles/tutorial.dir/tutorial.cc.o
- 29739 ms: /github/workspace/build/vt/tests/CMakeFiles/lb_basic.dir/unit/lb/test_lb_data_comm.cc.o
- 28811 ms: /github/workspace/build/vt/tests/CMakeFiles/termination_basic.dir/unit/termination/test_term_dep_send_chain.cc.o
- 27325 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_reduce_collection.cc.o
- 27219 ms: /github/workspace/build/vt/tests/CMakeFiles/pipe_extended.dir/unit/pipe/test_callback_bcast_collection.extended.cc.o
- 27048 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_collection_group_recreate.cc.o
- 27042 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/transpose.dir/transpose.cc.o
- 26884 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_checkpoint.extended.cc.o
- 26862 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_destroy.cc.o
- 26832 ms: /github/workspace/build/vt/tests/CMakeFiles/pipe_extended.dir/unit/pipe/test_callback_send_collection.extended.cc.o
- 26776 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_collection_group.extended.cc.o
- 26260 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/jacobi1d_vt.dir/jacobi1d_vt.cc.o
- 26189 ms: /github/workspace/build/vt/src/CMakeFiles/vt.dir/vt/vrt/collection/balance/temperedlb/temperedlb.cc.o
- 25544 ms: /github/workspace/build/vt/src/CMakeFiles/vt.dir/vt/runtime/runtime.cc.o
+ 41913 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_index_types.extended.cc.o
+ 40610 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_send.extended.cc.o
+ 38954 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_broadcast.extended.cc.o
+ 31238 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_mapping.cc.o
+ 30883 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_lb.extended.cc.o
+ 29796 ms: /github/workspace/build/vt/tests/CMakeFiles/lb_basic.dir/unit/lb/test_lb_data_comm.cc.o
+ 29685 ms: /github/workspace/build/vt/tests/CMakeFiles/pipe_extended.dir/unit/pipe/test_callback_bcast_collection.extended.cc.o
+ 29367 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_reduce_collection.cc.o
+ 29319 ms: /github/workspace/build/vt/src/CMakeFiles/vt.dir/vt/vrt/collection/balance/temperedlb/temperedlb.cc.o
+ 29053 ms: /github/workspace/build/vt/tests/CMakeFiles/termination_basic.dir/unit/termination/test_term_dep_send_chain.cc.o
+ 29012 ms: /github/workspace/build/vt/examples/CMakeFiles/tutorial.dir/tutorial.cc.o
+ 28865 ms: /github/workspace/build/vt/src/CMakeFiles/vt.dir/vt/runtime/runtime.cc.o
+ 28747 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_construct.cc.o
+ 28206 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_collection_group.extended.cc.o
+ 26126 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_checkpoint.extended.cc.o
+ 26026 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/jacobi1d_vt.dir/jacobi1d_vt.cc.o
+ 25959 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_collection_group_recreate.cc.o
+ 25814 ms: /github/workspace/build/vt/tests/CMakeFiles/pipe_extended.dir/unit/pipe/test_callback_send_collection.extended.cc.o
+ 25603 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/jacobi2d_vt.dir/jacobi2d_vt.cc.o
+ 25537 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_destroy.cc.o
 
 **** Files that took longest to codegen (compiler backend):
-150161 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_index_types.extended.cc.o
-130420 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_broadcast.extended.cc.o
-129971 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_send.extended.cc.o
-115976 ms: /github/workspace/build/vt/tests/CMakeFiles/lb_basic.dir/unit/lb/test_lb_data_comm.cc.o
-114870 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/transpose.dir/transpose.cc.o
-113940 ms: /github/workspace/build/vt/examples/CMakeFiles/tutorial.dir/tutorial.cc.o
-104092 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_construct.cc.o
-102889 ms: /github/workspace/build/vt/tests/CMakeFiles/termination_basic.dir/unit/termination/test_term_dep_send_chain.cc.o
-102631 ms: /github/workspace/build/vt/examples/hello_world/CMakeFiles/hello_world_collection_reduce.dir/hello_world_collection_reduce.cc.o
-102464 ms: /github/workspace/build/vt/src/CMakeFiles/vt.dir/vt/vrt/collection/balance/temperedlb/temperedlb.cc.o
-101713 ms: /github/workspace/build/vt/tests/CMakeFiles/phase_basic.dir/unit/phase/test_phase_insertions.cc.o
- 99007 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_insert.extended.cc.o
- 98778 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_reduce_collection.cc.o
- 98446 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/jacobi2d_vt.dir/jacobi2d_vt.cc.o
- 97174 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_mapping.cc.o
- 95930 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/jacobi3d_vt.dir/jacobi3d_vt.cc.o
- 94662 ms: /github/workspace/build/vt/tests/CMakeFiles/pipe_extended.dir/unit/pipe/test_callback_send_collection.extended.cc.o
- 94450 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_destroy.cc.o
- 93522 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/jacobi1d_vt.dir/jacobi1d_vt.cc.o
- 92917 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_collection_group.extended.cc.o
+173186 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_index_types.extended.cc.o
+136599 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_send.extended.cc.o
+130910 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_broadcast.extended.cc.o
+123363 ms: /github/workspace/build/vt/src/CMakeFiles/vt.dir/vt/vrt/collection/balance/temperedlb/temperedlb.cc.o
+114393 ms: /github/workspace/build/vt/tests/CMakeFiles/lb_basic.dir/unit/lb/test_lb_data_comm.cc.o
+108890 ms: /github/workspace/build/vt/tests/CMakeFiles/termination_basic.dir/unit/termination/test_term_dep_send_chain.cc.o
+106034 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_reduce_collection.cc.o
+105568 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_collection_group.extended.cc.o
+103272 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_construct.cc.o
+103075 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_mapping.cc.o
+101827 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/transpose.dir/transpose.cc.o
+101298 ms: /github/workspace/build/vt/tests/CMakeFiles/pipe_extended.dir/unit/pipe/test_callback_bcast_collection.extended.cc.o
+ 98009 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_lb.extended.cc.o
+ 97661 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_extended.dir/unit/collection/test_insert.extended.cc.o
+ 97597 ms: /github/workspace/build/vt/examples/CMakeFiles/tutorial.dir/tutorial.cc.o
+ 96373 ms: /github/workspace/build/vt/tests/CMakeFiles/phase_basic.dir/unit/phase/test_phase_insertions.cc.o
+ 96115 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/jacobi2d_vt.dir/jacobi2d_vt.cc.o
+ 95169 ms: /github/workspace/build/vt/examples/collection/CMakeFiles/jacobi3d_vt.dir/jacobi3d_vt.cc.o
+ 94541 ms: /github/workspace/build/vt/examples/hello_world/CMakeFiles/hello_world_collection_reduce.dir/hello_world_collection_reduce.cc.o
+ 94328 ms: /github/workspace/build/vt/tests/CMakeFiles/collection_basic.dir/unit/collection/test_reduce_collection_race.cc.o
 
 **** Templates that took longest to instantiate:
-259147 ms: checkpoint::instantiateObjSerializer<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>> (402 times, avg 644 ms)
-259078 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 644 ms)
-207505 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 516 ms)
-175049 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 435 ms)
-150667 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 374 ms)
-117412 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 292 ms)
- 93259 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 231 ms)
- 89435 ms: nlohmann::basic_json<>::parse<const char *> (112 times, avg 798 ms)
- 69458 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 172 ms)
- 66710 ms: nlohmann::detail::parser<nlohmann::basic_json<>, nlohmann::detail::iterator_input_adapter<const char *>>::parse (112 times, avg 595 ms)
- 59311 ms: nlohmann::basic_json<>::basic_json (451 times, avg 131 ms)
- 52598 ms: nlohmann::detail::parser<nlohmann::basic_json<>, nlohmann::detail::iterator_input_adapter<const char *>>::sax_parse_internal<nlohmann::detail::json_sax_dom_callback_parser<nlohmann::basic_json<>>> (112 times, avg 469 ms)
- 51504 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter> (402 times, avg 128 ms)
- 48524 ms: checkpoint::dispatch::vrt::InstantiateIfPossible<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>::registerIt (402 times, avg 120 ms)
- 48342 ms: checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter> (402 times, avg 120 ms)
- 48115 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>::Registrar (402 times, avg 119 ms)
- 46857 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 116 ms)
- 46543 ms: checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>::SerializerEntry<(lambda at /github/workspace/build/magistrate/install/include/checkpoint/dispatch/vrt/serializer_registry.h:116:7)> (3618 times, avg 12 ms)
- 44137 ms: vt::debug::assert::assertOutInfo<vt::epoch::EpochType, vt::epoch::EpochType, unsigned int, const char *, const char *, const char *, const char *, const char *> (240 times, avg 183 ms)
- 39685 ms: nlohmann::basic_json<>::json_value::json_value (566 times, avg 70 ms)
- 35287 ms: vt::location::EntityLocationCoord<int>::EntityLocationCoord (184 times, avg 191 ms)
- 34598 ms: checkpoint::operator|<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> (402 times, avg 86 ms)
- 34542 ms: checkpoint::dispatch::Traverse::with<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter> (403 times, avg 85 ms)
- 34220 ms: vt::vrt::collection::Migratable::serialize<checkpoint::Sizer> (54 times, avg 633 ms)
- 33164 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>> (402 times, avg 82 ms)
- 32706 ms: checkpoint::dispatch::SerializerDispatchByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>>::operator()<vt::runtime::component::detail::DiagnosticBase> (402 times, avg 81 ms)
- 32372 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>> (402 times, avg 80 ms)
- 32324 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::operator()<vt::runtime::component::detail::DiagnosticBase> (402 times, avg 80 ms)
- 31639 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::apply<vt::runtime::component::detail::DiagnosticBase> (402 times, avg 78 ms)
- 31284 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::applyStatic<vt::runtime::component::detail::DiagnosticBase> (402 times, avg 77 ms)
- 30997 ms: checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::serializeIntrusive (402 times, avg 77 ms)
- 30963 ms: vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::Footprinter> (402 times, avg 77 ms)
- 30125 ms: std::function<void (void *, vt::runtime::component::detail::DiagnosticBase &)>::function<(lambda at /github/workspace/build/magistrate/install/include/checkpoint/dispatch/vrt/serializer_registry.h:116:7) &, void> (3618 times, avg 8 ms)
- 29398 ms: std::make_unique<vt::location::EntityLocationCoord<int>> (92 times, avg 319 ms)
- 28439 ms: std::is_nothrow_move_constructible<nlohmann::basic_json<>> (112 times, avg 253 ms)
- 28416 ms: std::__is_nothrow_move_constructible_impl<nlohmann::basic_json<>, true> (112 times, avg 253 ms)
- 27945 ms: checkpoint::operator|<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData> (54 times, avg 517 ms)
- 27935 ms: checkpoint::dispatch::Traverse::with<vt::vrt::collection::balance::CollectionLBData, checkpoint::Sizer> (54 times, avg 517 ms)
- 27698 ms: vt::vrt::collection::Indexable<vt::index::DenseIndexArray<int, '\x01'>>::serialize<checkpoint::Sizer> (46 times, avg 602 ms)
- 27639 ms: checkpoint::dispatch::SerializerDispatchByte<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData, checkpoint::dispatch::BasicDispatcher<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>>::operator()<vt::vrt::collection::balance::CollectionLBData> (54 times, avg 511 ms)
- 27620 ms: vt::util::error::PrinterNameValue<3, std::tuple<const char *, const char *, const char *, const char *>, std::tuple<vt::epoch::EpochType, vt::epoch::EpochType, unsigned int, const char *>>::make (240 times, avg 115 ms)
- 27599 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>::operator()<vt::vrt::collection::balance::CollectionLBData> (54 times, avg 511 ms)
- 27533 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>::apply<vt::vrt::collection::balance::CollectionLBData> (54 times, avg 509 ms)
- 27225 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>::applyStatic<vt::vrt::collection::balance::CollectionLBData> (54 times, avg 504 ms)
- 27188 ms: checkpoint::dispatch::BasicDispatcher<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>::serializeIntrusive (54 times, avg 503 ms)
- 27185 ms: vt::vrt::collection::balance::CollectionLBData::serialize<checkpoint::Sizer> (54 times, avg 503 ms)
- 27180 ms: vt::elm::ElementLBData::serialize<checkpoint::Sizer> (54 times, avg 503 ms)
- 26517 ms: checkpoint::instantiateObjSerializer<vt::vrt::collection::storage::StoreElmBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>> (108 times, avg 245 ms)
- 26499 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::vrt::collection::storage::StoreElmBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (108 times, avg 245 ms)
- 24725 ms: vt::location::EntityLocationCoord<unsigned long>::EntityLocationCoord (184 times, avg 134 ms)
+259211 ms: checkpoint::instantiateObjSerializer<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>> (402 times, avg 644 ms)
+259106 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 644 ms)
+208284 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 518 ms)
+174797 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 434 ms)
+149499 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 371 ms)
+117230 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 291 ms)
+ 93876 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 233 ms)
+ 88484 ms: nlohmann::basic_json<>::parse<const char *> (112 times, avg 790 ms)
+ 70486 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 175 ms)
+ 65782 ms: nlohmann::detail::parser<nlohmann::basic_json<>, nlohmann::detail::iterator_input_adapter<const char *>>::parse (112 times, avg 587 ms)
+ 58655 ms: nlohmann::basic_json<>::basic_json (450 times, avg 130 ms)
+ 51761 ms: nlohmann::detail::parser<nlohmann::basic_json<>, nlohmann::detail::iterator_input_adapter<const char *>>::sax_parse_internal<nlohmann::detail::json_sax_dom_callback_parser<nlohmann::basic_json<>>> (112 times, avg 462 ms)
+ 50751 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter> (402 times, avg 126 ms)
+ 47790 ms: checkpoint::dispatch::vrt::InstantiateIfPossible<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>::registerIt (402 times, avg 118 ms)
+ 47608 ms: checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter> (402 times, avg 118 ms)
+ 47535 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::runtime::component::detail::DiagnosticBase, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (402 times, avg 118 ms)
+ 47360 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>::Registrar (402 times, avg 117 ms)
+ 46608 ms: checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>::SerializerEntry<(lambda at /github/workspace/build/magistrate/install/include/checkpoint/dispatch/vrt/serializer_registry.h:116:7)> (3618 times, avg 12 ms)
+ 42601 ms: vt::debug::assert::assertOutInfo<vt::epoch::EpochType, vt::epoch::EpochType, unsigned int, const char *, const char *, const char *, const char *, const char *> (240 times, avg 177 ms)
+ 39235 ms: nlohmann::basic_json<>::json_value::json_value (567 times, avg 69 ms)
+ 36075 ms: vt::location::EntityLocationCoord<int>::EntityLocationCoord (184 times, avg 196 ms)
+ 33988 ms: checkpoint::operator|<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase> (402 times, avg 84 ms)
+ 33948 ms: checkpoint::dispatch::Traverse::with<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter> (403 times, avg 84 ms)
+ 33410 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>> (402 times, avg 83 ms)
+ 33067 ms: vt::vrt::collection::Migratable::serialize<checkpoint::Sizer> (54 times, avg 612 ms)
+ 32189 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>> (402 times, avg 80 ms)
+ 32157 ms: checkpoint::dispatch::SerializerDispatchByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase, checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>>::operator()<vt::runtime::component::detail::DiagnosticBase> (402 times, avg 79 ms)
+ 31789 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::operator()<vt::runtime::component::detail::DiagnosticBase> (402 times, avg 79 ms)
+ 31115 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::apply<vt::runtime::component::detail::DiagnosticBase> (402 times, avg 77 ms)
+ 30781 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::applyStatic<vt::runtime::component::detail::DiagnosticBase> (402 times, avg 76 ms)
+ 30524 ms: checkpoint::dispatch::BasicDispatcher<checkpoint::Footprinter, vt::runtime::component::detail::DiagnosticBase>::serializeIntrusive (402 times, avg 75 ms)
+ 30494 ms: vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::Footprinter> (402 times, avg 75 ms)
+ 30170 ms: std::function<void (void *, vt::runtime::component::detail::DiagnosticBase &)>::function<(lambda at /github/workspace/build/magistrate/install/include/checkpoint/dispatch/vrt/serializer_registry.h:116:7) &, void> (3618 times, avg 8 ms)
+ 29416 ms: std::make_unique<vt::location::EntityLocationCoord<int>> (92 times, avg 319 ms)
+ 27153 ms: std::is_nothrow_move_constructible<nlohmann::basic_json<>> (112 times, avg 242 ms)
+ 27121 ms: std::__is_nothrow_move_constructible_impl<nlohmann::basic_json<>, true> (112 times, avg 242 ms)
+ 27020 ms: checkpoint::operator|<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData> (54 times, avg 500 ms)
+ 27008 ms: checkpoint::dispatch::Traverse::with<vt::vrt::collection::balance::CollectionLBData, checkpoint::Sizer> (54 times, avg 500 ms)
+ 26727 ms: checkpoint::dispatch::SerializerDispatchByte<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData, checkpoint::dispatch::BasicDispatcher<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>>::operator()<vt::vrt::collection::balance::CollectionLBData> (54 times, avg 494 ms)
+ 26677 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>::operator()<vt::vrt::collection::balance::CollectionLBData> (54 times, avg 494 ms)
+ 26621 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>::apply<vt::vrt::collection::balance::CollectionLBData> (54 times, avg 492 ms)
+ 26563 ms: vt::vrt::collection::Indexable<vt::index::DenseIndexArray<int, '\x01'>>::serialize<checkpoint::Sizer> (46 times, avg 577 ms)
+ 26398 ms: vt::util::error::PrinterNameValue<3, std::tuple<const char *, const char *, const char *, const char *>, std::tuple<vt::epoch::EpochType, vt::epoch::EpochType, unsigned int, const char *>>::make (240 times, avg 109 ms)
+ 26328 ms: checkpoint::dispatch::SerializerDispatchNonByte<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>::applyStatic<vt::vrt::collection::balance::CollectionLBData> (54 times, avg 487 ms)
+ 26300 ms: checkpoint::dispatch::BasicDispatcher<checkpoint::Sizer, vt::vrt::collection::balance::CollectionLBData>::serializeIntrusive (54 times, avg 487 ms)
+ 26294 ms: vt::vrt::collection::balance::CollectionLBData::serialize<checkpoint::Sizer> (54 times, avg 486 ms)
+ 26286 ms: vt::elm::ElementLBData::serialize<checkpoint::Sizer> (54 times, avg 486 ms)
+ 25713 ms: checkpoint::instantiateObjSerializer<vt::vrt::collection::storage::StoreElmBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>> (108 times, avg 238 ms)
+ 25695 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<vt::vrt::collection::storage::StoreElmBase, checkpoint::Footprinter, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>, checkpoint::Sizer, checkpoint::StreamPacker<>, checkpoint::StreamUnpacker<>>::_recur_register (108 times, avg 237 ms)
+ 25206 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>> (402 times, avg 62 ms)
 
 **** Template sets that took longest to instantiate:
-371554 ms: std::unique_ptr<$> (17048 times, avg 21 ms)
-365097 ms: std::unordered_map<$> (13184 times, avg 27 ms)
-351370 ms: std::_Hashtable<$> (15238 times, avg 23 ms)
-303072 ms: std::__and_<$> (184932 times, avg 1 ms)
-297964 ms: std::__uniq_ptr_data<$> (17048 times, avg 17 ms)
-297548 ms: checkpoint::dispatch::Traverse::with<$> (5896 times, avg 50 ms)
-294672 ms: checkpoint::instantiateObjSerializer<$> (526 times, avg 560 ms)
-294582 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register (526 times, avg 560 ms)
-294525 ms: std::__uniq_ptr_impl<$> (17048 times, avg 17 ms)
-293660 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$> (4734 times, avg 62 ms)
-276502 ms: checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$> (5794 times, avg 47 ms)
-266735 ms: checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$> (5785 times, avg 46 ms)
-262970 ms: checkpoint::dispatch::BasicDispatcher<$>::serializeIntrusive (5701 times, avg 46 ms)
-249254 ms: checkpoint::dispatch::vrt::InstantiateIfPossible<$>::registerIt (4734 times, avg 52 ms)
-247108 ms: checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<$> (4734 times, avg 52 ms)
-244173 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Registrar (4734 times, avg 51 ms)
-241463 ms: std::tuple<$> (27115 times, avg 8 ms)
-223398 ms: vt::messaging::ActiveMessenger::sendMsgImpl<$> (778 times, avg 287 ms)
-215015 ms: vt::messaging::ActiveMessenger::sendMsgSerializableImpl<$> (228 times, avg 943 ms)
-204437 ms: std::__detail::_Insert<$> (14707 times, avg 13 ms)
-202842 ms: vt::config::ApplyOp<$>::apply<$> (10563 times, avg 19 ms)
-200559 ms: vt::messaging::ActiveMessenger::sendMsg<$> (1166 times, avg 172 ms)
-199844 ms: std::__detail::_Insert_base<$> (14427 times, avg 13 ms)
-195417 ms: vt::config::CheckEnabled<$>::apply<$> (10563 times, avg 18 ms)
-190963 ms: vt::config::DispatchOp<$>::apply<$> (10563 times, avg 18 ms)
-186837 ms: vt::vrt::collection::CollectionManager::migrate<$> (80 times, avg 2335 ms)
-185760 ms: vt::vrt::collection::CollectionManager::migrateOut<$> (80 times, avg 2322 ms)
-184863 ms: vt::vrt::collection::CollectionBase<$>::migrate (80 times, avg 2310 ms)
-184536 ms: vt::vrt::collection::CollectionElmAttorney<$>::migrate (79 times, avg 2335 ms)
-181148 ms: vt::config::debugPrintImpl<$> (10563 times, avg 17 ms)
-175940 ms: std::__detail::_Hashtable_alloc<$> (14386 times, avg 12 ms)
-173708 ms: checkpoint::SerializableTraits<$> (35082 times, avg 4 ms)
-169299 ms: vt::serialization::SerializedMessenger::broadcastSerialMsg<$> (229 times, avg 739 ms)
-160240 ms: std::unique_ptr<$>::~unique_ptr (10944 times, avg 14 ms)
-159925 ms: std::make_unique<$> (3025 times, avg 52 ms)
-158523 ms: fmt::format<$> (14928 times, avg 10 ms)
-157252 ms: std::__or_<$> (126212 times, avg 1 ms)
-155869 ms: std::pair<$> (17341 times, avg 8 ms)
-145274 ms: std::__detail::_Hash_node<$> (13225 times, avg 10 ms)
-144739 ms: std::__detail::_Hash_node_value<$> (13282 times, avg 10 ms)
-144023 ms: vt::runtime::component::detail::DiagnosticBase::serialize<$> (3618 times, avg 39 ms)
-143806 ms: std::__detail::_Hash_node_value_base<$> (13209 times, avg 10 ms)
-142781 ms: __gnu_cxx::__aligned_buffer<$> (13217 times, avg 10 ms)
-132614 ms: checkpoint::serialize<$> (4518 times, avg 29 ms)
-126784 ms: std::vector<$>::~vector (5973 times, avg 21 ms)
-125498 ms: std::_Destroy<$> (6350 times, avg 19 ms)
-115009 ms: vt::vrt::collection::param::ConstructParams<$>::wait (80 times, avg 1437 ms)
-112897 ms: vt::vrt::collection::param::ConstructParams<$>::deferWithEpoch (80 times, avg 1411 ms)
-111539 ms: vt::vrt::collection::CollectionManager::makeCollection<$> (80 times, avg 1394 ms)
-105882 ms: std::_Destroy_aux<$>::__destroy<$> (1344 times, avg 78 ms)
+372923 ms: std::unique_ptr<$> (17048 times, avg 21 ms)
+363907 ms: std::unordered_map<$> (13184 times, avg 27 ms)
+350567 ms: std::_Hashtable<$> (15238 times, avg 23 ms)
+303213 ms: std::__and_<$> (185002 times, avg 1 ms)
+299097 ms: std::__uniq_ptr_data<$> (17048 times, avg 17 ms)
+297694 ms: checkpoint::dispatch::Traverse::with<$> (5893 times, avg 50 ms)
+295478 ms: std::__uniq_ptr_impl<$> (17048 times, avg 17 ms)
+294303 ms: checkpoint::instantiateObjSerializer<$> (526 times, avg 559 ms)
+294174 ms: checkpoint::dispatch::vrt::InstantiateTupleHelper<$>::_recur_register (526 times, avg 559 ms)
+293266 ms: checkpoint::dispatch::vrt::instantiateObjSerializerImpl<$> (4734 times, avg 61 ms)
+277047 ms: checkpoint::dispatch::SerializerDispatchNonByte<$>::apply<$> (5794 times, avg 47 ms)
+267280 ms: checkpoint::dispatch::SerializerDispatchNonByte<$>::applyStatic<$> (5786 times, avg 46 ms)
+263555 ms: checkpoint::dispatch::BasicDispatcher<$>::serializeIntrusive (5699 times, avg 46 ms)
+248910 ms: checkpoint::dispatch::vrt::InstantiateIfPossible<$>::registerIt (4734 times, avg 52 ms)
+246794 ms: checkpoint::dispatch::vrt::serializer_registry::makeObjIdx<$> (4734 times, avg 52 ms)
+243792 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Registrar (4734 times, avg 51 ms)
+239563 ms: std::tuple<$> (27115 times, avg 8 ms)
+223551 ms: vt::messaging::ActiveMessenger::sendMsgImpl<$> (778 times, avg 287 ms)
+215052 ms: vt::messaging::ActiveMessenger::sendMsgSerializableImpl<$> (228 times, avg 943 ms)
+203981 ms: std::__detail::_Insert<$> (14698 times, avg 13 ms)
+202704 ms: vt::config::ApplyOp<$>::apply<$> (10563 times, avg 19 ms)
+200792 ms: vt::messaging::ActiveMessenger::sendMsg<$> (1175 times, avg 170 ms)
+199417 ms: std::__detail::_Insert_base<$> (14432 times, avg 13 ms)
+195434 ms: vt::config::CheckEnabled<$>::apply<$> (10563 times, avg 18 ms)
+190760 ms: vt::config::DispatchOp<$>::apply<$> (10563 times, avg 18 ms)
+187082 ms: vt::vrt::collection::CollectionManager::migrate<$> (80 times, avg 2338 ms)
+186078 ms: vt::vrt::collection::CollectionManager::migrateOut<$> (80 times, avg 2325 ms)
+185147 ms: vt::vrt::collection::CollectionBase<$>::migrate (80 times, avg 2314 ms)
+184851 ms: vt::vrt::collection::CollectionElmAttorney<$>::migrate (79 times, avg 2339 ms)
+180837 ms: vt::config::debugPrintImpl<$> (10563 times, avg 17 ms)
+175650 ms: std::__detail::_Hashtable_alloc<$> (14386 times, avg 12 ms)
+173820 ms: checkpoint::SerializableTraits<$> (35082 times, avg 4 ms)
+168480 ms: vt::serialization::SerializedMessenger::broadcastSerialMsg<$> (229 times, avg 735 ms)
+164159 ms: std::unique_ptr<$>::~unique_ptr (10946 times, avg 14 ms)
+157849 ms: std::make_unique<$> (3027 times, avg 52 ms)
+157223 ms: fmt::format<$> (14931 times, avg 10 ms)
+156703 ms: std::__or_<$> (125501 times, avg 1 ms)
+155740 ms: std::pair<$> (17341 times, avg 8 ms)
+144971 ms: std::__detail::_Hash_node<$> (13239 times, avg 10 ms)
+144584 ms: std::__detail::_Hash_node_value<$> (13328 times, avg 10 ms)
+144024 ms: vt::runtime::component::detail::DiagnosticBase::serialize<$> (3618 times, avg 39 ms)
+143570 ms: std::__detail::_Hash_node_value_base<$> (13220 times, avg 10 ms)
+142475 ms: __gnu_cxx::__aligned_buffer<$> (13220 times, avg 10 ms)
+132137 ms: checkpoint::serialize<$> (4518 times, avg 29 ms)
+130336 ms: std::vector<$>::~vector (5990 times, avg 21 ms)
+128736 ms: std::_Destroy<$> (6339 times, avg 20 ms)
+115748 ms: vt::vrt::collection::param::ConstructParams<$>::wait (80 times, avg 1446 ms)
+113536 ms: vt::vrt::collection::param::ConstructParams<$>::deferWithEpoch (80 times, avg 1419 ms)
+112195 ms: vt::vrt::collection::CollectionManager::makeCollection<$> (80 times, avg 1402 ms)
+109262 ms: std::_Destroy_aux<$>::__destroy<$> (1351 times, avg 80 ms)
 
 **** Functions that took longest to compile:
-  1597 ms: vt::runtime::Runtime::printStartupBanner() (/github/workspace/src/vt/runtime/runtime_banner.cc)
-  1251 ms: vt::vrt::collection::balance::LBDataHolder::LBDataHolder(nlohmann::vt::basic_json<std::map, std::vector, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool, long, unsigned long, double, std::allocator, nlohmann::vt::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> > > const&) (/github/workspace/src/vt/vrt/collection/balance/lb_data_holder.cc)
-  1039 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [33], unsigned long&, void*>(bool, char const (&) [33], unsigned long&, void*&&) (/github/workspace/tests/perf/common/test_harness.cc)
-  1035 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [109], unsigned long, void*, long const&, long&, unsigned short, unsigned short, void*, vt::epoch::EpochType>(bool, char const (&) [109], unsigned long&&, void*&&, long const&, long&, unsigned short&&, unsigned short&&, void*&&, vt::epoch::EpochType&&) (/github/workspace/tests/perf/common/test_harness.cc)
-  1027 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [63], unsigned long&, long&, bool, vt::epoch::EpochType>(bool, char const (&) [63], unsigned long&, long&, bool&&, vt::epoch::EpochType&&) (/github/workspace/tests/perf/common/test_harness.cc)
-  1016 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [35], unsigned long&>(bool, char const (&) [35], unsigned long&) (/github/workspace/tests/perf/common/test_harness.cc)
-  1014 ms: void std::vector<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase>, std::allocator<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase> > >::_M_realloc_insert<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase> >(__gnu_cxx::__normal_iterator<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase>*, std::vector<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase>, std::allocator<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase> > > >, checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase>&&) (/github/workspace/tests/unit/main.cc)
-  1009 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [28], long&>(bool, char const (&) [28], long&) (/github/workspace/tests/perf/common/test_harness.cc)
-  1003 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [87], long&, unsigned long&, unsigned long const&, unsigned long>(bool, char const (&) [87], long&, unsigned long&, unsigned long const&, unsigned long&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   965 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [41], long const&>(bool, char const (&) [41], long const&) (/github/workspace/tests/perf/common/test_harness.cc)
-   959 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [104], long&, unsigned long&, unsigned long&, unsigned long const&, unsigned long>(bool, char const (&) [104], long&, unsigned long&, unsigned long&, unsigned long const&, unsigned long&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   941 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)8, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const*, void*, char const*>(bool, char const*&&, void*&&, char const*&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   930 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [97], vt::epoch::EpochType, int, long&, long&, long const&, char const*>(bool, char const (&) [97], vt::epoch::EpochType&&, int&&, long&, long&, long const&, char const*&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   925 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [74], long const&, int const&, vt::epoch::EpochType>(bool, char const (&) [74], long const&, int const&, vt::epoch::EpochType&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   924 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [59], short&, void*, long const&>(bool, char const (&) [59], short&, void*&&, long const&) (/github/workspace/tests/perf/common/test_harness.cc)
-   923 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [65], unsigned long const&, short const&, unsigned int const&, long const&>(bool, char const (&) [65], unsigned long const&, short const&, unsigned int const&, long const&) (/github/workspace/tests/perf/common/test_harness.cc)
-   921 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [31], unsigned long const&>(bool, char const (&) [31], unsigned long const&) (/github/workspace/tests/perf/common/test_harness.cc)
-   914 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [28], void*, unsigned short>(bool, char const (&) [28], void*&&, unsigned short&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   911 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [33], void*, unsigned long&>(bool, char const (&) [33], void*&&, unsigned long&) (/github/workspace/tests/perf/common/test_harness.cc)
-   911 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [31], unsigned int const&, long&>(bool, char const (&) [31], unsigned int const&, long&) (/github/workspace/tests/perf/common/test_harness.cc)
-   909 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [51], long const&, long&, vt::epoch::EpochType>(bool, char const (&) [51], long const&, long&, vt::epoch::EpochType&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   907 ms: vt::tests::unit::TestInitialization_test_initialize_with_yaml_Test::TestBody() (/github/workspace/tests/unit/runtime/test_initialization.cc)
-   900 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [41], void*, char const*>(bool, char const (&) [41], void*&&, char const*&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   897 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [30], vt::epoch::EpochType&, short&>(bool, char const (&) [30], vt::epoch::EpochType&, short&) (/github/workspace/tests/perf/common/test_harness.cc)
-   864 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [30], void*, unsigned short&>(bool, char const (&) [30], void*&&, unsigned short&) (/github/workspace/tests/perf/common/test_harness.cc)
-   849 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [39], unsigned long&>(bool, char const (&) [39], unsigned long&) (/github/workspace/tests/perf/common/test_harness.cc)
-   842 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [52], unsigned int const&, long&, bool>(bool, char const (&) [52], unsigned int const&, long&, bool&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   819 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [77], vt::epoch::EpochType&, bool, bool, long&, bool&, short&>(bool, char const (&) [77], vt::epoch::EpochType&, bool&&, bool&&, long&, bool&, short&) (/github/workspace/tests/perf/common/test_harness.cc)
-   780 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [85], void*, long const&, int const&, vt::epoch::EpochType const&>(bool, char const (&) [85], void*&&, long const&, int const&, vt::epoch::EpochType const&) (/github/workspace/tests/perf/common/test_harness.cc)
-   768 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [27], void*>(bool, char const (&) [27], void*&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   768 ms: vt::arguments::ArgConfig::parseToConfig[abi:cxx11](int&, char**&, vt::arguments::AppConfig&) (/github/workspace/src/vt/configs/arguments/args.cc)
-   766 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [61], unsigned long, long const&, unsigned long const&>(bool, char const (&) [61], unsigned long&&, long const&, unsigned long const&) (/github/workspace/tests/perf/common/test_harness.cc)
-   766 ms: void std::vector<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>, std::allocator<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase> > >::_M_realloc_insert<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase> >(__gnu_cxx::__normal_iterator<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>*, std::vector<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>, std::allocator<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase> > > >, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>&&) (/github/workspace/tests/unit/main.cc)
-   731 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [62], unsigned long&, unsigned long&, void*>(bool, char const (&) [62], unsigned long&, unsigned long&, void*&&) (/github/workspace/tests/perf/common/test_harness.cc)
-   611 ms: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >* std::__uninitialized_copy<false>::__uninit_copy<char**, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*>(char**, char**, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*) (/github/workspace/tests/unit/main.cc)
-   582 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>::Registrar() (/github/workspace/tests/unit/main.cc)
-   573 ms: checkpoint::dispatch::vrt::objregistry::Registrar<vt::runtime::component::detail::DiagnosticBase>::Registrar() (/github/workspace/tests/unit/main.cc)
-   569 ms: vt::arguments::(anonymous namespace)::addDebugPrintArgs(vt::CLI::App&, vt::arguments::AppConfig&) (/github/workspace/src/vt/configs/arguments/args.cc)
-   512 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer> >(checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>&) (/github/workspace/tests/unit/main.cc)
-   504 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer> >(checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>&) (/github/workspace/tests/unit/main.cc)
-   504 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
-   496 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
-   488 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer> >(checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>&) (/github/workspace/tests/unit/main.cc)
-   486 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
-   486 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
-   483 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer> >(checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>&) (/github/workspace/tests/unit/main.cc)
-   476 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer> >(checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>&) (/github/workspace/tests/unit/main.cc)
-   470 ms: vt::tests::perf::common::PerfTestHarness::CopyTestData(std::vector<std::vector<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, double>, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, double> > >, std::allocator<std::vector<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, double>, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, double> > > > > const&, std::vector<std::vector<unsigned long, std::allocator<unsigned long> >, std::allocator<std::vector<unsigned long, std::allocator<unsigned long> > > > const&, short) (/github/workspace/tests/perf/common/test_harness.cc)
-   467 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::StreamUnpacker<std::istream> >::Registrar() (/github/workspace/tests/unit/main.cc)
-   465 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
+  1424 ms: vt::runtime::Runtime::printStartupBanner() (/github/workspace/src/vt/runtime/runtime_banner.cc)
+  1388 ms: vt::vrt::collection::balance::LBDataHolder::LBDataHolder(nlohmann::vt::basic_json<std::map, std::vector, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool, long, unsigned long, double, std::allocator, nlohmann::vt::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> > > const&) (/github/workspace/src/vt/vrt/collection/balance/lb_data_holder.cc)
+  1133 ms: void std::vector<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase>, std::allocator<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase> > >::_M_realloc_insert<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase> >(__gnu_cxx::__normal_iterator<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase>*, std::vector<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase>, std::allocator<checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase> > > >, checkpoint::dispatch::vrt::objregistry::ObjectEntry<vt::runtime::component::detail::DiagnosticBase>&&) (/github/workspace/tests/unit/main.cc)
+  1119 ms: vt::tests::unit::TestInitialization_test_initialize_with_yaml_Test::TestBody() (/github/workspace/tests/unit/runtime/test_initialization.cc)
+  1079 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [41], void*, char const*>(bool, char const (&) [41], void*&&, char const*&&) (/github/workspace/tests/perf/common/test_harness.cc)
+  1074 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [28], void*, unsigned short>(bool, char const (&) [28], void*&&, unsigned short&&) (/github/workspace/tests/perf/common/test_harness.cc)
+  1050 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [85], void*, long const&, int const&, vt::epoch::EpochType const&>(bool, char const (&) [85], void*&&, long const&, int const&, vt::epoch::EpochType const&) (/github/workspace/tests/perf/common/test_harness.cc)
+  1027 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [27], void*>(bool, char const (&) [27], void*&&) (/github/workspace/tests/perf/common/test_harness.cc)
+  1018 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [51], long const&, long&, vt::epoch::EpochType>(bool, char const (&) [51], long const&, long&, vt::epoch::EpochType&&) (/github/workspace/tests/perf/common/test_harness.cc)
+  1010 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [87], long&, unsigned long&, unsigned long const&, unsigned long>(bool, char const (&) [87], long&, unsigned long&, unsigned long const&, unsigned long&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   991 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [104], long&, unsigned long&, unsigned long&, unsigned long const&, unsigned long>(bool, char const (&) [104], long&, unsigned long&, unsigned long&, unsigned long const&, unsigned long&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   982 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [30], vt::epoch::EpochType&, short&>(bool, char const (&) [30], vt::epoch::EpochType&, short&) (/github/workspace/tests/perf/common/test_harness.cc)
+   976 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [35], unsigned long&>(bool, char const (&) [35], unsigned long&) (/github/workspace/tests/perf/common/test_harness.cc)
+   954 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [77], vt::epoch::EpochType&, bool, bool, long&, bool&, short&>(bool, char const (&) [77], vt::epoch::EpochType&, bool&&, bool&&, long&, bool&, short&) (/github/workspace/tests/perf/common/test_harness.cc)
+   952 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [52], unsigned int const&, long&, bool>(bool, char const (&) [52], unsigned int const&, long&, bool&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   945 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [31], unsigned long const&>(bool, char const (&) [31], unsigned long const&) (/github/workspace/tests/perf/common/test_harness.cc)
+   942 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [97], vt::epoch::EpochType, int, long&, long&, long const&, char const*>(bool, char const (&) [97], vt::epoch::EpochType&&, int&&, long&, long&, long const&, char const*&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   938 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [28], long&>(bool, char const (&) [28], long&) (/github/workspace/tests/perf/common/test_harness.cc)
+   936 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [41], long const&>(bool, char const (&) [41], long const&) (/github/workspace/tests/perf/common/test_harness.cc)
+   931 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [30], void*, unsigned short&>(bool, char const (&) [30], void*&&, unsigned short&) (/github/workspace/tests/perf/common/test_harness.cc)
+   925 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [39], unsigned long&>(bool, char const (&) [39], unsigned long&) (/github/workspace/tests/perf/common/test_harness.cc)
+   896 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [109], unsigned long, void*, long const&, long&, unsigned short, unsigned short, void*, vt::epoch::EpochType>(bool, char const (&) [109], unsigned long&&, void*&&, long const&, long&, unsigned short&&, unsigned short&&, void*&&, vt::epoch::EpochType&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   873 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [61], unsigned long, long const&, unsigned long const&>(bool, char const (&) [61], unsigned long&&, long const&, unsigned long const&) (/github/workspace/tests/perf/common/test_harness.cc)
+   873 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [62], unsigned long&, unsigned long&, void*>(bool, char const (&) [62], unsigned long&, unsigned long&, void*&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   848 ms: void std::vector<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>, std::allocator<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase> > >::_M_realloc_insert<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase> >(__gnu_cxx::__normal_iterator<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>*, std::vector<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>, std::allocator<checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase> > > >, checkpoint::dispatch::vrt::serializer_registry::SerializerEntry<vt::runtime::component::detail::DiagnosticBase>&&) (/github/workspace/tests/unit/main.cc)
+   846 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [33], void*, unsigned long&>(bool, char const (&) [33], void*&&, unsigned long&) (/github/workspace/tests/perf/common/test_harness.cc)
+   844 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [63], unsigned long&, long&, bool, vt::epoch::EpochType>(bool, char const (&) [63], unsigned long&, long&, bool&&, vt::epoch::EpochType&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   830 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [33], unsigned long&, void*>(bool, char const (&) [33], unsigned long&, void*&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   828 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [31], unsigned int const&, long&>(bool, char const (&) [31], unsigned int const&, long&) (/github/workspace/tests/perf/common/test_harness.cc)
+   807 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [65], unsigned long const&, short const&, unsigned int const&, long const&>(bool, char const (&) [65], unsigned long const&, short const&, unsigned int const&, long const&) (/github/workspace/tests/perf/common/test_harness.cc)
+   785 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [74], long const&, int const&, vt::epoch::EpochType>(bool, char const (&) [74], long const&, int const&, vt::epoch::EpochType&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   782 ms: vt::arguments::ArgConfig::parseToConfig[abi:cxx11](int&, char**&, vt::arguments::AppConfig&) (/github/workspace/src/vt/configs/arguments/args.cc)
+   748 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)8, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const*, void*, char const*>(bool, char const*&&, void*&&, char const*&&) (/github/workspace/tests/perf/common/test_harness.cc)
+   716 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [59], short&, void*, long const&>(bool, char const (&) [59], short&, void*&&, long const&) (/github/workspace/tests/perf/common/test_harness.cc)
+   687 ms: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >* std::__uninitialized_copy<false>::__uninit_copy<char**, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*>(char**, char**, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*) (/github/workspace/tests/unit/main.cc)
+   639 ms: vt::arguments::(anonymous namespace)::addDebugPrintArgs(vt::CLI::App&, vt::arguments::AppConfig&) (/github/workspace/src/vt/configs/arguments/args.cc)
+   619 ms: vt::vrt::collection::lb::TemperedLB::doLBStages(double) (/github/workspace/src/vt/vrt/collection/balance/temperedlb/temperedlb.cc)
+   583 ms: checkpoint::dispatch::vrt::objregistry::Registrar<vt::runtime::component::detail::DiagnosticBase>::Registrar() (/github/workspace/tests/unit/main.cc)
+   554 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer> >(checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer>&) (/github/workspace/tests/unit/main.cc)
+   545 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::Footprinter>::Registrar() (/github/workspace/tests/unit/main.cc)
+   533 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer> >(checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer>&) (/github/workspace/tests/unit/main.cc)
+   517 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer> >(checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer>&) (/github/workspace/tests/unit/main.cc)
+   514 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer> >(checkpoint::PackerBuffer<checkpoint::buffer::IOBuffer>&) (/github/workspace/tests/unit/main.cc)
+   491 ms: void vt::runtime::component::detail::DiagnosticBase::serialize<checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer> >(checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer>&) (/github/workspace/tests/unit/main.cc)
+   483 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::UserBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
+   475 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::StreamUnpacker<std::istream> >::Registrar() (/github/workspace/tests/unit/main.cc)
+   473 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::Sizer>::Registrar() (/github/workspace/tests/unit/main.cc)
+   470 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::PackerBuffer<checkpoint::buffer::ManagedBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
+   470 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::UserBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
+   467 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<vt::runtime::component::detail::DiagnosticBase, checkpoint::UnpackerBuffer<checkpoint::buffer::IOBuffer> >::Registrar() (/github/workspace/tests/unit/main.cc)
 
 **** Function sets that took longest to compile / optimize:
- 42656 ms: std::enable_if<$>::type vt::debug::assert::assertOutInfo<$>(bool, std::__cxx11::basic_string<$>, std::__cxx11::basic_string<$> const&, std::__cxx11::basic_string<$> const&, int, std::__cxx11::basic_string<$> const&, int, std::tuple<$>&&, std::tuple<$>&&) (676 times, avg 63 ms)
- 29113 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Registrar() (3879 times, avg 7 ms)
- 26259 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [30], void*, unsigned short&>(bool, char const (&) [30], void*&&, unsigned short&) (182 times, avg 144 ms)
- 25298 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [27], void*>(bool, char const (&) [27], void*&&) (182 times, avg 139 ms)
- 21684 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)8, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const*, void*, char const*>(bool, char const*&&, void*&&, char const*&&) (140 times, avg 154 ms)
- 21516 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [28], void*, unsigned short>(bool, char const (&) [28], void*&&, unsigned short&&) (148 times, avg 145 ms)
- 21444 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [41], void*, char const*>(bool, char const (&) [41], void*&&, char const*&&) (145 times, avg 147 ms)
- 20645 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [33], unsigned long&, void*>(bool, char const (&) [33], unsigned long&, void*&&) (142 times, avg 145 ms)
- 16840 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [97], vt::epoch::EpochType, int, long&, long&, long const&, char const*>(bool, char const (&) [97], vt::epoch::EpochType&&, int&&, long&, long&, long const&, char const*&&) (107 times, avg 157 ms)
- 16680 ms: std::_Function_handler<$>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation) (8914 times, avg 1 ms)
- 15848 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [30], vt::epoch::EpochType&, short&>(bool, char const (&) [30], vt::epoch::EpochType&, short&) (107 times, avg 148 ms)
- 15651 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [77], vt::epoch::EpochType&, bool, bool, long&, bool&, short&>(bool, char const (&) [77], vt::epoch::EpochType&, bool&&, bool&&, long&, bool&, short&) (107 times, avg 146 ms)
- 14510 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [28], long&>(bool, char const (&) [28], long&) (94 times, avg 154 ms)
- 14442 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [31], unsigned int const&, long&>(bool, char const (&) [31], unsigned int const&, long&) (94 times, avg 153 ms)
- 14260 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [52], unsigned int const&, long&, bool>(bool, char const (&) [52], unsigned int const&, long&, bool&&) (94 times, avg 151 ms)
- 14086 ms: vt::util::error::PrinterNameValue<$>::make[abi:cxx11](std::tuple<$> const&, std::tuple<$> const&) (2570 times, avg 5 ms)
- 13665 ms: vt::messaging::MsgSharedPtr<$>::get() const (1471 times, avg 9 ms)
- 11928 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [35], unsigned long&>(bool, char const (&) [35], unsigned long&) (75 times, avg 159 ms)
- 11856 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [87], long&, unsigned long&, unsigned long const&, unsigned long>(bool, char const (&) [87], long&, unsigned long&, unsigned long const&, unsigned long&&) (74 times, avg 160 ms)
- 11722 ms: vt::auto_registry::RegistrarHelper<$>::registerHandler(std::vector<$>&, vt::auto_registry::RegistrarGenInfo) (2084 times, avg 5 ms)
- 11708 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [51], long const&, long&, vt::epoch::EpochType>(bool, char const (&) [51], long const&, long&, vt::epoch::EpochType&&) (75 times, avg 156 ms)
- 11652 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [59], short&, void*, long const&>(bool, char const (&) [59], short&, void*&&, long const&) (75 times, avg 155 ms)
- 11630 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [61], unsigned long, long const&, unsigned long const&>(bool, char const (&) [61], unsigned long&&, long const&, unsigned long const&) (74 times, avg 157 ms)
- 11627 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [63], unsigned long&, long&, bool, vt::epoch::EpochType>(bool, char const (&) [63], unsigned long&, long&, bool&&, vt::epoch::EpochType&&) (75 times, avg 155 ms)
- 11610 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [41], long const&>(bool, char const (&) [41], long const&) (75 times, avg 154 ms)
- 11418 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [39], unsigned long&>(bool, char const (&) [39], unsigned long&) (75 times, avg 152 ms)
- 11400 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [62], unsigned long&, unsigned long&, void*>(bool, char const (&) [62], unsigned long&, unsigned long&, void*&&) (77 times, avg 148 ms)
- 11393 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [74], long const&, int const&, vt::epoch::EpochType>(bool, char const (&) [74], long const&, int const&, vt::epoch::EpochType&&) (75 times, avg 151 ms)
- 11390 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [104], long&, unsigned long&, unsigned long&, unsigned long const&, unsigned long>(bool, char const (&) [104], long&, unsigned long&, unsigned long&, unsigned long const&, unsigned long&&) (74 times, avg 153 ms)
- 11382 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [109], unsigned long, void*, long const&, long&, unsigned short, unsigned short, void*, vt::epoch::EpochType>(bool, char const (&) [109], unsigned long&&, void*&&, long const&, long&, unsigned short&&, unsigned short&&, void*&&, vt::epoch::EpochType&&) (75 times, avg 151 ms)
- 11276 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [85], void*, long const&, int const&, vt::epoch::EpochType const&>(bool, char const (&) [85], void*&&, long const&, int const&, vt::epoch::EpochType const&) (75 times, avg 150 ms)
- 11015 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [31], unsigned long const&>(bool, char const (&) [31], unsigned long const&) (71 times, avg 155 ms)
- 10762 ms: std::_Hashtable<$>::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<$>*, unsigned long) (1632 times, avg 6 ms)
- 10339 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [33], void*, unsigned long&>(bool, char const (&) [33], void*&&, unsigned long&) (71 times, avg 145 ms)
- 10257 ms: std::_Hashtable<$>::_M_rehash_aux(unsigned long, std::integral_constant<$>) (1632 times, avg 6 ms)
-  9531 ms: vt::auto_registry::RegistrarGen<$>::RegistrarGen() (2086 times, avg 4 ms)
-  8892 ms: checkpoint::PackerBuffer<$>& checkpoint::dispatch::withTypeIdx<$>(checkpoint::PackerBuffer<$>&) (444 times, avg 20 ms)
-  8676 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [43], char const*, unsigned long>(bool, char const (&) [43], char const*&&, unsigned long&&) (59 times, avg 147 ms)
-  8659 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [52], short const&>(bool, char const (&) [52], short const&) (59 times, avg 146 ms)
-  8491 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [51], long&, void*>(bool, char const (&) [51], long&, void*&&) (55 times, avg 154 ms)
-  8284 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [26], void*>(bool, char const (&) [26], void*&&) (55 times, avg 150 ms)
-  8250 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [37], unsigned long const&, char const*>(bool, char const (&) [37], unsigned long const&, char const*&&) (54 times, avg 152 ms)
-  8217 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [65], long const&, short const&>(bool, char const (&) [65], long const&, short const&) (59 times, avg 139 ms)
-  8166 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [43], long const&>(bool, char const (&) [43], long const&) (54 times, avg 151 ms)
-  8143 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [67], unsigned long const&, char const*, short const&, void*>(bool, char const (&) [67], unsigned long const&, char const*&&, short const&, void*&&) (54 times, avg 150 ms)
-  8085 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [65], unsigned long const&, char const*, short const&>(bool, char const (&) [65], unsigned long const&, char const*&&, short const&) (54 times, avg 149 ms)
-  8081 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [70], unsigned long const&, unsigned long const&, bool const&>(bool, char const (&) [70], unsigned long const&, unsigned long const&, bool const&) (54 times, avg 149 ms)
-  8081 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [64], int&>(bool, char const (&) [64], int&) (56 times, avg 144 ms)
-  8048 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [48], unsigned long const&, bool const&>(bool, char const (&) [48], unsigned long const&, bool const&) (54 times, avg 149 ms)
-  8011 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [45], unsigned long const&, char const*>(bool, char const (&) [45], unsigned long const&, char const*&&) (54 times, avg 148 ms)
+ 41160 ms: std::enable_if<$>::type vt::debug::assert::assertOutInfo<$>(bool, std::__cxx11::basic_string<$>, std::__cxx11::basic_string<$> const&, std::__cxx11::basic_string<$> const&, int, std::__cxx11::basic_string<$> const&, int, std::tuple<$>&&, std::tuple<$>&&) (676 times, avg 60 ms)
+ 29390 ms: checkpoint::dispatch::vrt::serializer_registry::Registrar<$>::Registrar() (3879 times, avg 7 ms)
+ 26469 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [27], void*>(bool, char const (&) [27], void*&&) (182 times, avg 145 ms)
+ 26303 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [30], void*, unsigned short&>(bool, char const (&) [30], void*&&, unsigned short&) (182 times, avg 144 ms)
+ 21682 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [28], void*, unsigned short>(bool, char const (&) [28], void*&&, unsigned short&&) (148 times, avg 146 ms)
+ 21657 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [41], void*, char const*>(bool, char const (&) [41], void*&&, char const*&&) (145 times, avg 149 ms)
+ 20797 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [33], unsigned long&, void*>(bool, char const (&) [33], unsigned long&, void*&&) (142 times, avg 146 ms)
+ 20327 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)8, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const*, void*, char const*>(bool, char const*&&, void*&&, char const*&&) (140 times, avg 145 ms)
+ 17097 ms: std::_Function_handler<$>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation) (8914 times, avg 1 ms)
+ 16600 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [77], vt::epoch::EpochType&, bool, bool, long&, bool&, short&>(bool, char const (&) [77], vt::epoch::EpochType&, bool&&, bool&&, long&, bool&, short&) (107 times, avg 155 ms)
+ 15507 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [97], vt::epoch::EpochType, int, long&, long&, long const&, char const*>(bool, char const (&) [97], vt::epoch::EpochType&&, int&&, long&, long&, long const&, char const*&&) (107 times, avg 144 ms)
+ 15443 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [30], vt::epoch::EpochType&, short&>(bool, char const (&) [30], vt::epoch::EpochType&, short&) (107 times, avg 144 ms)
+ 14849 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [52], unsigned int const&, long&, bool>(bool, char const (&) [52], unsigned int const&, long&, bool&&) (94 times, avg 157 ms)
+ 14598 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [28], long&>(bool, char const (&) [28], long&) (94 times, avg 155 ms)
+ 14489 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [31], unsigned int const&, long&>(bool, char const (&) [31], unsigned int const&, long&) (94 times, avg 154 ms)
+ 14472 ms: vt::util::error::PrinterNameValue<$>::make[abi:cxx11](std::tuple<$> const&, std::tuple<$> const&) (2570 times, avg 5 ms)
+ 13922 ms: vt::messaging::MsgSharedPtr<$>::get() const (1471 times, avg 9 ms)
+ 12295 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)512, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [62], unsigned long&, unsigned long&, void*>(bool, char const (&) [62], unsigned long&, unsigned long&, void*&&) (77 times, avg 159 ms)
+ 12113 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [87], long&, unsigned long&, unsigned long const&, unsigned long>(bool, char const (&) [87], long&, unsigned long&, unsigned long const&, unsigned long&&) (74 times, avg 163 ms)
+ 11931 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [109], unsigned long, void*, long const&, long&, unsigned short, unsigned short, void*, vt::epoch::EpochType>(bool, char const (&) [109], unsigned long&&, void*&&, long const&, long&, unsigned short&&, unsigned short&&, void*&&, vt::epoch::EpochType&&) (75 times, avg 159 ms)
+ 11826 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [74], long const&, int const&, vt::epoch::EpochType>(bool, char const (&) [74], long const&, int const&, vt::epoch::EpochType&&) (75 times, avg 157 ms)
+ 11696 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [63], unsigned long&, long&, bool, vt::epoch::EpochType>(bool, char const (&) [63], unsigned long&, long&, bool&&, vt::epoch::EpochType&&) (75 times, avg 155 ms)
+ 11684 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [85], void*, long const&, int const&, vt::epoch::EpochType const&>(bool, char const (&) [85], void*&&, long const&, int const&, vt::epoch::EpochType const&) (75 times, avg 155 ms)
+ 11682 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [39], unsigned long&>(bool, char const (&) [39], unsigned long&) (75 times, avg 155 ms)
+ 11666 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [41], long const&>(bool, char const (&) [41], long const&) (75 times, avg 155 ms)
+ 11652 ms: vt::auto_registry::RegistrarHelper<$>::registerHandler(std::vector<$>&, vt::auto_registry::RegistrarGenInfo) (2084 times, avg 5 ms)
+ 11575 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [104], long&, unsigned long&, unsigned long&, unsigned long const&, unsigned long>(bool, char const (&) [104], long&, unsigned long&, unsigned long&, unsigned long const&, unsigned long&&) (74 times, avg 156 ms)
+ 11573 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [59], short&, void*, long const&>(bool, char const (&) [59], short&, void*&&, long const&) (75 times, avg 154 ms)
+ 11555 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [61], unsigned long, long const&, unsigned long const&>(bool, char const (&) [61], unsigned long&&, long const&, unsigned long const&) (74 times, avg 156 ms)
+ 11537 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [35], unsigned long&>(bool, char const (&) [35], unsigned long&) (75 times, avg 153 ms)
+ 11456 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)131072, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [51], long const&, long&, vt::epoch::EpochType>(bool, char const (&) [51], long const&, long&, vt::epoch::EpochType&&) (75 times, avg 152 ms)
+ 11345 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [31], unsigned long const&>(bool, char const (&) [31], unsigned long const&) (71 times, avg 159 ms)
+ 10997 ms: std::_Hashtable<$>::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<$>*, unsigned long) (1632 times, avg 6 ms)
+ 10516 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)67108864, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [33], void*, unsigned long&>(bool, char const (&) [33], void*&&, unsigned long&) (71 times, avg 148 ms)
+ 10407 ms: std::_Hashtable<$>::_M_rehash_aux(unsigned long, std::integral_constant<$>) (1632 times, avg 6 ms)
+  9544 ms: vt::auto_registry::RegistrarGen<$>::RegistrarGen() (2086 times, avg 4 ms)
+  8956 ms: checkpoint::PackerBuffer<$>& checkpoint::dispatch::withTypeIdx<$>(checkpoint::PackerBuffer<$>&) (444 times, avg 20 ms)
+  8896 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [52], short const&>(bool, char const (&) [52], short const&) (59 times, avg 150 ms)
+  8505 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [43], char const*, unsigned long>(bool, char const (&) [43], char const*&&, unsigned long&&) (59 times, avg 144 ms)
+  8501 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [65], long const&, short const&>(bool, char const (&) [65], long const&, short const&) (59 times, avg 144 ms)
+  8276 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [70], unsigned long const&, unsigned long const&, bool const&>(bool, char const (&) [70], unsigned long const&, unsigned long const&, bool const&) (54 times, avg 153 ms)
+  8171 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [51], unsigned long>(bool, char const (&) [51], unsigned long&&) (54 times, avg 151 ms)
+  8151 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [48], unsigned long const&, bool const&>(bool, char const (&) [48], unsigned long const&, bool const&) (54 times, avg 150 ms)
+  8088 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [51], long&, void*>(bool, char const (&) [51], long&, void*&&) (55 times, avg 147 ms)
+  8081 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)2>::operator()<char const (&) [77], vt::elm::ElementIDStruct const&, vt::elm::ElementIDStruct const&, unsigned long const&, unsigned long const&, signed char>(bool, char const (&) [77], vt::elm::ElementIDStruct const&, vt::elm::ElementIDStruct const&, unsigned long const&, unsigned long const&, signed char&&) (54 times, avg 149 ms)
+  8061 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [25], void*>(bool, char const (&) [25], void*&&) (55 times, avg 146 ms)
+  8058 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)4194304, (vt::config::CtxEnum)1, (vt::config::ModeEnum)1>::operator()<char const (&) [25], short const&, short const&>(bool, char const (&) [25], short const&, short const&) (54 times, avg 149 ms)
+  8039 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16384, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [38], unsigned long const&, long const&>(bool, char const (&) [38], unsigned long const&, long const&) (55 times, avg 146 ms)
+  8032 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)16384, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [39], long const&>(bool, char const (&) [39], long const&) (54 times, avg 148 ms)
+  8026 ms: void vt::config::DebugPrintOp<(vt::config::CatEnum)524288, (vt::config::CtxEnum)1, (vt::config::ModeEnum)4>::operator()<char const (&) [64], int&>(bool, char const (&) [64], int&) (56 times, avg 143 ms)
 
 **** Expensive headers:
-437397 ms: /github/workspace/src/vt/config.h (included 424 times, avg 1031 ms), included via:
+431835 ms: /github/workspace/src/vt/config.h (included 424 times, avg 1018 ms), included via:
   96x: <direct include>
   92x: test_harness.h 
   62x: test_parallel_harness.h test_harness.h 
@@ -271,10 +271,7 @@ Compilation (474 times):
   3x: test_collection_common.h index.h 
   ...
 
-393359 ms: /github/workspace/src/vt/transport.h (included 47 times, avg 8369 ms), included via:
-  47x: <direct include>
-
-392242 ms: /github/workspace/src/vt/configs/debug/debug_masterconfig.h (included 425 times, avg 922 ms), included via:
+385367 ms: /github/workspace/src/vt/configs/debug/debug_masterconfig.h (included 425 times, avg 906 ms), included via:
   96x: config.h 
   92x: test_harness.h config.h 
   62x: test_parallel_harness.h test_harness.h config.h 
@@ -288,17 +285,20 @@ Compilation (474 times):
   3x: test_collection_common.h index.h config.h 
   ...
 
-376841 ms: /github/workspace/tests/extern/googletest/googletest/include/gtest/gtest.h (included 218 times, avg 1728 ms), included via:
+385283 ms: /github/workspace/src/vt/transport.h (included 47 times, avg 8197 ms), included via:
+  47x: <direct include>
+
+376397 ms: /github/workspace/tests/extern/googletest/googletest/include/gtest/gtest.h (included 218 times, avg 1726 ms), included via:
   190x: <direct include>
   16x: test_parallel_harness.h test_harness.h 
   5x: test_termination_action_common.h 
   3x: test_harness.h 
   1x: test_reduce_collection_handler.h test_reduce_collection_common.h 
   1x: test_objgroup_common.h test_parallel_harness.h test_harness.h 
-  1x: test_helpers.h 
   1x: test_location_common.h test_parallel_harness.h test_harness.h 
+  1x: test_helpers.h 
 
-365584 ms: /github/workspace/src/vt/messaging/active.h (included 262 times, avg 1395 ms), included via:
+361054 ms: /github/workspace/src/vt/messaging/active.h (included 264 times, avg 1367 ms), included via:
   70x: test_parallel_harness.h scheduler.h scheduler.impl.h 
   43x: transport.h collective_alg.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h 
   20x: scheduler.h scheduler.impl.h 
@@ -307,12 +307,12 @@ Compilation (474 times):
   7x: manager.h manager.fwd.h manager.static.h 
   5x: test_termination_action_common.h test_parallel_harness.h scheduler.h scheduler.impl.h 
   5x: baselb.h baselb_msgs.h reduce.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h 
+  5x: transport.h collective_alg.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h active.h active.impl.h 
   4x: node_lb_data.h phase_msg.h reduce.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h 
   4x: manager.h system_create.h headers.h base.h indexable.h migratable.h col_lb_data.h phase_msg.h reduce.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h 
-  4x: test_parallel_harness.h scheduler.h scheduler.impl.h active.h active.impl.h serialized_messenger.h serialized_messenger.impl.h 
   ...
 
-319240 ms: /github/workspace/src/vt/pool/pool.h (included 379 times, avg 842 ms), included via:
+320132 ms: /github/workspace/src/vt/pool/pool.h (included 379 times, avg 844 ms), included via:
   99x: test_harness.h data_message.h message.h message.h 
   67x: test_parallel_harness.h test_harness.h data_message.h message.h message.h 
   43x: transport.h 
@@ -326,7 +326,7 @@ Compilation (474 times):
   4x: baselb.h lb_common.h message.h 
   ...
 
-310458 ms: /github/workspace/src/vt/runtime/component/component_pack.h (included 400 times, avg 776 ms), included via:
+313038 ms: /github/workspace/src/vt/runtime/component/component_pack.h (included 401 times, avg 780 ms), included via:
   99x: test_harness.h data_message.h message.h message.h pool.h 
   66x: test_parallel_harness.h test_harness.h data_message.h message.h message.h pool.h 
   41x: transport.h pool.h 
@@ -340,7 +340,7 @@ Compilation (474 times):
   4x: runtime.h 
   ...
 
-278456 ms: /github/workspace/src/vt/runtime/component/component.h (included 401 times, avg 694 ms), included via:
+280313 ms: /github/workspace/src/vt/runtime/component/component.h (included 401 times, avg 699 ms), included via:
   99x: test_harness.h data_message.h message.h message.h pool.h component_pack.h 
   64x: test_parallel_harness.h test_harness.h data_message.h message.h message.h pool.h component_pack.h 
   41x: transport.h pool.h component_pack.h 
@@ -354,7 +354,7 @@ Compilation (474 times):
   4x: runtime.h component_pack.h 
   ...
 
-261669 ms: /github/workspace/tests/unit/test_parallel_harness.h (included 106 times, avg 2468 ms), included via:
+264011 ms: /github/workspace/tests/unit/test_parallel_harness.h (included 106 times, avg 2490 ms), included via:
   93x: <direct include>
   5x: test_termination_action_common.h 
   2x: test_rdma_handle.h 
@@ -364,7 +364,7 @@ Compilation (474 times):
   1x: test_location_common.h 
   1x: test_broadcast.h 
 
-247035 ms: /github/workspace/src/vt/runtime/component/diagnostic.h (included 402 times, avg 614 ms), included via:
+248697 ms: /github/workspace/src/vt/runtime/component/diagnostic.h (included 402 times, avg 618 ms), included via:
   99x: test_harness.h data_message.h message.h message.h pool.h component_pack.h component.h base.h 
   64x: test_parallel_harness.h test_harness.h data_message.h message.h message.h pool.h component_pack.h component.h base.h 
   41x: transport.h pool.h component_pack.h component.h base.h 
@@ -378,7 +378,7 @@ Compilation (474 times):
   4x: runtime.h component_pack.h component.h base.h 
   ...
 
-241351 ms: /github/workspace/tests/unit/test_harness.h (included 215 times, avg 1122 ms), included via:
+240997 ms: /github/workspace/tests/unit/test_harness.h (included 215 times, avg 1120 ms), included via:
   110x: <direct include>
   92x: test_parallel_harness.h 
   5x: test_termination_action_common.h test_parallel_harness.h 
@@ -389,21 +389,21 @@ Compilation (474 times):
   1x: test_location_common.h test_parallel_harness.h 
   1x: test_broadcast.h test_parallel_harness.h 
 
-235740 ms: /github/workspace/src/vt/vrt/collection/manager.h (included 126 times, avg 1870 ms), included via:
+234721 ms: /github/workspace/src/vt/vrt/collection/manager.h (included 129 times, avg 1819 ms), included via:
   47x: transport.h collection_headers.h 
   32x: <direct include>
-  4x: transport.h collection_headers.h manager.h gettable.impl.h 
-  3x: transport.h collection_headers.h manager.h callback_proxy_send.impl.h 
+  3x: manager.h indexable.impl.h 
+  3x: transport.h collection_headers.h manager.h manager.impl.h 
   3x: manager.h manager.collection.impl.h 
   2x: test_broadcast.h 
-  2x: test_collection_construct_common.h 
   2x: test_send.h 
+  2x: test_collection_construct_common.h 
   2x: collection_headers.h 
-  2x: transport.h collection_headers.h manager.h sendable.impl.h 
-  2x: test_collection_construct_common.h manager.h manager.impl.h 
+  2x: transport.h collection_headers.h manager.h indexable.impl.h 
+  2x: transport.h collection_headers.h manager.h col_lb_data.impl.h 
   ...
 
-221643 ms: /github/workspace/src/vt/messaging/message.h (included 364 times, avg 608 ms), included via:
+224346 ms: /github/workspace/src/vt/messaging/message.h (included 364 times, avg 616 ms), included via:
   109x: test_harness.h data_message.h 
   67x: test_parallel_harness.h test_harness.h data_message.h 
   43x: transport.h 
@@ -417,7 +417,7 @@ Compilation (474 times):
   4x: manager.h manager.fwd.h registry.h auto_registry_common.h handler.h activefn.h 
   ...
 
-182459 ms: /github/workspace/build/magistrate/install/include/checkpoint/checkpoint.h (included 404 times, avg 451 ms), included via:
+183365 ms: /github/workspace/build/magistrate/install/include/checkpoint/checkpoint.h (included 404 times, avg 453 ms), included via:
   99x: test_harness.h data_message.h message.h message.h pool.h component_pack.h component.h base.h diagnostic.h diagnostic_value.h diagnostic_value_base.h 
   63x: test_parallel_harness.h test_harness.h data_message.h message.h message.h pool.h component_pack.h component.h base.h diagnostic.h diagnostic_value.h diagnostic_value_base.h 
   41x: transport.h pool.h component_pack.h component.h base.h diagnostic.h diagnostic_value.h diagnostic_value_base.h 
@@ -431,7 +431,7 @@ Compilation (474 times):
   4x: runtime.h component_pack.h component.h base.h diagnostic.h diagnostic_value.h diagnostic_value_base.h 
   ...
 
-177577 ms: /github/workspace/src/vt/scheduler/scheduler.h (included 238 times, avg 746 ms), included via:
+178441 ms: /github/workspace/src/vt/scheduler/scheduler.h (included 238 times, avg 749 ms), included via:
   70x: test_parallel_harness.h 
   43x: transport.h collective_alg.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h active.h active.impl.h serialized_messenger.h serialized_messenger.impl.h make_runnable.h make_runnable.impl.h 
   20x: <direct include>
@@ -442,10 +442,10 @@ Compilation (474 times):
   5x: baselb.h baselb_msgs.h reduce.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h active.h active.impl.h serialized_messenger.h serialized_messenger.impl.h make_runnable.h make_runnable.impl.h 
   4x: node_lb_data.h phase_msg.h reduce.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h active.h active.impl.h serialized_messenger.h serialized_messenger.impl.h make_runnable.h make_runnable.impl.h 
   4x: manager.h system_create.h headers.h base.h indexable.h migratable.h col_lb_data.h phase_msg.h reduce.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h active.h active.impl.h serialized_messenger.h serialized_messenger.impl.h make_runnable.h make_runnable.impl.h 
-  3x: reduce.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h active.h active.impl.h serialized_messenger.h serialized_messenger.impl.h make_runnable.h make_runnable.impl.h 
+  3x: rdma.h rdma_msg.h cb_raw_base.h cb_raw.h callback_send_tl.h callback_send_tl.impl.h active.h active.impl.h serialized_messenger.h serialized_messenger.impl.h make_runnable.h make_runnable.impl.h 
   ...
 
-153737 ms: /github/workspace/src/vt/collective/collective_alg.h (included 169 times, avg 909 ms), included via:
+149141 ms: /github/workspace/src/vt/collective/collective_alg.h (included 169 times, avg 882 ms), included via:
   44x: transport.h 
   23x: manager.h system_create.h headers.h base.h indexable.h migratable.h col_lb_data.h phase_msg.h reduce.h reduce.impl.h 
   19x: <direct include>
@@ -453,13 +453,13 @@ Compilation (474 times):
   11x: phase_manager.h node_lb_data.h phase_msg.h reduce.h reduce.impl.h 
   6x: group_manager.h reduce.h reduce.impl.h 
   5x: test_termination_action_common.h test_termination_action_common.impl.h 
-  5x: node_lb_data.h phase_msg.h reduce.h reduce.impl.h 
   5x: baselb.h baselb_msgs.h reduce.h reduce.impl.h 
+  5x: node_lb_data.h phase_msg.h reduce.h reduce.impl.h 
   4x: reduce.h reduce.impl.h 
   2x: test_collectives_reduce.h 
   ...
 
-150087 ms: /github/workspace/src/vt/pipe/callback/cb_union/cb_raw_base.h (included 182 times, avg 824 ms), included via:
+146606 ms: /github/workspace/src/vt/pipe/callback/cb_union/cb_raw_base.h (included 181 times, avg 809 ms), included via:
   44x: transport.h collective_alg.h default_msg.h default_op.h pipe_callback_only.h 
   23x: manager.h system_create.h headers.h base.h indexable.h migratable.h col_lb_data.h phase_msg.h reduce.h default_msg.h default_op.h pipe_callback_only.h 
   15x: collective_alg.h default_msg.h default_op.h pipe_callback_only.h 
@@ -468,12 +468,23 @@ Compilation (474 times):
   10x: pipe_manager.h pipe_manager_tl.h 
   5x: baselb.h baselb_msgs.h reduce.h default_msg.h default_op.h pipe_callback_only.h 
   5x: node_lb_data.h phase_msg.h reduce.h default_msg.h default_op.h pipe_callback_only.h 
-  5x: group_manager.h reduce.h default_msg.h default_op.h pipe_callback_only.h 
   5x: test_termination_action_common.h test_termination_action_common.impl.h collective_alg.h default_msg.h default_op.h pipe_callback_only.h 
+  5x: group_manager.h reduce.h default_msg.h default_op.h pipe_callback_only.h 
   4x: rdma.h rdma_msg.h 
   ...
 
-146246 ms: /github/workspace/src/vt/pipe/callback/handler_send/callback_send_tl.h (included 183 times, avg 799 ms), included via:
+144179 ms: /github/workspace/tests/unit/data_message.h (included 215 times, avg 670 ms), included via:
+  110x: test_harness.h 
+  92x: test_parallel_harness.h test_harness.h 
+  5x: test_termination_action_common.h test_parallel_harness.h test_harness.h 
+  2x: test_rdma_handle.h test_parallel_harness.h test_harness.h 
+  2x: test_collection_construct_common.h test_parallel_harness.h test_harness.h 
+  1x: test_location_common.h 
+  1x: test_reduce_collection_handler.h test_reduce_collection_common.h test_parallel_harness.h test_harness.h 
+  1x: test_objgroup_common.h test_parallel_harness.h test_harness.h 
+  1x: <direct include>
+
+142345 ms: /github/workspace/src/vt/pipe/callback/handler_send/callback_send_tl.h (included 182 times, avg 782 ms), included via:
   44x: transport.h collective_alg.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h 
   23x: manager.h system_create.h headers.h base.h indexable.h migratable.h col_lb_data.h phase_msg.h reduce.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h 
   15x: collective_alg.h default_msg.h default_op.h pipe_callback_only.h cb_raw_base.h cb_raw.h 
@@ -487,19 +498,8 @@ Compilation (474 times):
   4x: rdma.h rdma_msg.h cb_raw_base.h cb_raw.h 
   ...
 
-142102 ms: /github/workspace/src/vt/vrt/collection/collection_headers.h (included 49 times, avg 2900 ms), included via:
+141576 ms: /github/workspace/src/vt/vrt/collection/collection_headers.h (included 49 times, avg 2889 ms), included via:
   47x: transport.h 
   2x: <direct include>
 
-141988 ms: /github/workspace/tests/unit/data_message.h (included 215 times, avg 660 ms), included via:
-  110x: test_harness.h 
-  92x: test_parallel_harness.h test_harness.h 
-  5x: test_termination_action_common.h test_parallel_harness.h test_harness.h 
-  2x: test_rdma_handle.h test_parallel_harness.h test_harness.h 
-  2x: test_collection_construct_common.h test_parallel_harness.h test_harness.h 
-  1x: test_location_common.h 
-  1x: test_objgroup_common.h test_parallel_harness.h test_harness.h 
-  1x: test_reduce_collection_handler.h test_reduce_collection_common.h test_parallel_harness.h test_harness.h 
-  1x: <direct include>
-
-  done in 10.2s.
+  done in 10.6s.
