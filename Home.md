@@ -56,6 +56,8 @@ If you are a new developer, you should browse the "Developers" section to learn 
 * Mikołaj Zuzek
 * Sean McGovern
 * Arkadiusz Szczepkowicz
+* Caleb Schilly
+* Chad Malmrose
 
 # Releases
 
