@@ -58,6 +58,7 @@ If you are a new developer, you should browse the "Developers" section to learn 
 * Arkadiusz Szczepkowicz
 * Caleb Schilly
 * Chad Malmrose
+* Antoine Meyer
 
 # Releases
 
