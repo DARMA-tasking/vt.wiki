@@ -1,4 +1,4 @@
-DARMA\vt developers must submit a pull request (PR) to change code in the DAMRA repositories. The following describes the workflow for code development:
+DARMA\vt developers must submit a pull request (PR) to change code in the DARMA repositories. The following describes the workflow for code development:
 
 ## Open an issue
 
